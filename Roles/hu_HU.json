@@ -482,7 +482,7 @@
         "otherNightReminder": "Kiválaszt egy játékost. :reminder:",
         "reminders": [
             "Halott",
-            "Kiválasztott / Kiválasztva"
+            "Kiválasztott"
         ],
         "setup": false,
         "ability": "Minden éjjel* válassz egy játékost: ha részeg vagy mérgezett, vagy ma éjjel azzá válik, meghalsz.",
@@ -495,7 +495,7 @@
         "team": "townsfolk",
         "otherNightReminder": "Az ördögűző kiválaszt egy játékost. :reminder: Altasd vissza. Ha a démonra mutatott: Ébreszd fel a démont. Mutasd meg neki az Ő KIVÁLASZTOTT TÉGED lapkát, az ördögűző jelölőjét, majd mutass rá arra a játékosra, aki az ördögűző.",
         "reminders": [
-            "Kiválasztott / Kiválasztva"
+            "Kiválasztott"
         ],
         "setup": false,
         "ability": "Minden éjjel* válassz egy játékost (mást, mint előző éjjel): ha ő a démon, megtudja, ki vagy, és utána nem ébred fel ma éjjel.",
@@ -1011,9 +1011,9 @@
         "firstNightReminder": "Ha 7 vagy több játékos van, ébreszd fel az eszelőst. Mutasd meg az ŐK A CSATLÓSAID lapkát, és mutass rá tetszőleges játékosokra. Mutasd meg az EZEK A KARAKTEREK NINCSENEK JÁTÉKBAN lapkát és 3 jó karakter jelölőjét. Altasd vissza az eszelőst. Ébreszd fel a démont. Mutasd meg az EZ VAGY MOSTANTÓL lapkát és a démon jelölőjét. Mutasd meg az EZ A JÁTÉKOS lapkát, az eszelős jelölőjét, és mutass rá az eszelősre.",
         "otherNightReminder": "Mindent úgy csinálj, mintha ő lenne a démon. Altasd vissza az eszelőst, és ébreszd fel a démont. Mutasd meg az eszelős jelölőjét és mutass rá, majd pedig a célpontjára/célpontjaira.",
         "reminders": [
-            "Kiválasztott / Kiválasztva",
-            "Kiválasztott / Kiválasztva",
-            "Kiválasztott / Kiválasztva"
+            "Kiválasztott",
+            "Kiválasztott",
+            "Kiválasztott"
         ],
         "setup": false,
         "ability": "Azt hiszed, hogy démon vagy, pedig nem. A démon tudja, hogy ki vagy, és hogy kit választasz éjjel.",
