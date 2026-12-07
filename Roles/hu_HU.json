@@ -34,7 +34,7 @@
         "edition": "carousel",
         "firstNightReminder": "Mutass rá az ISMER emlékeztetővel megjelölt játékosra.",
         "reminders": [
-            "Ismeri / Tud róla"
+            "Ismeri"
         ],
         "setup": false,
         "ability": "Első éjjel megismersz 1 jó játékost.",
@@ -47,8 +47,8 @@
         "edition": "carousel",
         "firstNightReminder": "Mutass rá az ISMER emlékeztetővel megjelölt 2 játékosra.",
         "reminders": [
-            "Ismeri / Tud róla",
-            "Ismeri / Tud róla"
+            "Ismeri",
+            "Ismeri"
         ],
         "setup": false,
         "ability": "Első éjjel megtudod 2 játékosról, hogy egyikük sem a démon.",
@@ -72,9 +72,9 @@
         "team": "townsfolk",
         "firstNightReminder": "Mutass rá az ISMER emlékeztetővel megjelölt 3 játékosra.",
         "reminders": [
-            "Ismeri / Tud róla",
-            "Ismeri / Tud róla",
-            "Ismeri / Tud róla"
+            "Ismeri",
+            "Ismeri",
+            "Ismeri"
         ],
         "setup": false,
         "ability": "Első éjjel megismersz 3 játékost, akik közül pontosan 1 gonosz.",
@@ -166,8 +166,8 @@
         "team": "townsfolk",
         "firstNightReminder": "Mutasd meg a RÖGESZMÉS emlékeztetővel megjelölt városlakó karakterjelölőjét.",
         "reminders": [
-            "Rögeszmés / Rögeszme",
-            "Van képesség(e) / Ez a képessége"
+            "Rögeszmés",
+            "Van képessége"
         ],
         "setup": false,
         "ability": "Első éjjel megismersz egy játékban lévő városlakót. Ha rögeszmésen állítod, hogy ez a karakter vagy, a halála után megkapod a képességét.",
@@ -181,7 +181,7 @@
         "firstNightReminder": "Mutass rá az ISMER emlékeztetővel megjelölt játékosra.",
         "otherNightReminder": "Ha az ISMER emlékeztetővel megjelölt játékos meghalt a mai napon vagy ma éjjel, mutass rá az új, ISMER emlékeztetővel megjelölt játékosra.",
         "reminders": [
-            "Ismeri / Tud róla"
+            "Ismeri"
         ],
         "setup": true,
         "ability": "Első éjjel megismersz egy gonosz játékost. Amikor meghal, azon az éjjelen megismersz egy újabb gonosz játékost. [1 városlakó gonosz]",
@@ -233,7 +233,7 @@
         "firstNightReminder": "Mutass rá egy játékosra. :reminder:",
         "otherNightReminder": "Mutass rá egy játékosra, akinek más típusú a karaktere, mint akire előzőleg mutattál. :reminder:",
         "reminders": [
-            "Ismeri / Tud róla"
+            "Ismeri"
         ],
         "setup": true,
         "ability": "Minden éjjel megismersz egy játékost, akinek más típusú a karaktere, mint az előző éjjel megismertnek. [+0 vagy +1 kívülálló]",
@@ -846,7 +846,7 @@
         "edition": "carousel",
         "otherNightReminder": "Ha a démon ezen az éjszakán megölte a Bansheet, jelentsd be, hogy a Banshee meghalt. :reminder:",
         "reminders": [
-            "Van képesség(e) / Ez a képessége"
+            "Van képessége"
         ],
         "setup": false,
         "ability": "Ha a démon megöl, arról minden játékos tudomást szerez. Ettől kezdve naponta kétszer gyanúsíthatsz, és duplán szavazhatsz.",
@@ -1325,7 +1325,7 @@
         "firstNightReminder": "Kiválaszt 2 játékost. :reminder: :reminder: Altasd vissza a hárpiát. Ébreszd fel az 1. játékost. Mutasd meg neki az Ő KIVÁLASZTOTT TÉGED lapkát és a hárpia karakterjelölőjét, majd mutass rá a 2. játékosra.",
         "otherNightReminder": "Kiválaszt 2 játékost. :reminder: :reminder: Altasd vissza a hárpiát. Ébreszd fel az 1. játékost. Mutasd meg neki az Ő KIVÁLASZTOTT TÉGED lapkát és a hárpia karakterjelölőjét, majd mutass rá a 2. játékosra.",
         "reminders": [
-            "Rögeszmés / Rögeszme",
+            "Rögeszmés",
             "Másik"
         ],
         "setup": false,
@@ -1354,7 +1354,7 @@
         "firstNightReminder": "Kiválaszt egy játékost és egy karaktert. :reminder: Altasd vissza. Ébreszd fel, a választott játékost. Mutasd meg az Ő KIVÁLASZTOTT TÉGED lapkát, az elmebontó jelölőjét, majd a karakterjelölőt, amivel kapcsolatban rögeszmésnek kell lennie. ",
         "otherNightReminder": "Kiválaszt egy játékost és egy karaktert. :reminder: Altasd vissza. Ébreszd fel a választott játékost. Mutasd meg az Ő KIVÁLASZTOTT TÉGED lapkát, az elmebontó jelölőjét, majd a karakterjelölőt, amivel kapcsolatban rögeszmésnek kell lennie.",
         "reminders": [
-            "Rögeszmés / Rögeszme"
+            "Rögeszmés"
         ],
         "setup": false,
         "ability": "Minden éjjel válassz egy játékost és egy jó karaktert: másnap az lesz a rögeszméje, hogy ő ez a karakter, különben kivégezhetik. ",
@@ -1432,7 +1432,7 @@
         "firstNightReminder": "Mutasd meg neki a grimoárt. Addig nézheti, ameddig szeretné. Kiválaszt egy játékost. :reminder: Altasd vissza az özvegyet. Ébreszd fel az ISMER emlékeztetővel megjelölt játékost, és mutasd meg neki az özvegy jelölőjét. :reminder:",
         "reminders": [
             "Mérgezett",
-            "Ismeri / Tud róla"
+            "Ismeri"
         ],
         "remindersGlobal": [],
         "setup": false,
@@ -1808,9 +1808,9 @@
         "otherNightReminder": "Kiválaszt egy játékost. :reminder: Ha csatlóst választ, mérgezd meg a csatlóssal szomszédos egyik városlakót. :reminder: :reminder:",
         "reminders": [
             "Halott",
-            "Van képesség(e) / Ez a képessége",
-            "Van képesség(e) / Ez a képessége",
-            "Van képesség(e) / Ez a képessége",
+            "Van képessége",
+            "Van képessége",
+            "Van képessége",
             "Mérgezett",
             "Mérgezett",
             "Mérgezett"
@@ -2078,7 +2078,7 @@
         "otherNightReminder": "Választhat egy halott játékost. :reminder: Szükség esetén ébreszd fel a kiválasztott játékost, hogy használhassa a képességét.",
         "reminders": [
             "Nincs képesség",
-            "Van képesség(e) / Ez a képessége"
+            "Van képessége"
         ],
         "setup": false,
         "ability": "Játékonként egyszer, éjjel* válassz egy halott játékost: alkonyatig visszanyeri a képességét.",
@@ -2490,7 +2490,7 @@
     {
         "id": "ventriloquist",
         "reminders": [
-            "Rögeszmés / Rögeszme"
+            "Rögeszmés"
         ],
         "setup": false,
         "name": "Hasbeszélő",
