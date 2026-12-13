@@ -2,7 +2,7 @@
     {
         "id": "dusk",
         "edition": "special",
-        "name": "Hoàng hôn",
+        "name": "Hoàng Hôn",
         "firstNightReminder": "Bắt đầu Giai Đoạn Ban Đêm.",
         "otherNightReminder": "Bắt đầu Giai Đoạn Ban Đêm.",
         "firstNight": 1,
@@ -11,7 +11,7 @@
     {
         "id": "dawn",
         "edition": "special",
-        "name": "Bình minh",
+        "name": "Bình Minh",
         "firstNightReminder": "Đợi vài giây. Kết thúc Giai đoạn Ban đêm.",
         "otherNightReminder": "Đợi vài giây. Kết thúc Giai đoạn Ban đêm.",
         "firstNight": 73,
@@ -20,9 +20,9 @@
     {
         "id": "minioninfo",
         "edition": "special",
-        "name": "Thông tin Tay sai",
+        "name": "Thông Tin Tay Sai",
         "team": "minion",
-        "firstNightReminder": "Nếu có nhiều hơn 7 người chơi, đánh thức tất cả Tay sai: Cho thấy token *ĐÂY LÀ ÁC QUỶ*. Chỉ vào Ác quỷ. Cho thấy token *ĐÂY LÀ TAY SAI CỦA BẠN*. Chỉ vào các Tay sai khác.",
+        "firstNightReminder": "Nếu có nhiều hơn 7 người chơi, đánh thức tất cả Tay Sai: Cho thấy token *ĐÂY LÀ ÁC QUỶ*. Chỉ vào Ác Quỷ. Cho thấy token *ĐÂY LÀ TAY SAI CỦA BẠN*. Chỉ vào các Tay Sai khác.",
         "firstNight": 15,
         "otherNight": 0
     },
@@ -37,7 +37,7 @@
     },
     {
         "id": "washerwoman",
-        "name": "Thợ giặt",
+        "name": "Thợ Giặt",
         "edition": "tb",
         "team": "townsfolk",
         "firstNight": 43,
@@ -54,7 +54,7 @@
     },
     {
         "id": "librarian",
-        "name": "Thủ thư",
+        "name": "Thủ Thư",
         "edition": "tb",
         "team": "townsfolk",
         "firstNight": 44,
@@ -71,11 +71,11 @@
     },
     {
         "id": "investigator",
-        "name": "Điều tra viên",
+        "name": "Điều Tra Viên",
         "edition": "tb",
         "team": "townsfolk",
         "firstNight": 45,
-        "firstNightReminder": "Cho thấy token nhân vật Tay sai. Chỉ tay vào người chơi hiện là nhân vật *TAY SAI* và người chơi *SAI*.",
+        "firstNightReminder": "Cho thấy token nhân vật Tay Sai. Chỉ tay vào người chơi hiện là nhân vật *TAY SAI* và người chơi *SAI*.",
         "otherNight": 0,
         "otherNightReminder": "",
         "reminders": [
@@ -83,12 +83,12 @@
             "Sai"
         ],
         "setup": false,
-        "ability": "Bạn bắt đầu biết 1 trong 2 người chơi đang là một Tay sai cụ thể.",
+        "ability": "Bạn bắt đầu biết 1 trong 2 người chơi đang là một Tay Sai cụ thể.",
         "special": null
     },
     {
         "id": "chef",
-        "name": "Đầu bếp",
+        "name": "Đầu Bếp",
         "edition": "tb",
         "team": "townsfolk",
         "firstNight": 46,
@@ -102,7 +102,7 @@
     },
     {
         "id": "empath",
-        "name": "Đồng cảm",
+        "name": "Người Thấu Cảm",
         "edition": "tb",
         "team": "townsfolk",
         "firstNight": 47,
@@ -116,7 +116,7 @@
     },
     {
         "id": "fortuneteller",
-        "name": "Thầy bói",
+        "name": "Thầy Bói",
         "edition": "tb",
         "team": "townsfolk",
         "firstNight": 48,
@@ -127,12 +127,12 @@
             "Điểm Mù"
         ],
         "setup": false,
-        "ability": "Mỗi đêm, chọn 2 người: bạn biết trong hai người có Ác quỷ không. Có một người tốt được bạn nhìn thấy là Ác quỷ.",
+        "ability": "Mỗi đêm, chọn 2 người: bạn biết trong hai người có Ác Quỷ không. Có một người tốt được bạn nhìn thấy là Ác Quỷ.",
         "special": null
     },
     {
         "id": "undertaker",
-        "name": "Chôn cất",
+        "name": "Người Mai Táng",
         "edition": "tb",
         "team": "townsfolk",
         "firstNight": 0,
@@ -148,29 +148,29 @@
     },
     {
         "id": "monk",
-        "name": "Nhà sư",
+        "name": "Tu Sĩ",
         "edition": "tb",
         "team": "townsfolk",
         "firstNight": 0,
         "firstNightReminder": "",
         "otherNight": 19,
-        "otherNightReminder": "Monk chọn một người chơi. :reminder:",
+        "otherNightReminder": "Tu Sĩ chọn một người chơi. :reminder:",
         "reminders": [
             "An Toàn"
         ],
         "setup": false,
-        "ability": "Mỗi đêm*, chọn một người chơi (trừ bản thân): họ sẽ an toàn khỏi tác động của Ác quỷ đêm nay.",
+        "ability": "Mỗi đêm*, chọn một người chơi (trừ bản thân): họ sẽ an toàn khỏi tác động của Ác Quỷ đêm nay.",
         "special": null
     },
     {
         "id": "ravenkeeper",
-        "name": "Nuôi quạ",
+        "name": "Người Nuôi Quạ",
         "edition": "tb",
         "team": "townsfolk",
         "firstNight": 0,
         "firstNightReminder": "",
         "otherNight": 68,
-        "otherNightReminder": "Nếu Ravenkeeper chết đêm nay, họ chọn một người chơi. Cho xem token nhân vật của người chơi đó.",
+        "otherNightReminder": "Nếu Người Nuôi Quạ chết đêm nay, họ chọn một người chơi. Cho xem token nhân vật của người chơi đó.",
         "reminders": [],
         "setup": false,
         "ability": "Nếu bạn chết trong đêm, bạn được dậy để chọn một người: bạn biết được nhân vật của họ.",
@@ -178,7 +178,7 @@
     },
     {
         "id": "virgin",
-        "name": "Trinh nữ",
+        "name": "Trinh Nữ",
         "edition": "tb",
         "team": "townsfolk",
         "firstNight": 0,
@@ -194,7 +194,7 @@
     },
     {
         "id": "slayer",
-        "name": "Diệt quỷ",
+        "name": "Thợ Săn Quỷ",
         "edition": "tb",
         "team": "townsfolk",
         "firstNight": 0,
@@ -205,12 +205,12 @@
             "Hết Năng Lực"
         ],
         "setup": false,
-        "ability": "Một lần trong ván chơi, vào ban ngày, công khai chọn một người: nếu họ là Ác quỷ, họ chết.",
+        "ability": "Một lần trong ván chơi, vào ban ngày, công khai chọn một người: nếu họ là Ác Quỷ, họ chết.",
         "special": null
     },
     {
         "id": "soldier",
-        "name": "Chiến sĩ",
+        "name": "Quân Nhân",
         "edition": "tb",
         "team": "townsfolk",
         "firstNight": 0,
@@ -219,12 +219,12 @@
         "otherNightReminder": "",
         "reminders": [],
         "setup": false,
-        "ability": "Bạn an toàn khỏi tác động của Ác quỷ.",
+        "ability": "Bạn an toàn khỏi tác động của Ác Quỷ.",
         "special": null
     },
     {
         "id": "mayor",
-        "name": "Thị trưởng",
+        "name": "Thị Trưởng",
         "edition": "tb",
         "team": "townsfolk",
         "firstNight": 0,
@@ -238,7 +238,7 @@
     },
     {
         "id": "butler",
-        "name": "Quản gia",
+        "name": "Quản Gia",
         "edition": "tb",
         "team": "outsider",
         "firstNight": 49,
@@ -254,7 +254,7 @@
     },
     {
         "id": "drunk",
-        "name": "Say rượu",
+        "name": "Kẻ Say Rượu",
         "edition": "tb",
         "team": "outsider",
         "firstNight": 0,
@@ -263,7 +263,7 @@
         "otherNightReminder": "",
         "reminders": [],
         "setup": true,
-        "ability": "Bạn không biết bạn là Drunk. Bạn nghĩ mình là một nhân vật Dân làng, nhưng bạn không phải là nó.",
+        "ability": "Bạn không biết bạn là Kẻ Say Rượu. Bạn nghĩ mình là một nhân vật Dân làng, nhưng bạn không phải là nó.",
         "special": [
             {
                 "type": "selection",
@@ -280,7 +280,7 @@
     },
     {
         "id": "recluse",
-        "name": "Người ẩn dật",
+        "name": "Người Cô Độc",
         "edition": "tb",
         "team": "outsider",
         "firstNight": 0,
@@ -289,12 +289,12 @@
         "otherNightReminder": "",
         "reminders": [],
         "setup": false,
-        "ability": "Bạn có thể được tính là theo phe xấu & là Tay sai hoặc Ác quỷ, kể cả khi chết.",
+        "ability": "Bạn có thể được tính là theo phe xấu & là Tay Sai hoặc Ác Quỷ, kể cả khi chết.",
         "special": null
     },
     {
         "id": "saint",
-        "name": "Thánh",
+        "name": "Vị Thánh",
         "edition": "tb",
         "team": "outsider",
         "firstNight": 0,
@@ -308,13 +308,13 @@
     },
     {
         "id": "poisoner",
-        "name": "Độc thủ",
+        "name": "Kẻ Đầu Độc",
         "edition": "tb",
         "team": "minion",
         "firstNight": 24,
-        "firstNightReminder": "Poisoner chọn một người chơi. :reminder:",
+        "firstNightReminder": "Kẻ Đầu Độc chọn một người chơi. :reminder:",
         "otherNight": 12,
-        "otherNightReminder": "Poisoner chọn một người chơi. :reminder:",
+        "otherNightReminder": "Kẻ Đầu Độc chọn một người chơi. :reminder:",
         "reminders": [
             "Trúng Độc"
         ],
@@ -324,13 +324,13 @@
     },
     {
         "id": "spy",
-        "name": "Gián điệp",
+        "name": "Điệp Viên",
         "edition": "tb",
         "team": "minion",
         "firstNight": 63,
-        "firstNightReminder": "Cho Spy nhìn vào Cấm thư bao lâu tùy họ.",
+        "firstNightReminder": "Cho Điệp Viên nhìn vào Cấm thư bao lâu tùy họ.",
         "otherNight": 85,
-        "otherNightReminder": "Cho Spy nhìn vào Cấm thư bao lâu tùy họ.",
+        "otherNightReminder": "Cho Điệp Viên nhìn vào Cấm thư bao lâu tùy họ.",
         "reminders": [],
         "setup": false,
         "ability": "Mỗi đêm, bạn có thể nhìn vào Cấm thư. Bạn có thể được tính như theo phe tốt & là một Dân làng hay Ngoại lai, kể cả khi chết.",
@@ -338,23 +338,23 @@
     },
     {
         "id": "scarletwoman",
-        "name": "Phụ nữ đỏ",
+        "name": "Phụ Nữ Màu Đỏ",
         "edition": "tb",
         "team": "minion",
         "firstNight": 0,
         "firstNightReminder": "",
         "otherNight": 28,
-        "otherNightReminder": "Nếu Scarlet Woman trở thành Ác quỷ hôm nay, cho thấy token *BẠN LÀ*, và token của Ác quỷ.",
+        "otherNightReminder": "Nếu Phụ Nữ Màu Đỏ trở thành Ác Quỷ hôm nay, cho thấy token *BẠN LÀ*, và token của Ác Quỷ.",
         "reminders": [
             "Là Ác Quỷ"
         ],
         "setup": false,
-        "ability": "Nếu còn từ 5 người sống trở lên & Ác quỷ chết, bạn trở thành Ác quỷ. (Du khách không tính)",
+        "ability": "Nếu còn từ 5 người sống trở lên & Ác Quỷ chết, bạn trở thành Ác Quỷ. (Du khách không tính)",
         "special": null
     },
     {
         "id": "baron",
-        "name": "Nam tước",
+        "name": "Nam Tước",
         "edition": "tb",
         "team": "minion",
         "firstNight": 0,
@@ -374,17 +374,17 @@
         "firstNight": 0,
         "firstNightReminder": "",
         "otherNight": 35,
-        "otherNightReminder": "Imp chọn một người chơi. :reminder: Nếu Imp chọn bản thân: Thay token của một Tay sai còn sống với một token Imp còn lại. Cho Imp đi ngủ. Đánh thức Imp mới. Cho họ thấy token *BẠN LÀ*, và token Imp.",
+        "otherNightReminder": "Imp chọn một người chơi. :reminder: Nếu Imp chọn bản thân: Thay token của một Tay Sai còn sống với một token Imp còn lại. Cho Imp đi ngủ. Đánh thức Imp mới. Cho họ thấy token *BẠN LÀ*, và token Imp.",
         "reminders": [
             "Chết"
         ],
         "setup": false,
-        "ability": "Mỗi đêm*, chọn một người chơi: họ sẽ chết. Nếu bạn giết bản thân bằng cách này, một Tay sai sẽ trở thành Imp.",
+        "ability": "Mỗi đêm*, chọn một người chơi: họ sẽ chết. Nếu bạn giết bản thân bằng cách này, một Tay Sai sẽ trở thành Imp.",
         "special": null
     },
     {
         "id": "bureaucrat",
-        "name": "Công chức",
+        "name": "Quan Chức",
         "edition": "tb",
         "team": "traveller",
         "firstNight": 5,
@@ -400,13 +400,13 @@
     },
     {
         "id": "thief",
-        "name": "Trộm",
+        "name": "Kẻ Trộm",
         "edition": "tb",
         "team": "traveller",
         "firstNight": 6,
-        "firstNightReminder": "Thief chọn một người chơi. :reminder:",
+        "firstNightReminder": "Kẻ Trộm chọn một người chơi. :reminder:",
         "otherNight": 3,
-        "otherNightReminder": "Thief chọn một người chơi. :reminder:",
+        "otherNightReminder": "Kẻ Trộm chọn một người chơi. :reminder:",
         "reminders": [
             "Âm Phiếu"
         ],
@@ -416,7 +416,7 @@
     },
     {
         "id": "gunslinger",
-        "name": "Xạ thủ",
+        "name": "Xạ Thủ",
         "edition": "tb",
         "team": "traveller",
         "firstNight": 0,
@@ -430,7 +430,7 @@
     },
     {
         "id": "scapegoat",
-        "name": "Hiến tế",
+        "name": "Người Tế Thần",
         "edition": "tb",
         "team": "traveller",
         "firstNight": 0,
@@ -444,7 +444,7 @@
     },
     {
         "id": "beggar",
-        "name": "Ăn xin",
+        "name": "Kẻ Ăn Xin",
         "edition": "tb",
         "team": "traveller",
         "firstNight": 0,
@@ -458,7 +458,7 @@
     },
     {
         "id": "grandmother",
-        "name": "Bà ngoại",
+        "name": "Bà Ngoại",
         "edition": "bmr",
         "team": "townsfolk",
         "firstNight": 50,
@@ -470,18 +470,18 @@
             "Chết"
         ],
         "setup": false,
-        "ability": "Bạn bắt đầu biết một người tốt & nhân vật của họ. Nếu Ác quỷ giết họ, bạn chết theo.",
+        "ability": "Bạn bắt đầu biết một người tốt & nhân vật của họ. Nếu Ác Quỷ giết họ, bạn chết theo.",
         "special": null
     },
     {
         "id": "sailor",
-        "name": "Thủy thủ",
+        "name": "Thủy Thủ",
         "edition": "bmr",
         "team": "townsfolk",
         "firstNight": 17,
-        "firstNightReminder": "Sailor chọn một người chơi còn sống. :reminder:",
+        "firstNightReminder": "Thủy Thủ chọn một người chơi còn sống. :reminder:",
         "otherNight": 8,
-        "otherNightReminder": "Sailor chọn một người chơi còn sống. :reminder:",
+        "otherNightReminder": "Thủy Thủ chọn một người chơi còn sống. :reminder:",
         "reminders": [
             "Say Rượu"
         ],
@@ -491,7 +491,7 @@
     },
     {
         "id": "chambermaid",
-        "name": "Nữ phục vụ",
+        "name": "Cô Hầu Phòng",
         "edition": "bmr",
         "team": "townsfolk",
         "firstNight": 67,
@@ -505,7 +505,7 @@
     },
     {
         "id": "exorcist",
-        "name": "Thầy trừ tà",
+        "name": "Thầy Trừ Quỷ",
         "edition": "bmr",
         "team": "townsfolk",
         "firstNight": 0,
@@ -516,18 +516,18 @@
             "Chọn"
         ],
         "setup": false,
-        "ability": "Mỗi đêm*, chọn một người (khác đêm trước): Ác quỷ, nếu được chọn, biết bạn là ai rồi không được dậy vào đêm nay.",
+        "ability": "Mỗi đêm*, chọn một người (khác đêm trước): Ác Quỷ, nếu được chọn, biết bạn là ai rồi không được dậy vào đêm nay.",
         "special": null
     },
     {
         "id": "innkeeper",
-        "name": "Chủ quán trọ",
+        "name": "Chủ Trọ",
         "edition": "bmr",
         "team": "townsfolk",
         "firstNight": 0,
         "firstNightReminder": "",
         "otherNight": 14,
-        "otherNightReminder": "Innkeeper chọn 2 người chơi. :reminder: :reminder: :reminder:",
+        "otherNightReminder": "Chủ Trọ chọn 2 người chơi. :reminder: :reminder: :reminder:",
         "reminders": [
             "An Toàn",
             "An Toàn",
@@ -539,7 +539,7 @@
     },
     {
         "id": "gambler",
-        "name": "Con bạc",
+        "name": "Con Bạc",
         "edition": "bmr",
         "team": "townsfolk",
         "firstNight": 0,
@@ -555,7 +555,7 @@
     },
     {
         "id": "gossip",
-        "name": "Bà tám",
+        "name": "Bà Tám",
         "edition": "bmr",
         "team": "townsfolk",
         "firstNight": 0,
@@ -571,7 +571,7 @@
     },
     {
         "id": "courtier",
-        "name": "Cận thần",
+        "name": "Cận Thần",
         "edition": "bmr",
         "team": "townsfolk",
         "firstNight": 26,
@@ -590,13 +590,13 @@
     },
     {
         "id": "professor",
-        "name": "Giáo sư",
+        "name": "Giáo Sư",
         "edition": "bmr",
         "team": "townsfolk",
         "firstNight": 0,
         "firstNightReminder": "",
         "otherNight": 59,
-        "otherNightReminder": "Nếu Giáo sư chưa dùng chức năng: Giáo sư có thể lắc đầu hoặc chỉ 1 người. Nếu người đó là Dân làng, họ được sống lại. :reminder: :reminder:",
+        "otherNightReminder": "Giáo Sư có thể chọn một người đã chết. : reminder: :reminder:",
         "reminders": [
             "Sống",
             "Hết Năng Lực"
@@ -607,7 +607,7 @@
     },
     {
         "id": "minstrel",
-        "name": "Người hát rong",
+        "name": "Người Hát Rong",
         "edition": "bmr",
         "team": "townsfolk",
         "firstNight": 0,
@@ -618,12 +618,12 @@
             "Mọi Người Say Rượu"
         ],
         "setup": false,
-        "ability": "Khi một Tay sai chết bởi hành quyết, tất cả người chơi (trừ Du khách) sẽ bị say rượu cho bên hoàng hôn hôm sau.",
+        "ability": "Khi một Tay Sai chết bởi hành quyết, tất cả người chơi (trừ Du khách) sẽ bị say rượu cho bên hoàng hôn hôm sau.",
         "special": null
     },
     {
         "id": "tealady",
-        "name": "Cô hầu trà",
+        "name": "Cô Hầu Trà",
         "edition": "bmr",
         "team": "townsfolk",
         "firstNight": 0,
@@ -640,7 +640,7 @@
     },
     {
         "id": "pacifist",
-        "name": "Hòa bình",
+        "name": "Người Hòa Bình",
         "edition": "bmr",
         "team": "townsfolk",
         "firstNight": 0,
@@ -654,7 +654,7 @@
     },
     {
         "id": "fool",
-        "name": "Thằng ngốc",
+        "name": "Thằng Ngốc",
         "edition": "bmr",
         "team": "townsfolk",
         "firstNight": 0,
@@ -670,13 +670,13 @@
     },
     {
         "id": "tinker",
-        "name": "Thợ vụng vặt",
+        "name": "Thợ Lặt Vặt",
         "edition": "bmr",
         "team": "outsider",
         "firstNight": 0,
         "firstNightReminder": "",
         "otherNight": 65,
-        "otherNightReminder": "Tinker có thể chết. :reminder:",
+        "otherNightReminder": "Thợ Lặt Vặt có thể chết. :reminder:",
         "reminders": [
             "Chết"
         ],
@@ -686,13 +686,13 @@
     },
     {
         "id": "moonchild",
-        "name": "Con trăng",
+        "name": "Nguyệt Tử",
         "edition": "bmr",
         "team": "outsider",
         "firstNight": 0,
         "firstNightReminder": "",
         "otherNight": 66,
-        "otherNightReminder": "Nếu năng lực Moonchild giết một người chơi phe tốt, họ sẽ chết. :reminder:",
+        "otherNightReminder": "Nếu năng lực Nguyệt Tử giết một người chơi phe tốt, họ sẽ chết. :reminder:",
         "reminders": [
             "Chết"
         ],
@@ -702,7 +702,7 @@
     },
     {
         "id": "goon",
-        "name": "Bất lương",
+        "name": "Kẻ Lưu Manh",
         "edition": "bmr",
         "team": "outsider",
         "firstNight": 0,
@@ -718,11 +718,11 @@
     },
     {
         "id": "lunatic",
-        "name": "Người điên",
+        "name": "Người Điên",
         "edition": "bmr",
         "team": "outsider",
         "firstNight": 14,
-        "firstNightReminder": "Nếu có 7 người chơi trở lên, đánh thức Lunatic: Cho xem token *ĐÂY LÀ NHỮNG TAY SAI CỦA BẠN*. Chỉ vào người bất kỳ. Cho xem token *NHỮNG NHÂN VẬT SAU KHÔNG CÓ TRONG VÁN CHƠI*. Cho xem 3 token nhân vật tốt. Cho Lunatic đi ngủ. Đánh thức Ác quỷ. Cho xem token thông tin *BẠN LÀ* và token Ác quỷ. Cho xem token *NGƯỜI ĐÓ LÀ* và token Lunatic, rồi chỉ vào Lunatic.",
+        "firstNightReminder": "Nếu có 7 người chơi trở lên, đánh thức Người Điên: Cho xem token *ĐÂY LÀ NHỮNG TAY SAI CỦA BẠN*. Chỉ vào người bất kỳ. Cho xem token *NHỮNG NHÂN VẬT SAU KHÔNG CÓ TRONG VÁN CHƠI*. Cho xem 3 token nhân vật tốt. Cho Người Điên đi ngủ. Đánh thức Ác Quỷ. Cho xem token thông tin *BẠN LÀ* và token Ác Quỷ. Cho xem token *NGƯỜI ĐÓ LÀ* và token Người Điên, rồi chỉ vào Người Điên.",
         "otherNight": 30,
         "otherNightReminder": "Làm bất kỳ hành động để đóng giả là Ác quỷ. Cho Lunatic đi ngủ. Đánh thức Ác quỷ. Cho xem token Lunatic & chỉ vào họ, và (những) mục tiêu của họ.",
         "reminders": [
@@ -731,12 +731,12 @@
             "Chọn"
         ],
         "setup": false,
-        "ability": "Bạn nghĩ bạn là Ác quỷ, nhưng bạn không phải. Ác quỷ biết bạn là ai & người bạn chọn vào ban đêm.",
+        "ability": "Bạn nghĩ bạn là Ác Quỷ, nhưng bạn không phải. Ác Quỷ biết bạn là ai & người bạn chọn vào ban đêm.",
         "special": null
     },
     {
         "id": "godfather",
-        "name": "Bố già",
+        "name": "Bố Già",
         "edition": "bmr",
         "team": "minion",
         "firstNight": 29,
@@ -753,7 +753,7 @@
     },
     {
         "id": "devilsadvocate",
-        "name": "Luật sư của Quỷ",
+        "name": "Kẻ Phản Tín",
         "edition": "bmr",
         "team": "minion",
         "firstNight": 31,
@@ -769,7 +769,7 @@
     },
     {
         "id": "assassin",
-        "name": "Sát thủ",
+        "name": "Sát Thủ",
         "edition": "bmr",
         "team": "minion",
         "firstNight": 0,
@@ -786,7 +786,7 @@
     },
     {
         "id": "mastermind",
-        "name": "Chủ mưu",
+        "name": "Kẻ Chủ Mưu",
         "edition": "bmr",
         "team": "minion",
         "firstNight": 0,
@@ -795,7 +795,7 @@
         "otherNightReminder": "",
         "reminders": [],
         "setup": false,
-        "ability": "Nếu Ác quỷ chết bởi hành quyết (kết thúc trò chơi), chơi thêm 1 ngày. Nếu một người chơi bị hành quyết lúc đó, phe của họ thua.",
+        "ability": "Nếu Ác Quỷ chết bởi hành quyết (kết thúc trò chơi), chơi thêm 1 ngày. Nếu một người chơi bị hành quyết lúc đó, phe của họ thua.",
         "special": null
     },
     {
@@ -872,23 +872,23 @@
     },
     {
         "id": "apprentice",
-        "name": "Tập sự",
+        "name": "Tập Sự",
         "edition": "bmr",
         "team": "traveller",
         "firstNight": 3,
-        "firstNightReminder": "Cho xem token *BẠN LÀ*, và token Dân làng hoặc Tay sai. Thay thế token Apprentice với Dân làng hoặc Tay Sai. :reminder:",
+        "firstNightReminder": "Cho xem token *BẠN LÀ*, và token Dân làng hoặc Tay sai. Thay thế token Tập sự với Dân làng hoặc Tay Sai. :reminder:",
         "otherNight": 0,
         "otherNightReminder": "",
         "reminders": [
             "Là Apprentice"
         ],
         "setup": false,
-        "ability": "Trong đêm đầu tiên của bạn, bạn nhận được năng lực của Dân làng (nếu là người tốt), hoặc năng lực của Tay sai (nếu là người xấu).",
+        "ability": "Trong đêm đầu tiên của bạn, bạn nhận được năng lực của Dân làng (nếu là người tốt), hoặc năng lực của Tay Sai (nếu là người xấu).",
         "special": null
     },
     {
         "id": "matron",
-        "name": "Bá chủ",
+        "name": "Quản Lý",
         "edition": "bmr",
         "team": "traveller",
         "firstNight": 0,
@@ -902,7 +902,7 @@
     },
     {
         "id": "judge",
-        "name": "Thẩm phán",
+        "name": "Thẩm Phán",
         "edition": "bmr",
         "team": "traveller",
         "firstNight": 0,
@@ -918,7 +918,7 @@
     },
     {
         "id": "bishop",
-        "name": "Giám mục",
+        "name": "Giám Mục",
         "edition": "bmr",
         "team": "traveller",
         "firstNight": 0,
@@ -935,7 +935,7 @@
     },
     {
         "id": "voudon",
-        "name": "Voudon",
+        "name": "Người Tôn Hồn",
         "edition": "bmr",
         "team": "traveller",
         "firstNight": 0,
@@ -949,7 +949,7 @@
     },
     {
         "id": "clockmaker",
-        "name": "Thợ đồng hồ",
+        "name": "Thợ Đồng Hồ",
         "edition": "snv",
         "team": "townsfolk",
         "firstNight": 51,
@@ -958,12 +958,12 @@
         "otherNightReminder": "",
         "reminders": [],
         "setup": false,
-        "ability": "Bạn bắt đầu biết có bao nhiêu bước từ Ác quỷ đến Tay sai gần nhất.",
+        "ability": "Bạn bắt đầu biết có bao nhiêu bước từ Ác Quỷ đến Tay Sai gần nhất.",
         "special": null
     },
     {
         "id": "dreamer",
-        "name": "Mơ mộng",
+        "name": "Mộng Thần",
         "edition": "snv",
         "team": "townsfolk",
         "firstNight": 52,
@@ -977,29 +977,29 @@
     },
     {
         "id": "snakecharmer",
-        "name": "Nuôi rắn",
+        "name": "Người Múa Rắn",
         "edition": "snv",
         "team": "townsfolk",
         "firstNight": 28,
-        "firstNightReminder": "Snake Charmer chọn một người chơi. Nếu họ chọn phải Ác quỷ: Cho thấy token *BẠN LÀ* & token Ác quỷ. Cho thấy ngón cái hướng xuống. Hoán đổi token Snake Charmer & Ác quỷ. Cho Snake Charmer cũ đi ngủ. Đánh thức Ác quỷ cũ. Cho thấy token *BẠN LÀ* và token Snake Charmer & cho thấy ngón cái hướng lên. :reminder:",
+        "firstNightReminder": "Người Múa Rắn chọn một người chơi. Nếu họ chọn phải Ác Quỷ: Cho thấy token *BẠN LÀ* & token Ác Quỷ. Cho thấy ngón cái hướng xuống. Hoán đổi token Người Múa Rắn & Ác Quỷ. Cho Người Múa Rắn cũ đi ngủ. Đánh thức Ác Quỷ cũ. Cho thấy token *BẠN LÀ* và token Người Múa Rắn & cho thấy ngón cái hướng lên. :reminder:",
         "otherNight": 18,
-        "otherNightReminder": "Snake Charmer chọn một người chơi. Nếu họ chọn phải Ác quỷ: Cho thấy token *BẠN LÀ* & token Ác quỷ. Cho thấy ngón cái hướng xuống. Hoán đổi token Snake Charmer & Ác quỷ. Cho Snake Charmer cũ đi ngủ. Đánh thức Ác quỷ cũ. Cho thấy token *BẠN LÀ* và token Snake Charmer & cho thấy ngón cái hướng lên. :reminder:",
+        "otherNightReminder": "Người Múa Rắn chọn một người chơi. Nếu họ chọn phải Ác Quỷ: Cho thấy token *BẠN LÀ* & token Ác Quỷ. Cho thấy ngón cái hướng xuống. Hoán đổi token Người Múa Rắn & Ác Quỷ. Cho Người Múa Rắn cũ đi ngủ. Đánh thức Ác Quỷ cũ. Cho thấy token *BẠN LÀ* và token Người Múa Rắn & cho thấy ngón cái hướng lên. :reminder:",
         "reminders": [
             "Trúng Độc"
         ],
         "setup": false,
-        "ability": "Mỗi đêm, chọn một người sống: Ác quỷ nếu được chọn sẽ hoán đổi nhân vật & phe với bạn & sau đó bị đầu độc.",
+        "ability": "Mỗi đêm, chọn một người sống: Ác Quỷ nếu được chọn sẽ hoán đổi nhân vật & phe với bạn & sau đó bị đầu độc.",
         "special": null
     },
     {
         "id": "mathematician",
-        "name": "Nhà toán học",
+        "name": "Nhà Toán Học",
         "edition": "snv",
         "team": "townsfolk",
         "firstNight": 68,
         "firstNightReminder": "Giơ một số.",
         "otherNight": 89,
-        "otherNightReminder": "Giơ một số.",
+        "otherNightReminder": "Đưa dấu hiệu bằng ngón tay.",
         "reminders": [
             "Bất thường",
             "Bất thường",
@@ -1013,7 +1013,7 @@
     },
     {
         "id": "flowergirl",
-        "name": "Bán hoa",
+        "name": "Người Bán Hoa",
         "edition": "snv",
         "team": "townsfolk",
         "firstNight": 0,
@@ -1025,12 +1025,12 @@
             "Ác Quỷ Không Bỏ Phiếu"
         ],
         "setup": false,
-        "ability": "Mỗi đêm*, bạn biết Ác quỷ có bỏ phiếu sáng nay không.",
+        "ability": "Mỗi đêm*, bạn biết Ác Quỷ có bỏ phiếu sáng nay không.",
         "special": null
     },
     {
         "id": "towncrier",
-        "name": "Mõ làng",
+        "name": "Mõ Làng",
         "edition": "snv",
         "team": "townsfolk",
         "firstNight": 0,
@@ -1042,18 +1042,18 @@
             "Tay Sai Biểu Quyết"
         ],
         "setup": false,
-        "ability": "Mỗi đêm*, bạn biết có Tay sai biểu quyết ngày hôm nay không.",
+        "ability": "Mỗi đêm*, bạn biết có Tay Sai biểu quyết ngày hôm nay không.",
         "special": null
     },
     {
         "id": "oracle",
-        "name": "Tiên tri",
+        "name": "Tiên Tri",
         "edition": "snv",
         "team": "townsfolk",
         "firstNight": 0,
         "firstNightReminder": "",
         "otherNight": 75,
-        "otherNightReminder": "Giơ một số.",
+        "otherNightReminder": "Đưa dấu hiệu bằng ngón tay.",
         "reminders": [],
         "setup": false,
         "ability": "Mỗi đêm*, bạn biết có bao nhiêu người chết theo phe xấu.",
@@ -1061,7 +1061,7 @@
     },
     {
         "id": "savant",
-        "name": "Nhà bác học",
+        "name": "Nhà Bác Học",
         "edition": "snv",
         "team": "townsfolk",
         "firstNight": 0,
@@ -1075,13 +1075,13 @@
     },
     {
         "id": "seamstress",
-        "name": "Thợ may",
+        "name": "Thợ May",
         "edition": "snv",
         "team": "townsfolk",
         "firstNight": 53,
-        "firstNightReminder": "Seamstress có thể chọn 2 người chơi. Gật hoặc lắc đầu. :reminder:",
+        "firstNightReminder": "Thợ May có thể chọn 2 người chơi. Gật hoặc lắc đầu. :reminder:",
         "otherNight": 76,
-        "otherNightReminder": "Seamstress có thể chọn 2 người chơi. Gật hoặc lắc đầu. :reminder:",
+        "otherNightReminder": "Thợ May có thể chọn 2 người chơi. Gật hoặc lắc đầu. :reminder:",
         "reminders": [
             "Hết Năng Lực"
         ],
@@ -1091,13 +1091,13 @@
     },
     {
         "id": "philosopher",
-        "name": "Triết gia",
+        "name": "Triết Gia",
         "edition": "snv",
         "team": "townsfolk",
         "firstNight": 8,
-        "firstNightReminder": "Philosopher có thể chọn một nhân vật. Nếu cần, thay token nhân vật của họ. :reminder:",
+        "firstNightReminder": "Triết Gia có thể chọn một nhân vật. Nếu cần, thay token nhân vật của họ. :reminder:",
         "otherNight": 6,
-        "otherNightReminder": "Philosopher có thể chọn một nhân vật. Nếu cần, thay token nhân vật của họ. :reminder:",
+        "otherNightReminder": "Triết Gia có thể chọn một nhân vật. Nếu cần, thay token nhân vật của họ. :reminder:",
         "reminders": [
             "Say Rượu"
         ],
@@ -1115,7 +1115,7 @@
     },
     {
         "id": "artist",
-        "name": "Họa sĩ",
+        "name": "Họa Sĩ",
         "edition": "snv",
         "team": "townsfolk",
         "firstNight": 0,
@@ -1131,7 +1131,7 @@
     },
     {
         "id": "juggler",
-        "name": "Tung hứng",
+        "name": "Nhà Tung Hứng",
         "edition": "snv",
         "team": "townsfolk",
         "firstNight": 0,
@@ -1151,21 +1151,21 @@
     },
     {
         "id": "sage",
-        "name": "Hiền nhân",
+        "name": "Hiền Nhân",
         "edition": "snv",
         "team": "townsfolk",
         "firstNight": 0,
         "firstNightReminder": "",
         "otherNight": 57,
-        "otherNightReminder": "Nếu Ác quỷ giết Sage, đánh thức họ và chỉ tay vào 2 người chơi trong đó 1 người là Ác quỷ.",
+        "otherNightReminder": "Nếu Ác Quỷ giết Hiền Nhân, đánh thức họ và chỉ tay vào 2 người chơi trong đó 1 người là Ác Quỷ.",
         "reminders": [],
         "setup": false,
-        "ability": "Nếu Ác quỷ giết bạn, bạn biết 1 trong 2 người chơi là Ác quỷ.",
+        "ability": "Nếu Ác Quỷ giết bạn, bạn biết 1 trong 2 người chơi là Ác Quỷ.",
         "special": null
     },
     {
         "id": "mutant",
-        "name": "Đột biến",
+        "name": "Dị Nhân",
         "edition": "snv",
         "team": "outsider",
         "firstNight": 0,
@@ -1179,13 +1179,13 @@
     },
     {
         "id": "sweetheart",
-        "name": "Con cưng",
+        "name": "Người Tình",
         "edition": "snv",
         "team": "outsider",
         "firstNight": 0,
         "firstNightReminder": "",
         "otherNight": 56,
-        "otherNightReminder": "Khi Sweetheart chết, một người bị say rượu ngay lập tức. Nếu bạn chưa làm điều này, hãy làm ngay bây giờ. :reminder:",
+        "otherNightReminder": "Khi Người Tình chết, một người bị say rượu ngay lập tức. Nếu bạn chưa làm điều này, hãy làm ngay bây giờ. :reminder:",
         "reminders": [
             "Say Rượu"
         ],
@@ -1195,7 +1195,7 @@
     },
     {
         "id": "barber",
-        "name": "Thợ cắt tóc",
+        "name": "Thợ Tóc",
         "edition": "snv",
         "team": "outsider",
         "firstNight": 0,
@@ -1206,12 +1206,12 @@
             "Cắt Tóc Tối Nay"
         ],
         "setup": false,
-        "ability": "Nếu bạn chết sáng hoặc tối nay, Ác quỷ có thể chọn hoán đổi nhân vật hai người (không phải Ác quỷ khác).",
+        "ability": "Nếu bạn chết sáng hoặc tối nay, Ác Quỷ có thể chọn hoán đổi nhân vật hai người (không phải Ác Quỷ khác).",
         "special": null
     },
     {
         "id": "klutz",
-        "name": "Hậu đậu",
+        "name": "Kẻ Hậu Đậu",
         "edition": "snv",
         "team": "outsider",
         "firstNight": 0,
@@ -1225,7 +1225,7 @@
     },
     {
         "id": "eviltwin",
-        "name": "Sinh đôi xấu",
+        "name": "Sinh Đôi Xấu",
         "edition": "snv",
         "team": "minion",
         "firstNight": 32,
@@ -1241,13 +1241,13 @@
     },
     {
         "id": "witch",
-        "name": "Phù thủy",
+        "name": "Phù Thủy",
         "edition": "snv",
         "team": "minion",
         "firstNight": 33,
-        "firstNightReminder": "Witch chọn một người chơi. :reminder:",
+        "firstNightReminder": "Phù Thủy chọn một người chơi. :reminder:",
         "otherNight": 22,
-        "otherNightReminder": "Witch chọn một người chơi. :reminder:",
+        "otherNightReminder": "Phù Thủy chọn một người chơi. :reminder:",
         "reminders": [
             "Bị Nguyền"
         ],
@@ -1257,7 +1257,7 @@
     },
     {
         "id": "cerenovus",
-        "name": "Tẩy não",
+        "name": "Kẻ Tẩy Não",
         "edition": "snv",
         "team": "minion",
         "firstNight": 34,
@@ -1273,7 +1273,7 @@
     },
     {
         "id": "pithag",
-        "name": "Pit-Hag",
+        "name": "Bà Rỗ",
         "edition": "snv",
         "team": "minion",
         "firstNight": 0,
@@ -1282,7 +1282,7 @@
         "otherNightReminder": "Pit-Hag chọn một người chơi & một nhân vật. Nếu nhân vật họ chọn không có trong ván chơi: Cho Pit-Hag đi ngủ. Đánh thức người được chọn. Cho thấy token *BẠN LÀ* & token nhân vật mới của họ.",
         "reminders": [],
         "setup": false,
-        "ability": "Mỗi đêm*, chọn một người & một nhân vật họ biến thành (nếu không có trong ván chơi). Nếu Ác quỷ được tạo ra, cái chết đêm nay là ngẫu nhiên.",
+        "ability": "Mỗi đêm*, chọn một người & một nhân vật họ biến thành (nếu không có trong ván chơi). Nếu Ác Quỷ được tạo ra, cái chết đêm nay là ngẫu nhiên.",
         "special": null
     },
     {
@@ -1310,7 +1310,7 @@
         "firstNight": 0,
         "firstNightReminder": "",
         "otherNight": 44,
-        "otherNightReminder": "Vigormortis chọn một người chơi. :reminder: Nếu người đó là Tay sai, đầu độc một Dân làng kế bên. :reminder: :reminder:",
+        "otherNightReminder": "Vigormortis chọn một người chơi. :reminder: Nếu người đó là Tay Sai, đầu độc một Dân làng kế bên. :reminder: :reminder:",
         "reminders": [
             "Chết",
             "Có Năng Lực",
@@ -1321,7 +1321,7 @@
             "Trúng Độc"
         ],
         "setup": true,
-        "ability": "Mỗi đêm*, chọn một người: họ chết. Tay sai bạn giết sẽ giữ năng lực của họ & đầu độc 1 hàng xóm Dân làng. [-1 Ngoại lai]",
+        "ability": "Mỗi đêm*, chọn một người: họ chết. Tay Sai bạn giết sẽ giữ năng lực của họ & đầu độc 1 hàng xóm Dân làng. [-1 Ngoại lai]",
         "special": null
     },
     {
@@ -1360,7 +1360,7 @@
     },
     {
         "id": "barista",
-        "name": "Thợ pha cà phê",
+        "name": "Người Phục Vụ",
         "edition": "snv",
         "team": "traveller",
         "firstNight": 4,
@@ -1379,7 +1379,7 @@
     },
     {
         "id": "harlot",
-        "name": "Gái điếm",
+        "name": "Gái Điếm",
         "edition": "snv",
         "team": "traveller",
         "firstNight": 0,
@@ -1396,7 +1396,7 @@
     },
     {
         "id": "butcher",
-        "name": "Hàng thịt",
+        "name": "Người Bán Thịt",
         "edition": "snv",
         "team": "traveller",
         "firstNight": 0,
@@ -1410,7 +1410,7 @@
     },
     {
         "id": "bonecollector",
-        "name": "Nhà sưu tầm xương",
+        "name": "Kẻ Tầm Xương",
         "edition": "snv",
         "team": "traveller",
         "firstNight": 0,
@@ -1427,7 +1427,7 @@
     },
     {
         "id": "deviant",
-        "name": "Kẻ lệch lạc",
+        "name": "Kẻ Bất Thường",
         "edition": "snv",
         "team": "traveller",
         "firstNight": 0,
@@ -1441,11 +1441,11 @@
     },
     {
         "id": "noble",
-        "name": "Quý tộc",
+        "name": "Quý Tộc",
         "edition": "",
         "team": "townsfolk",
         "firstNight": 56,
-        "firstNightReminder": "Chỉ vào ba người được đánh dấu *BIẾT*.",
+        "firstNightReminder": "Chỉ tay vào ba người chơi được đánh dấu *BIẾT*.",
         "otherNight": 0,
         "otherNightReminder": "",
         "reminders": [
@@ -1459,7 +1459,7 @@
     },
     {
         "id": "bountyhunter",
-        "name": "Thợ săn tiền thưởng",
+        "name": "Thợ Săn Thưởng",
         "edition": "",
         "team": "townsfolk",
         "firstNight": 60,
@@ -1475,7 +1475,7 @@
     },
     {
         "id": "pixie",
-        "name": "Tiểu tiên",
+        "name": "Tiểu Tiên",
         "edition": "",
         "team": "townsfolk",
         "firstNight": 39,
@@ -1492,7 +1492,7 @@
     },
     {
         "id": "general",
-        "name": "Đại tướng",
+        "name": "Đại Tướng",
         "edition": "",
         "team": "townsfolk",
         "firstNight": 66,
@@ -1506,39 +1506,39 @@
     },
     {
         "id": "preacher",
-        "name": "Mục sư",
+        "name": "Mục Sư",
         "edition": "",
         "team": "townsfolk",
         "firstNight": 20,
-        "firstNightReminder": "Preacher chọn một người. :reminder: Nếu họ chọn trúng Tay sai: Cho Preacher đi ngủ. Gọi mục tiêu dậy. Cho xem token *NHÂN VẬT NÀY CHỌN BẠN* & Preacher.",
+        "firstNightReminder": "Preacher chọn một người chơi. :reminder: Nếu họ chọn phải tay sai: Cho Preacher đi ngủ. Đánh thức người được chọn. Cho thấy token *NHÂN VẬT NÀY CHỌN BẠN* và token Preacher.",
         "otherNight": 10,
-        "otherNightReminder": "Preacher chọn một người. :reminder: Nếu họ chọn trúng Tay sai: Cho Preacher đi ngủ. Gọi mục tiêu dậy. Cho xem token *NHÂN VẬT NÀY CHỌN BẠN* & Preacher.",
+        "otherNightReminder": "Preacher chọn một người chơi. :reminder: Nếu họ chọn phải tay sai: Cho Preacher đi ngủ. Đánh thức người được chọn. Cho thấy token *NHÂN VẬT NÀY CHỌN BẠN* và token Preacher.",
         "reminders": [
             "Hết Năng Lực",
             "Hết Năng Lực",
             "Hết Năng Lực"
         ],
         "setup": false,
-        "ability": "Mỗi đêm, chọn một người: Tay sai được chọn sẽ biết được điều này. Tất cả Tay sai được chọn sẽ mất đi năng lực của mình.",
+        "ability": "Mỗi đêm, chọn một người: Tay Sai được chọn sẽ biết được điều này. Tất cả Tay Sai được chọn sẽ mất đi năng lực của mình.",
         "special": null
     },
     {
         "id": "king",
-        "name": "Ông vua",
+        "name": "Nhà Vua",
         "edition": "",
         "team": "townsfolk",
         "firstNight": 16,
-        "firstNightReminder": "Đánh thức Ác quỷ: Cho xem token *NGƯỜI NÀY LÀ* và token nhân vật King, và chỉ tay vào King.",
+        "firstNightReminder": "Đánh thức Ác quỷ. Cho thấy token *NGƯỜI CHƠI NÀY LÀ* và token nhân vật King, và chỉ tay vào người chơi đó.",
         "otherNight": 80,
-        "otherNightReminder": "Nếu số người chết bằng hoặc nhiều hơn số người còn sống, cho xem token nhân vật của một người còn sống.",
+        "otherNightReminder": "Nếu số người chết bằng hoặc nhiều hơn số người còn sống, cho thấy token nhân vật của một người chơi còn sống bất kì.",
         "reminders": [],
         "setup": false,
-        "ability": "Mỗi đêm, nếu số người chết bằng hoặc nhiều hơn số người còn sống, bạn sẽ biết được một nhân vật còn sống. Ác quỷ biết bạn là King.",
+        "ability": "Mỗi đêm, nếu số người chết bằng hoặc nhiều hơn số người còn sống, bạn sẽ biết được một nhân vật còn sống. Ác Quỷ biết bạn là Nhà Vua.",
         "special": null
     },
     {
         "id": "balloonist",
-        "name": "Khinh khí cầu gia",
+        "name": "Khí Cầu Gia",
         "edition": "",
         "team": "townsfolk",
         "firstNight": 57,
@@ -1554,7 +1554,7 @@
     },
     {
         "id": "cultleader",
-        "name": "Trưởng giáo phái",
+        "name": "Trưởng Giáo Hội",
         "edition": "",
         "team": "townsfolk",
         "firstNight": 62,
@@ -1568,7 +1568,7 @@
     },
     {
         "id": "lycanthrope",
-        "name": "Người sói",
+        "name": "Người Sói",
         "edition": "",
         "team": "townsfolk",
         "firstNight": 0,
@@ -1580,12 +1580,12 @@
             "Chết"
         ],
         "setup": false,
-        "ability": "Mỗi đêm*, chọn một người sống. Nếu là phe tốt, họ chết & Ác quỷ không giết người tối nay. Một người tốt bị nhìn thấy là phe xấu.",
+        "ability": "Mỗi đêm*, chọn một người sống. Nếu là phe tốt, họ chết & Ác Quỷ không giết người tối nay. Một người tốt bị nhìn thấy là phe xấu.",
         "special": null
     },
     {
         "id": "amnesiac",
-        "name": "Mất trí nhớ",
+        "name": "Người Đãng Trí",
         "edition": "",
         "team": "townsfolk",
         "firstNight": 42,
@@ -1607,19 +1607,19 @@
         "edition": "",
         "team": "townsfolk",
         "firstNight": 61,
-        "firstNightReminder": "Nightwatchman có thể chọn một người. Cho Nightwatchman đi ngủ. Gọi mục tiêu dậy. Cho xem token *NGƯỜI NÀY LÀ* & Nightwatchman, và chỉ vào Nightwatchman. :reminder:",
+        "firstNightReminder": "Nightwatchman có thể chọn một người chơi :reminder: Cho Nightwatchman đi ngủ. Đánh thức người được chọn và cho họ thấy token *NGƯỜI CHƠI NÀY LÀ* và token Nightwatchman và chỉ tay vào người đó.",
         "otherNight": 82,
-        "otherNightReminder": "Nightwatchman có thể chọn một người. Cho Nightwatchman đi ngủ. Gọi mục tiêu dậy. Cho xem token *NGƯỜI NÀY LÀ* & Nightwatchman, và chỉ vào Nightwatchman. :reminder:",
+        "otherNightReminder": "Nightwatchman có thể chọn một người chơi :reminder: Cho Nightwatchman đi ngủ. Đánh thức người được chọn và cho họ thấy token *NGƯỜI CHƠI NÀY LÀ* và token Nightwatchman và chỉ tay vào người đó.",
         "reminders": [
             "Hết Năng Lực"
         ],
         "setup": false,
-        "ability": "Một lần trong ván chơi, vào ban đêm, chọn một người: họ biết bạn là Nightwatchman.",
+        "ability": "Một lần trong ván chơi, vào ban đêm, chọn một người: họ biết bạn là Người Gác Đêm.",
         "special": null
     },
     {
         "id": "engineer",
-        "name": "Kĩ sư",
+        "name": "Kĩ Sư",
         "edition": "",
         "team": "townsfolk",
         "firstNight": 19,
@@ -1630,12 +1630,12 @@
             "Hết Năng Lực"
         ],
         "setup": false,
-        "ability": "Một lần trong trò chơi, trong đêm, chọn những Tay sai hoặc Ác quỷ nào có trong trò chơi.",
+        "ability": "Một lần trong trò chơi, trong đêm, chọn những Tay Sai hoặc Ác Quỷ nào có trong trò chơi.",
         "special": null
     },
     {
         "id": "fisherman",
-        "name": "Ngư dân",
+        "name": "Ngư Dân",
         "edition": "",
         "team": "townsfolk",
         "firstNight": 0,
@@ -1651,23 +1651,23 @@
     },
     {
         "id": "huntsman",
-        "name": "Thợ săn",
+        "name": "Thợ Săn",
         "edition": "",
         "team": "townsfolk",
         "firstNight": 40,
-        "firstNightReminder": "Huntsman có thể chọn một người chơi. :reminder: Nếu người chơi đó là Damsel: Cho Huntsman đi ngủ. Đánh thức Damsel and cho họ thấy token *BẠN LÀ* và token nhân vật mới của họ.",
+        "firstNightReminder": "Huntsman có thể chọn một người chơi. :reminder: Nếu người chơi đó là Damsel: Cho Huntsman đi ngủ. Đánh thức Damsel and cho họ thấy token thông tin *BẠN LÀ* and token nhân vật mới của họ.",
         "otherNight": 61,
-        "otherNightReminder": "Huntsman có thể chọn một người chơi. :reminder: Nếu người chơi đó là Damsel: Cho Huntsman đi ngủ. Đánh thức Damsel and cho họ thấy token thông tin *BẠN LÀ* và token nhân vật mới của họ.",
+        "otherNightReminder": "Huntsman có thể chọn một người chơi. :reminder: Nếu người chơi đó là Damsel: Cho Huntsman đi ngủ. Đánh thức Damsel and cho họ thấy token thông tin *BẠN LÀ* and token nhân vật mới của họ.",
         "reminders": [
             "Hết Năng Lực"
         ],
         "setup": true,
-        "ability": "Một lần trong trò chơi, vào ban đêm, chọn một người chơi còn sống: Damsel, nếu được chọn, trở thành một Dân làng không có trong ván chơi. [+Damsel]",
+        "ability": "Một lần trong trò chơi, vào ban đêm, chọn một người chơi còn sống: Thiếu Nữ, nếu được chọn, trở thành một Dân làng không có trong ván chơi. [+Thiếu Nữ]",
         "special": null
     },
     {
         "id": "alchemist",
-        "name": "Nhà giả kim",
+        "name": "Nhà Giả Kim",
         "edition": "",
         "team": "townsfolk",
         "firstNight": 9,
@@ -1676,7 +1676,7 @@
         "otherNightReminder": "",
         "reminders": [],
         "setup": false,
-        "ability": "Bạn có năng lực của Tay sai. Khi dùng nó, Người kể chuyện có thể nhắc bạn đưa ra lựa chọn khác.",
+        "ability": "Bạn có năng lực của Tay Sai. Khi dùng nó, Người kể chuyện có thể nhắc bạn đưa ra lựa chọn khác.",
         "special": [
             {
                 "type": "reveal",
@@ -1689,7 +1689,7 @@
     },
     {
         "id": "farmer",
-        "name": "Nông dân",
+        "name": "Nông Dân",
         "edition": "",
         "team": "townsfolk",
         "firstNight": 0,
@@ -1698,12 +1698,12 @@
         "otherNightReminder": "Nếu Farmer chết tối nay, gọi một người tốt còn sống dậy. Cho xem token *BẠN LÀ* và token Farmer.",
         "reminders": [],
         "setup": false,
-        "ability": "Khi bạn chết trong đêm, một người tốt còn sống biến thành Farmer.",
+        "ability": "Khi bạn chết trong đêm, một người tốt còn sống biến thành Nông Dân.",
         "special": null
     },
     {
         "id": "magician",
-        "name": "Ảo thuật gia",
+        "name": "Ảo Thuật Gia",
         "edition": "",
         "team": "townsfolk",
         "firstNight": 12,
@@ -1712,12 +1712,12 @@
         "otherNightReminder": "",
         "reminders": [],
         "setup": false,
-        "ability": "Ác quỷ nghĩ bạn là một Tay sai. Tay sai nghĩ bạn là một Ác quỷ.",
+        "ability": "Ác Quỷ nghĩ bạn là một Tay Sai. Tay Sai nghĩ bạn là một Ác Quỷ.",
         "special": null
     },
     {
         "id": "choirboy",
-        "name": "Ca đoàn",
+        "name": "Ca Đoàn Nhí",
         "edition": "",
         "team": "townsfolk",
         "firstNight": 0,
@@ -1726,28 +1726,28 @@
         "otherNightReminder": "Nếu Ác quỷ giết King, chỉ vào người chơi Ác quỷ.",
         "reminders": [],
         "setup": true,
-        "ability": "Nếu Ác quỷ giết King, bạn biết người nào là Ác quỷ. [+ King]",
+        "ability": "Nếu Ác Quỷ giết Nhà Vua, bạn biết người nào là Ác Quỷ. [+ Nhà Vua]",
         "special": null
     },
     {
         "id": "poppygrower",
-        "name": "Người trồng hoa",
+        "name": "Người Trồng Cần",
         "edition": "",
         "team": "townsfolk",
         "firstNight": 10,
-        "firstNightReminder": "Bỏ qua thông tin Tay sai và Ác quỷ. Đánh thức Ác quỷ, cho xem token *NHỮNG NHÂN VẬT NÀY KHÔNG CÓ TRONG VÁN CHƠI*. Cho xem 3 token nhân vật tốt không có trong ván chơi.",
+        "firstNightReminder": "Không cho thông tin Tay sai và Ác quỷ. Đánh thức Ác quỷ, cho xem token thông tin *NHỮNG NHÂN VẬT NÀY KHÔNG CÓ TRONG VÁN CHƠI* và ba token nhân vật phe tốt không có trong ván chơi.",
         "otherNight": 7,
-        "otherNightReminder": "Nếu Poppy Grower chết sáng hoặc tối nay, đánh thức tất cả Tay sai. Cho xem token *ĐÂY LÀ ÁC QUỶ*. Chỉ vào Ác quỷ. Cho các Tay sai đi ngủ. Đánh thức Ác quỷ. Cho xem token *ĐÂY LÀ TAY SAI CỦA BẠN*. Chỉ vào các Tay sai.",
+        "otherNightReminder": "Nếu Poppy Grower chết sáng nay hoặc đêm nay, đánh thức các Tay sai, cho thấy token thông tin *ĐÂY LÀ ÁC QUỶ* and chỉ tay vào người đó. Cho các Tay sai đi ngủ. Đánh thức Ác quỷ, cho thấy token thông tin *ĐÂY LÀ TAY SAI CỦA BẠN* and chỉ tay vào các Tay sai. Cho Ác quỷ đi ngủ.",
         "reminders": [
             "Xấu Thức Dậy"
         ],
         "setup": false,
-        "ability": "Tay sai & Ác quỷ không biết nhau. Nếu bạn chết, họ sẽ biết nhau ngay đêm đó.",
+        "ability": "Tay Sai & Ác Quỷ không biết nhau. Nếu bạn chết, họ sẽ biết nhau ngay đêm đó.",
         "special": null
     },
     {
         "id": "atheist",
-        "name": "Vô thần",
+        "name": "Kẻ Vô Thần",
         "edition": "",
         "team": "townsfolk",
         "firstNight": 0,
@@ -1761,7 +1761,7 @@
     },
     {
         "id": "cannibal",
-        "name": "Ăn thịt người",
+        "name": "Kẻ Ăn Người",
         "edition": "",
         "team": "townsfolk",
         "firstNight": 0,
@@ -1778,21 +1778,21 @@
     },
     {
         "id": "snitch",
-        "name": "Mách lẻo",
+        "name": "Kẻ Mách Lẻo",
         "edition": "",
         "team": "outsider",
         "firstNight": 13,
-        "firstNightReminder": "Đánh thức từng Tay sai. Cho xem token *NHỮNG NHÂN VẬT NÀY KHÔNG CÓ TRONG VÁN CHƠI*. Cho xem ba token nhân vật không có trong ván chơi.",
+        "firstNightReminder": "Đánh thức từng Tay sai. Cho thấy token *NHỮNG NHÂN VẬT NÀY KHÔNG CÓ TRONG VÁN CHƠI* và ba token nhân vật đó. Cho từng Tay sai đi ngủ.",
         "otherNight": 0,
         "otherNightReminder": "",
         "reminders": [],
         "setup": false,
-        "ability": "Mỗi Tay sai nhận được 3 nhân vật ngoài ván chơi.",
+        "ability": "Mỗi Tay Sai nhận được 3 nhân vật ngoài ván chơi.",
         "special": null
     },
     {
         "id": "acrobat",
-        "name": "Nghệ sĩ xiếc",
+        "name": "Nghệ Sĩ Xiếc",
         "edition": "",
         "team": "townsfolk",
         "firstNight": 0,
@@ -1809,7 +1809,7 @@
     },
     {
         "id": "puzzlemaster",
-        "name": "Bậc thầy câu đố",
+        "name": "Thần Giải Đố",
         "edition": "",
         "team": "outsider",
         "firstNight": 0,
@@ -1821,12 +1821,12 @@
             "Đã Đoán"
         ],
         "setup": false,
-        "ability": "Có 1 người bị say rượu, kể cả khi bạn chết. Nếu bạn đoán (một lần) đúng người đó là ai, biết ai là Ác quỷ, nhưng đoán sai thì sẽ nhận thông tin sai.",
+        "ability": "Có 1 người bị say rượu, kể cả khi bạn chết. Nếu bạn đoán (một lần) đúng người đó là ai, biết ai là Ác Quỷ, nhưng đoán sai thì sẽ nhận thông tin sai.",
         "special": null
     },
     {
         "id": "heretic",
-        "name": "Dị giáo",
+        "name": "Kẻ Dị Giáo",
         "edition": "",
         "team": "outsider",
         "firstNight": 0,
@@ -1840,7 +1840,7 @@
     },
     {
         "id": "damsel",
-        "name": "Thiếu nữ",
+        "name": "Thiếu Nữ",
         "edition": "",
         "team": "outsider",
         "firstNight": 41,
@@ -1851,12 +1851,12 @@
             "Đã Đoán"
         ],
         "setup": false,
-        "ability": "Tất cả Tay sai biết có Damsel trong trò chơi. Nếu một Tay sai công khai đoán bạn (một lần), phe của bạn thua.",
+        "ability": "Tất cả Tay Sai biết có Thiếu Nữ trong trò chơi. Nếu một Tay Sai công khai đoán bạn (một lần), phe của bạn thua.",
         "special": null
     },
     {
         "id": "golem",
-        "name": "Golem",
+        "name": "Người Bùn",
         "edition": "",
         "team": "outsider",
         "firstNight": 0,
@@ -1867,12 +1867,12 @@
             "Không Được Biểu Quyết"
         ],
         "setup": false,
-        "ability": "Bạn chỉ có thể biểu quyết một lần trong trò chơi. Khi bạn làm vậy, nếu người bị biểu quyết không phải là Ác quỷ, họ chết.",
+        "ability": "Bạn chỉ có thể biểu quyết một lần trong trò chơi. Khi bạn làm vậy, nếu người bị biểu quyết không phải là Ác Quỷ, họ chết.",
         "special": null
     },
     {
         "id": "politician",
-        "name": "Chính trị gia",
+        "name": "Chính Trị Gia",
         "edition": "",
         "team": "outsider",
         "firstNight": 0,
@@ -1886,11 +1886,11 @@
     },
     {
         "id": "widow",
-        "name": "Góa phụ",
+        "name": "Góa Phụ",
         "edition": "",
         "team": "minion",
         "firstNight": 25,
-        "firstNightReminder": "Cho Widow xem Cấm Thư bao lâu tùy họ. Widow chọn một người. :reminder: Cho Widow đi ngủ. Gọi người được đánh dấu *BIẾT* dậy & cho xem token Widow. :reminder:",
+        "firstNightReminder": "Cho Widow nhìn vào Cấm thử bao lâu tùy họ. Widow chọn một người chơi. :reminder:",
         "otherNight": 0,
         "otherNightReminder": "",
         "reminders": [
@@ -1898,12 +1898,12 @@
             "Biết"
         ],
         "setup": false,
-        "ability": "Vào đêm đầu tiên của bạn, nhìn vào Cấm thư & chọn một người: họ bị đầu độc. 1 người tốt biết có Widow trong ván chơi.",
+        "ability": "Vào đêm đầu tiên của bạn, nhìn vào Cấm thư & chọn một người: họ bị đầu độc. 1 người tốt biết có Góa Phụ trong ván chơi.",
         "special": null
     },
     {
         "id": "fearmonger",
-        "name": "Kẻ gây hãi",
+        "name": "Kẻ Gây Hãi",
         "edition": "",
         "team": "minion",
         "firstNight": 35,
@@ -1919,7 +1919,7 @@
     },
     {
         "id": "psychopath",
-        "name": "Người tâm thần",
+        "name": "Kẻ Vô Cảm",
         "edition": "",
         "team": "minion",
         "firstNight": 0,
@@ -1933,7 +1933,7 @@
     },
     {
         "id": "goblin",
-        "name": "Yêu tinh",
+        "name": "Yêu Tinh",
         "edition": "",
         "team": "minion",
         "firstNight": 0,
@@ -1944,18 +1944,18 @@
             "Nhận"
         ],
         "setup": false,
-        "ability": "Nếu bạn công khai nhận là Goblin khi bị biểu quyết & bị hành quyết hôm đó, phe của bạn thắng.",
+        "ability": "Nếu bạn công khai nhận là Yêu Tinh khi bị biểu quyết & bị hành quyết hôm đó, phe của bạn thắng.",
         "special": null
     },
     {
         "id": "mezepheles",
-        "name": "Kẻ chiêu mộ",
+        "name": "Kẻ Giao Ước",
         "edition": "",
         "team": "minion",
         "firstNight": 37,
         "firstNightReminder": "Cho xem từ bí mật.",
         "otherNight": 27,
-        "otherNightReminder": "Nếu người tốt nói từ bí mật, gọi người đó dậy. Cho xem token *BẠN LÀ* & giơ ngón cái xuống. :reminder: :reminder:",
+        "otherNightReminder": "Nếu một người chơi được đánh dấu bằng gợi nhớ *THÀNH NGƯỜI XẤU*, đánh thức họ. Cho họ thấy token thông tin *BẠN LÀ* and ngón tay cái hướng xuống. Mezepheles mất đi năng lực. :reminder:",
         "reminders": [
             "Thành Người Xấu",
             "Hết Năng Lực"
@@ -1966,16 +1966,16 @@
     },
     {
         "id": "marionette",
-        "name": "Con rối",
+        "name": "Con Rối",
         "edition": "",
         "team": "minion",
         "firstNight": 18,
-        "firstNightReminder": "Đánh thức Ác quỷ. Cho xem token *NGƯỜI NÀY LÀ* & Marionette. Chỉ vào Marionette.",
+        "firstNightReminder": "Đánh thức Ác quỷ. Chỉ tay vào người chơi đánh dấu *LÀ MARIONETTE* and cho thấy token *NGƯỜI CHƠI NÀY LÀ* and token nhân vật Marionette.",
         "otherNight": 0,
         "otherNightReminder": "",
         "reminders": [],
         "setup": true,
-        "ability": "Bạn nghĩ bạn là nhân vật phe tốt, nhưng bạn không phải. Ác quỷ biết bạn là ai. [Bạn ngồi kế bên Ác quỷ]",
+        "ability": "Bạn nghĩ bạn là nhân vật phe tốt, nhưng bạn không phải. Ác Quỷ biết bạn là ai. [Bạn ngồi kế bên Ác Quỷ]",
         "special": [
             {
                 "type": "selection",
@@ -1992,7 +1992,7 @@
     },
     {
         "id": "boomdandy",
-        "name": "Kẻ giữ bom",
+        "name": "Kẻ Ôm Bom",
         "edition": "",
         "team": "minion",
         "firstNight": 0,
@@ -2010,12 +2010,12 @@
         "edition": "",
         "team": "demon",
         "firstNight": 21,
-        "firstNightReminder": "Gọi Tay sai dậy. Họ chọn một người. :reminder: Cho Tay sai ngủ. Gọi mục tiêu dậy. Cho xem token *BẠN LÀ* & Lil' Monsta.",
+        "firstNightReminder": "Đánh thức tất cả Tay sai, cho họ chọn người trông trẻ. :reminder:",
         "otherNight": 48,
-        "otherNightReminder": "Gọi Tay sai dậy. Họ chọn một người. :reminder: Cho Tay sai ngủ. Gọi mục tiêu dậy. Cho xem token *BẠN LÀ* & Lil' Monsta. Một người có thể chết. :reminder:",
+        "otherNightReminder": "Đánh thức tất cả Tay sai, cho họ chọn người trông trẻ. :reminder: Một người chơi bất kì có thể chết. :reminder:",
         "reminders": [],
         "setup": true,
-        "ability": "Mỗi đêm, Tay sai chọn người trông Lil' Monsta & \"chính là Ác quỷ\". Mỗi đêm*, một người có thể chết. [+1 Tay sai]",
+        "ability": "Mỗi đêm, Tay Sai chọn người trông Lil' Monsta & \"chính là Ác Quỷ\". Mỗi đêm*, một người có thể chết. [+1 Tay Sai]",
         "special": [
             {
                 "type": "selection",
@@ -2080,7 +2080,7 @@
             "Sắp Chết"
         ],
         "setup": true,
-        "ability": "Mỗi đêm*, một người có thể chết. Hành quyết thất bại khi tất cả người xấu bỏ phiếu. Bạn cũng được tính là Tay sai. [Hầu hết nguời chơi sẽ là Legion]",
+        "ability": "Mỗi đêm*, một người có thể chết. Hành quyết thất bại khi tất cả người xấu bỏ phiếu. Bạn cũng được tính là Tay Sai. [Hầu hết nguời chơi sẽ là Legion]",
         "special": null
     },
     {
@@ -2089,9 +2089,9 @@
         "edition": "",
         "team": "demon",
         "firstNight": 69,
-        "firstNightReminder": "Thông báo có Leviathan trong trò chơi. :reminder:",
+        "firstNightReminder": "Tuyên bố \"Có Leviathan trong ván chơi.\" Đánh dấu nhân vật Leviathan với token ghi nhớ *NGÀY 1*. :reminder:",
         "otherNight": 90,
-        "otherNightReminder": "Thay thế token ghi chú tới ngày tương ứng. :reminder: Bạn có thể thông báo có Leviathan trong trò chơi.",
+        "otherNightReminder": "Tùy Người kể truyện, tuyên bố \"Có Leviathan trong ván chơi.\" Thay token ghi nhớ. :reminder:",
         "reminders": [
             "Ngày 1",
             "Ngày 2",
@@ -2106,7 +2106,7 @@
     },
     {
         "id": "riot",
-        "name": "Nổi loạn",
+        "name": "Riot",
         "edition": "",
         "team": "demon",
         "firstNight": 0,
@@ -2119,12 +2119,12 @@
             "Ngày 3"
         ],
         "setup": true,
-        "ability": "Vào ngày thứ 3, tất cả Tay sai trở thành Riot & người được biểu quyết chết nhưng phải biểu quyết một người sống ngay lập tức. Điều này là bắt buộc.",
+        "ability": "Vào ngày thứ 3, tất cả Tay Sai trở thành Riot & người được biểu quyết chết nhưng phải biểu quyết một người sống ngay lập tức. Điều này là bắt buộc.",
         "special": null
     },
     {
         "id": "gangster",
-        "name": "Xã hội đen",
+        "name": "Giang Hồ",
         "edition": "",
         "team": "traveller",
         "firstNight": 0,
@@ -2138,13 +2138,13 @@
     },
     {
         "id": "organgrinder",
-        "name": "Nhạc công đường phố",
+        "name": "Kẻ Quay Đàn Dạo",
         "edition": "",
         "team": "minion",
         "firstNight": 30,
-        "firstNightReminder": "Organ Grinder có thể gật đầu chọn bị say rượu, hay lắc đầu chọn được tỉnh táo. :reminder:",
+        "firstNightReminder": "Kẻ Quay Đàn Dạo có thể gật đầu chọn bị say rượu, hay lắc đầu chọn được tỉnh táo. :reminder:",
         "otherNight": 20,
-        "otherNightReminder": "Organ Grinder có thể gật đầu chọn bị say rượu, hay lắc đầu chọn được tỉnh táo. :reminder:",
+        "otherNightReminder": "Kẻ Quay Đàn Dạo có thể gật đầu chọn bị say rượu, hay lắc đầu chọn được tỉnh táo. :reminder:",
         "reminders": [
             "Sắp Chết",
             "Say Rượu"
@@ -2155,25 +2155,25 @@
     },
     {
         "id": "vizier",
-        "name": "Tể tướng",
+        "name": "Tể Tướng",
         "edition": "",
         "team": "minion",
         "firstNight": 70,
-        "firstNightReminder": "Thông báo ai là Vizier.",
+        "firstNightReminder": "Thông báo người là Vizier cho mọi người biết.",
         "otherNight": 0,
         "otherNightReminder": "",
         "reminders": [],
         "setup": false,
-        "ability": "Tất cả người chơi biết bạn là Vizier. Bạn không thể chết vào ban ngày. Nếu phe tốt bỏ phiếu, bạn có thể chọn để hành quyết ngay lâp tức.",
+        "ability": "Tất cả người chơi biết bạn là Tể Tướng. Bạn không thể chết vào ban ngày. Nếu phe tốt bỏ phiếu, bạn có thể chọn để hành quyết ngay lâp tức.",
         "special": null
     },
     {
         "id": "knight",
-        "name": "Hiệp sỹ",
+        "name": "Hiệp Sĩ",
         "edition": "",
         "team": "townsfolk",
         "firstNight": 55,
-        "firstNightReminder": "Chỉ tay vào hai người được đánh dấu *BIẾT*.",
+        "firstNightReminder": "Chỉ tay vào hai người chơi không phải là Ác quỷ mà được đánh dấu *BIẾT*.",
         "otherNight": 0,
         "otherNightReminder": "",
         "reminders": [
@@ -2181,16 +2181,16 @@
             "Biết"
         ],
         "setup": false,
-        "ability": "Bạn bắt đầu biết 2 người chơi không phải là Ác quỷ.",
+        "ability": "Bạn bắt đầu biết 2 người chơi không phải là Ác Quỷ.",
         "special": null
     },
     {
         "id": "steward",
-        "name": "Quản lý",
+        "name": "Tiếp Viên",
         "edition": "",
         "team": "townsfolk",
         "firstNight": 54,
-        "firstNightReminder": "Chỉ tay vào người được đánh dấu *BIẾT*.",
+        "firstNightReminder": "Chỉ tay vào người chơi phe tốt đánh dấu *BIẾT*.",
         "otherNight": 0,
         "otherNightReminder": "",
         "reminders": [
@@ -2202,7 +2202,7 @@
     },
     {
         "id": "highpriestess",
-        "name": "Nữ thượng tế",
+        "name": "Nữ Tư Tế",
         "edition": "",
         "team": "townsfolk",
         "firstNight": 65,
@@ -2216,7 +2216,7 @@
     },
     {
         "id": "harpy",
-        "name": "Harpy",
+        "name": "Người Chim",
         "edition": "",
         "team": "minion",
         "firstNight": 36,
@@ -2233,27 +2233,27 @@
     },
     {
         "id": "plaguedoctor",
-        "name": "Bác sĩ dịch hạch",
+        "name": "Bác Sĩ Hạch",
         "edition": "",
         "team": "outsider",
         "firstNight": 0,
         "firstNightReminder": "",
         "otherNight": 0,
-        "otherNightReminder": "Nếu Plague Doctor chết, Người kể chuyện nhận được năng lực của một Tay sai. Nếu bạn chưa làm điều này, làm vậy ngay. :reminder:",
+        "otherNightReminder": "Khi Plague Doctor chết, Người kể truyện nhận được năng lực của một Tay sai. Nếu bạn chưa thực hiện năng lực này, thực hiện nó ngay lập tức.",
         "reminders": [
             "Năng Lực Người Kể Chuyện"
         ],
         "setup": false,
-        "ability": "Khi bạn chết, Người kể chuyện nhận được một năng lực của Tay sai.",
+        "ability": "Khi bạn chết, Người kể chuyện nhận được một năng lực của Tay Sai.",
         "special": null
     },
     {
         "id": "shugenja",
-        "name": "Shugenja",
+        "name": "Tu Nghiệm Giả",
         "edition": "",
         "team": "townsfolk",
         "firstNight": 58,
-        "firstNightReminder": "Chỉ hướng thuận hay ngược chiều đồng hồ.",
+        "firstNightReminder": "Chỉ theo hướng thuận hay ngược chiều đồng hồ trong vòng tròn.",
         "otherNight": 0,
         "otherNightReminder": "",
         "reminders": [],
@@ -2279,7 +2279,7 @@
     },
     {
         "id": "hatter",
-        "name": "Thợ làm mũ",
+        "name": "Thợ Làm Mũ",
         "edition": "",
         "team": "outsider",
         "firstNight": 0,
@@ -2290,7 +2290,7 @@
             "Uống Trà Tối Nay"
         ],
         "setup": false,
-        "ability": "Nếu bạn chết sáng hoặc tối nay, Tay sai & Ác quỷ có thể chọn Tay sai & Ác quỷ mới để biến thành.",
+        "ability": "Nếu bạn chết sáng hoặc tối nay, Tay Sai & Ác Quỷ có thể chọn Tay Sai & Ác Quỷ mới để biến thành.",
         "special": null
     },
     {
@@ -2299,30 +2299,30 @@
         "edition": "",
         "team": "demon",
         "firstNight": 2,
-        "firstNightReminder": "Kazali chọn những ai là Tay sai nào. Gọi từng mục tiêu dậy. Cho xem token *BẠN LÀ* và nhân vật Tay sai & giơ ngón cái xuống.",
+        "firstNightReminder": "Đánh thức Kazali, cho họ chọn Tay sai.",
         "otherNight": 50,
-        "otherNightReminder": "Kazali chọn một người. :reminder:",
+        "otherNightReminder": "Ác quỷ Kazali chọn một người chơi bất kì. :reminder: ",
         "reminders": [
             "Chết"
         ],
         "setup": true,
-        "ability": "Mỗi đêm*, chọn một người: họ chết. [Bạn chọn người chơi và nhân vật Tay sai họ trở thành. -? đến +? Ngoại lai]",
+        "ability": "Mỗi đêm*, chọn một người: họ chết. [Bạn chọn người chơi và nhân vật Tay Sai họ trở thành. -? đến +? Ngoại lai]",
         "special": null
     },
     {
         "id": "villageidiot",
-        "name": "Ngố làng",
+        "name": "Ngố Làng",
         "edition": "",
         "team": "townsfolk",
         "firstNight": 59,
-        "firstNightReminder": "Nếu có nhiều Village Idiot, đánh dấu một trong số đó là *SAY RƯỢU*. :reminder: Lần lượt gọi từng Village Idiot dậy để chọn một người. Giơ ngón cái lên hoặc xuống.",
+        "firstNightReminder": "Chọn một Village Idiot để làm say rượu. Đánh thức lần lượt để họ chọn một người chơi, cho thấy phe tốt hay xấu dựa vào ngón cái hướng lên hay xuống.",
         "otherNight": 79,
-        "otherNightReminder": "Lần lượt gọi từng Village Idiot dậy để chọn một người. Giơ ngón cái lên hoặc xuống.",
+        "otherNightReminder": "Đánh thức từng Village Idiot, họ chọn một người chơi, cho thấy phe tốt hay phe xấu dựa vào ngón cái hướng lên hay hướng xuống.",
         "reminders": [
             "Say Rượu"
         ],
         "setup": true,
-        "ability": "Mỗi đêm, chọn một người: bạn biết phe của họ. [+0 đến +2 Village Idiot. 1 trong số được thêm sẽ bị say rượu]",
+        "ability": "Mỗi đêm, chọn một người: bạn biết phe của họ. [+0 đến +2 Ngố Làng. 1 trong số được thêm sẽ bị say rượu]",
         "special": null
     },
     {
@@ -2331,9 +2331,9 @@
         "edition": "",
         "team": "demon",
         "firstNight": 11,
-        "firstNightReminder": "Cho Yaggababble thấy câu bí mật của họ.",
+        "firstNightReminder": "Chọn một câu thoại bí mật. Đánh thức Yaggababble and cho họ biết câu bí mật đó.",
         "otherNight": 49,
-        "otherNightReminder": "Với mỗi lần Yaggababble nói câu của họ sáng nay, một người có thể chết. :reminder:",
+        "otherNightReminder": "Mỗi lần Yaggababble nói câu đó ngày hôm nay, bạn có thể chọn giết một người chơi. Họ chết. :reminder:",
         "reminders": [
             "Chết",
             "Chết",
@@ -2345,25 +2345,25 @@
     },
     {
         "id": "summoner",
-        "name": "Kẻ triệu hồi",
+        "name": "Kẻ Triệu Hồi",
         "edition": "",
         "team": "minion",
         "firstNight": 15,
         "firstNightReminder": "Cho thấy token *NHỮNG NHÂN VẬT NÀY KHÔNG CÓ TRONG VÁN CHƠI*. Cho thấy 3 token những nhân vật đó.",
         "otherNight": 29,
-        "otherNightReminder": "Thay thế token ghi chú của Summoner đến đêm tương ứng. :reminder: Nếu đây là đêm 3, Summoner chọn một người & nhân vật Ác quỷ. Cho Summoner đi ngủ. Gọi mục tiêu dậy. Cho xem token *BẠN LÀ* và nhân vật Ác quỷ & giơ ngón cái xuống.",
+        "otherNightReminder": "Đổi token ghi nhớ với đêm tương ứng. Nếu đây là đêm 3, Summoner chọn một người chơi và một Ác quỷ. Cho Summoner đi ngủ. Đánh thức người được chọn. Cho xem token *BẠN LÀ*, giơ ngón cái xuống và token Ác quỷ đã chọn.",
         "reminders": [
             "Đêm 1",
             "Đêm 2",
             "Đêm 3"
         ],
         "setup": true,
-        "ability": "Bạn biết được 3 nhân vật ngoài ván chơi. Vào đêm thứ 3, chọn một người chơi: họ trở thành một Ác quỷ xấu do bạn chọn. [Không có Ác quỷ]",
+        "ability": "Bạn biết được 3 nhân vật ngoài ván chơi. Vào đêm thứ 3, chọn một người chơi: họ trở thành một Ác Quỷ xấu do bạn chọn. [Không có Ác Quỷ]",
         "special": []
     },
     {
         "id": "banshee",
-        "name": "Quỷ báo tử",
+        "name": "Ma Nữ",
         "edition": "",
         "team": "townsfolk",
         "firstNight": 0,
@@ -2374,16 +2374,16 @@
             "Có Năng Lực"
         ],
         "setup": false,
-        "ability": "Nếu Ác quỷ giết bạn, mọi người biết điều này. Từ bây giờ, bạn có thể biểu quyết hai lần mỗi ngày và bỏ hai phiếu cho mỗi biểu quyết.",
+        "ability": "Nếu Ác Quỷ giết bạn, mọi người biết điều này. Từ bây giờ, bạn có thể biểu quyết hai lần mỗi ngày và bỏ hai phiếu cho mỗi biểu quyết.",
         "special": []
     },
     {
         "id": "ogre",
-        "name": "Ogre",
+        "name": "Chằn Tinh",
         "edition": "",
         "team": "outsider",
         "firstNight": 64,
-        "firstNightReminder": "Ogre chỉ vào một người. :reminder:",
+        "firstNightReminder": "Ogre chỉ tay vào một người. :reminder:",
         "otherNight": 0,
         "otherNightReminder": "",
         "reminders": [
@@ -2395,7 +2395,7 @@
     },
     {
         "id": "alsaahir",
-        "name": "Alsaahir",
+        "name": "Nhà Tiên Đoán",
         "edition": "",
         "team": "townsfolk",
         "firstNight": 0,
@@ -2404,12 +2404,12 @@
         "otherNightReminder": "",
         "reminders": [],
         "setup": false,
-        "ability": "Mỗi ngày, nếu bạn công khai đoán (những) ai là Tay sai và (những) ai là Ác quỷ, phe tốt thắng.",
+        "ability": "Mỗi ngày, nếu bạn công khai đoán (những) ai là Tay Sai và (những) ai là Ác Quỷ, phe tốt thắng.",
         "special": []
     },
     {
         "id": "zealot",
-        "name": "Kẻ quá khích",
+        "name": "Kẻ Cuồng Nhiệt",
         "edition": "",
         "team": "outsider",
         "firstNight": 0,
@@ -2423,23 +2423,23 @@
     },
     {
         "id": "lordoftyphon",
-        "name": "Thần Typhon",
+        "name": "Lord of Typhon",
         "edition": "",
         "team": "demon",
         "firstNight": 1,
-        "firstNightReminder": "Gọi hàng xóm của Lord of Typhon. Cho xem token *BẠN LÀ* và nhân vật Tay sai & giơ ngón cái xuống.",
+        "firstNightReminder": "Thay thế những người hàng xóm của Lord of Typhon bằng nhân vật Tay sai, đánh thức họ, cho họ biết phe và nhân vật mới của họ, rồi đưa thông tin Tay sai.",
         "otherNight": 43,
         "otherNightReminder": "Lord of Typhon chọn một người. :reminder:",
         "reminders": [
             "Chết"
         ],
         "setup": true,
-        "ability": "Mỗi đêm*, chọn một người: họ chết. [Nhân vật phe xấu ngồi cạnh nhau thành. Bạn ngồi ở giữa. +1 Tay sai. -? đến +? Ngoại lai]",
+        "ability": "Mỗi đêm*, chọn một người: họ chết. [Nhân vật phe xấu ngồi cạnh nhau thành. Bạn ngồi ở giữa. +1 Tay Sai. -? đến +? Ngoại lai]",
         "special": []
     },
     {
         "id": "boffin",
-        "name": "Boffin",
+        "name": "Nhà Nghiên Cứu",
         "edition": "",
         "team": "minion",
         "firstNight": 7,
@@ -2448,12 +2448,12 @@
         "otherNightReminder": "",
         "reminders": [],
         "setup": false,
-        "ability": "Ác quỷ (ngay cả khi say rượu hoặc trúng độc) có năng lực của nhân vật tốt ngoài trò chơi. Hai bạn biết là năng lực nào.",
+        "ability": "Ác Quỷ (ngay cả khi say rượu hoặc trúng độc) có năng lực của nhân vật tốt ngoài trò chơi. Hai bạn biết là năng lực nào.",
         "special": []
     },
     {
         "id": "cacklejack",
-        "name": "Cacklejack",
+        "name": "Kẻ Tài Răng",
         "edition": "",
         "team": "traveller",
         "firstNightReminder": "",
@@ -2468,7 +2468,7 @@
     },
     {
         "id": "gnome",
-        "name": "Chú lùn",
+        "name": "Thần Lùn",
         "edition": "",
         "team": "traveller",
         "firstNight": 0,
@@ -2484,13 +2484,13 @@
     },
     {
         "id": "xaan",
-        "name": "Xaan",
+        "name": "Xăn Xổ",
         "edition": "",
         "team": "minion",
         "firstNight": 23,
-        "firstNightReminder": "Nếu X băng 1, đánh dấu Xaan bằng token ghi chú *X*. :reminder: :reminder:",
+        "firstNightReminder": "Đánh dấu người chơi tay sai Xaan với ghi chú *ĐÊM 1*. Nếu X là 1, đánh dấu với token ghi chú *X*. :reminder: :reminder:",
         "otherNight": 11,
-        "otherNightReminder": "Thay thế token ghi chú của Xaan tương ứng với đêm hiện tại. Nếu đến đêm thứ X, đánh dấu Xaan bằng token ghi chú *X*. :reminder: :reminder:",
+        "otherNightReminder": "Thay thế token ghi chú của Xăn Xổ tương ứng với đêm hiện tại. Nếu đến đêm thứ X, đánh dấu Xăn Xổ bằng token ghi chú *X*. :reminder: :reminder:",
         "reminders": [
             "Đêm 1",
             "Đêm 2",
@@ -2503,13 +2503,13 @@
     },
     {
         "id": "wizard",
-        "name": "Pháp sư",
+        "name": "Pháp Sư",
         "edition": "",
         "team": "minion",
         "firstNight": 27,
-        "firstNightReminder": "Làm bất cứ thứ gì để thực hiện năng lực của Wizard.",
+        "firstNightReminder": "Chạy năng lực của Wizard, nếu có thể.",
         "otherNight": 15,
-        "otherNightReminder": "Làm bất cứ thứ gì để thực hiện năng lực của Wizard.",
+        "otherNightReminder": "Chạy năng lực của Wizard, nếu có thể.",
         "reminders": [
             "?",
             "?"
@@ -2520,7 +2520,7 @@
     },
     {
         "id": "hermit",
-        "name": "Hermit",
+        "name": "Ẩn Sĩ",
         "edition": "",
         "team": "outsider",
         "firstNight": 0,
@@ -2538,31 +2538,30 @@
     },
     {
         "id": "princess",
-        "name": "Công chúa",
+        "name": "Công Chúa",
         "edition": "",
         "team": "townsfolk",
         "firstNight": 0,
         "firstNightReminder": "",
         "otherNight": 33,
-        "otherNightReminder": "Nếu Princess biểu quyết người bị hành quyết sáng nay, gọi Ác quỷ dậy như bình thường, nhưng sẽ không ai chết bởi năng lực của Ác quỷ. :reminder:",
+        "otherNightReminder": "Nếu Princess biểu quyết người chơi bị hành quyết sáng nay, Ác quỷ dậy như bình thường, nhưng sẽ không ai chết bởi năng lực của Ác quỷ.",
         "reminders": [
             "Không Giết"
         ],
         "setup": false,
-        "ability": "Vào ngày đầu tiên của bạn, nếu bạn biểu quyết và hành quyết một người, Ác quỷ sẽ không giết đêm nay.",
+        "ability": "Vào ngày đầu tiên của bạn, nếu bạn biểu quyết và hành quyết một người, Ác Quỷ sẽ không giết đêm nay.",
         "special": []
     },
     {
         "id": "wraith",
-        "name": "Wraith",
+        "name": "Hồn Ma",
         "team": "minion",
         "edition": "",
-        "firstNightReminder": "Đánh thức Wraith bất cứ khi nào người chơi phe xấu khác thức dậy.",
-        "otherNightReminder": "Đánh thức Wraith bất cứ khi nào người chơi phe xấu khác thức dậy.",
+        "firstNightReminder": "Đánh thức Hồn Ma bất cứ khi nào người chơi phe xấu khác thức dậy.",
+        "otherNightReminder": "Đánh thức Hồn Ma bất cứ khi nào người chơi phe xấu khác thức dậy.",
         "reminders": [],
         "setup": false,
         "ability": "Bạn có thể chọn mở mắt vào ban đêm. Bạn dậy khi những người xấu khác dậy.",
-        "flavor": "Ra'āb ina pān ṣilli ša dāri. Rigim qallu ina šūri, šītu ša šunātīka iredde, u napšutka idlul ina pān maṣṣartī dāriti.",
         "special": [
             {
                 "type": "player",
@@ -2575,7 +2574,7 @@
     },
     {
         "id": "angel",
-        "name": "Thiên thần",
+        "name": "Thiên Thần",
         "edition": "",
         "team": "fabled",
         "firstNight": 0,
@@ -2593,7 +2592,7 @@
     },
     {
         "id": "bootlegger",
-        "name": "Kẻ buôn lậu",
+        "name": "Kẻ Buôn Lậu",
         "edition": "",
         "team": "fabled",
         "firstNight": 0,
@@ -2614,14 +2613,14 @@
         "otherNightReminder": "Nếu có người chết tối nay, cho xem token *BẠN LÀ*, token nhân vật của họ, & giơ ngón cái lên hoặc xuống.",
         "setup": true,
         "edition": "loric",
-        "name": "Tor",
+        "name": "Lính Gác Cổng",
         "team": "loric",
         "reminders": [],
         "ability": "Người chơi không biết nhân vật hoặc phe của họ. Họ biết nó sau khi họ chết."
     },
     {
         "id": "bigwig",
-        "name": "Big Wig",
+        "name": "Quan Lớn",
         "firstNightReminder": "",
         "otherNightReminder": "",
         "setup": false,
@@ -2638,7 +2637,7 @@
         "firstNightReminder": "",
         "otherNightReminder": "",
         "setup": false,
-        "name": "Ventriloquist",
+        "name": "Nói Tiếng Bụng",
         "team": "loric",
         "edition": "loric",
         "ability": "Nếu một người điên mình là một nhân vật mới trong lúc họ đang bị biểu quyết, họ có thể không chết nếu bị hành quyết hôm nay."
@@ -2653,49 +2652,45 @@
             "Nhiệm vụ"
         ],
         "setup": false,
-        "name": "Zenomancer",
+        "name": "Thần Đẩy Hướng",
         "team": "loric",
         "edition": "loric",
-        "ability": "Một hoặc nhiều người chơi có nhiệm vụ riêng. Khi hoàn thành nó, người chơi đó biết một thông tin đúng.",
-        "flavor": "Họ nói, vũ trụ là động từ không phải là danh từ, và nó là những con rùa, những con rùa ở khắp mọi nơi. Những con rùa ở khắp mọi nơi, đúng vậy, khắp mọi nơi."
+        "ability": "Một hoặc nhiều người chơi có nhiệm vụ riêng. Khi hoàn thành nó, người chơi đó biết một thông tin đúng."
     },
     {
         "id": "hindu",
-        "name": "Hindu",
+        "name": "Ấn Độ Giáo",
         "team": "loric",
         "edition": "loric",
         "ability": "4 người chết đầu tiên sẽ được hồi sinh ngay lập tức thành Du khách giữ nguyên phe.",
         "setup": false,
         "firstNightReminder": "",
         "otherNightReminder": "",
-        "reminders": [],
-        "flavor": "(Tiếng Phạn) Bốn người đã chết, bốn người hồi sinh, bốn người ngay thẳng, bốn người bất tử: ||"
+        "reminders": []
     },
     {
         "id": "knaves",
         "reminders": [],
         "setup": false,
-        "name": "Kẻ bịp bợm",
+        "name": "Kẻ Bất Lương",
         "team": "loric",
         "edition": "loric",
-        "ability": "Có 2 Người kể chuyện: một nói thật & một nói dối. Một lần trong trò chơi, vào hoàng hôn, họ có thể tráo đổi.",
-        "flavor": "Mỗi bức tường là cánh cửa. Mỗi bữa ăn là bữa tiệc."
+        "ability": "Có 2 Người kể chuyện: một nói thật & một nói dối. Một lần trong trò chơi, vào hoàng hôn, họ có thể tráo đổi."
     },
     {
         "id": "pope",
-        "name": "Pope",
+        "name": "Giáo Hoàng",
         "team": "loric",
         "edition": "loric",
         "ability": "Có các nhân vật tốt bị trùng lặp trong ván chơi. Nó cũng có thể là nhân vật ngoài ván chơi.",
         "setup": true,
         "firstNightReminder": "",
         "otherNightReminder": "",
-        "reminders": [],
-        "flavor": "...Đẹp thật."
+        "reminders": []
     },
     {
         "id": "buddhist",
-        "name": "Phật tử",
+        "name": "Phật Giáo",
         "edition": "",
         "team": "fabled",
         "firstNight": 0,
@@ -2709,7 +2704,7 @@
     },
     {
         "id": "deusexfiasco",
-        "name": "Deus ex Fiasco",
+        "name": "Họa Trời",
         "edition": "",
         "team": "fabled",
         "firstNight": 0,
@@ -2725,7 +2720,7 @@
     },
     {
         "id": "djinn",
-        "name": "Thần đèn",
+        "name": "Thần Đèn",
         "edition": "",
         "team": "fabled",
         "firstNight": 0,
@@ -2734,12 +2729,12 @@
         "otherNightReminder": "",
         "reminders": [],
         "setup": false,
-        "ability": "Sử dụng luật đặc biệt của Djinn. Mọi người biết luật đó là gì.",
+        "ability": "Sử dụng luật đặc biệt của Thần Đèn. Mọi người biết luật đó là gì.",
         "special": null
     },
     {
         "id": "doomsayer",
-        "name": "Khẩu nghiệp",
+        "name": "Kẻ Báo Điềm",
         "edition": "",
         "team": "fabled",
         "firstNight": 0,
@@ -2753,7 +2748,7 @@
     },
     {
         "id": "duchess",
-        "name": "Phu nhân",
+        "name": "Nữ Công Tước",
         "edition": "",
         "team": "fabled",
         "firstNight": 0,
@@ -2771,7 +2766,7 @@
     },
     {
         "id": "ferryman",
-        "name": "Ferryman",
+        "name": "Người Lái Đò",
         "edition": "",
         "team": "fabled",
         "firstNight": 0,
@@ -2801,7 +2796,7 @@
     },
     {
         "id": "fiddler",
-        "name": "Người vĩ cầm",
+        "name": "Nhạc Sĩ Vĩ Cầm",
         "edition": "",
         "team": "fabled",
         "firstNight": 0,
@@ -2810,12 +2805,12 @@
         "otherNightReminder": "",
         "reminders": [],
         "setup": false,
-        "ability": "Một lần trong trò chơi, Ác quỷ bí mật chọn một người khác phe: tất cả người chơi chọn ai là người thắng trong hai người.",
+        "ability": "Một lần trong trò chơi, Ác Quỷ bí mật chọn một người khác phe: tất cả người chơi chọn ai là người thắng trong hai người.",
         "special": null
     },
     {
         "id": "gardener",
-        "name": "Gardener",
+        "name": "Thợ Làm Vườn",
         "edition": "",
         "team": "fabled",
         "firstNight": 0,
@@ -2837,7 +2832,6 @@
         "team": "loric",
         "edition": "loric",
         "ability": "Một mũ Ug. Khi đội mũ Ug, chỉ nói một âm một lúc và giơ hai. Nếu sai, gửi mũ Ug.",
-        "flavor": "Người nhận phước là con của ta, vì họ thấy vẻ đẹp từ những điều giản dị nhất.",
         "special": [
             {
                 "type": "vote",
@@ -2852,7 +2846,7 @@
     },
     {
         "id": "hellslibrarian",
-        "name": "Thư viện Địa ngục",
+        "name": "Thủ Thư Từ Địa Ngục",
         "edition": "",
         "team": "fabled",
         "firstNight": 0,
@@ -2868,7 +2862,7 @@
     },
     {
         "id": "revolutionary",
-        "name": "Cách mạng",
+        "name": "Cách Mạng",
         "edition": "",
         "team": "fabled",
         "firstNight": 0,
@@ -2886,7 +2880,7 @@
     },
     {
         "id": "sentinel",
-        "name": "Lính gác",
+        "name": "Lính Canh",
         "edition": "",
         "team": "fabled",
         "firstNight": 0,
@@ -2900,7 +2894,7 @@
     },
     {
         "id": "spiritofivory",
-        "name": "Thần ngà",
+        "name": "Thần Ngà",
         "edition": "",
         "team": "fabled",
         "firstNight": 0,
@@ -2916,11 +2910,11 @@
     },
     {
         "id": "stormcatcher",
-        "name": "Người bắt bão",
+        "name": "Người Bắt Bão",
         "edition": "",
         "team": "fabled",
         "firstNight": 1,
-        "firstNightReminder": "Thông báo nhân vật nào bị bắt bão. Nếu nhân vật đó có trong trò chơi, đánh dấu người chơi đó là *BẮT BÃO*. Đánh thức từng người chơi phe xấu và cho họ xem token nhân vật, và người được đánh dấu.  Nếu không có trong trò chơi, gọi từng người xấu dậy, cho họ thấy token *NHỮNG NHÂN VẬT NÀY KHÔNG CÓ TRONG VÁN CHƠI* & token nhân vật tương ứng.",
+        "firstNightReminder": "Khi đêm bắt đầu, thông báo nhân vật nào được Storm Catcher ưu ái. Nếu nhân vật đó có trong ván chơi, đánh dấu người chơi đó *AN TOÀN*. Đánh thức từng người chơi phe xấu và cho thấy token nhân vật ấy, rồi chỉ tay vào người chơi được đánh dấu.\n\tNếu không có trong ván chơi, đánh thức từng người chơi phe xấu, cho thấy token *NHỮNG NHÂN VẬT NÀY KHÔNG CÓ TRONG VÁN CHƠI* and token nhân vật tương ứng.",
         "otherNight": 0,
         "otherNightReminder": "",
         "reminders": [
@@ -2932,18 +2926,18 @@
     },
     {
         "id": "toymaker",
-        "name": "Người làm đồ chơi",
+        "name": "Thợ Đồ Chơi",
         "edition": "",
         "team": "fabled",
         "firstNight": 0,
-        "firstNightReminder": "Xử lý Thông tin Tay sai và Thông tin Ác quỷ, ngay cả khi có ít hơn 7 người chơi.",
+        "firstNightReminder": "Cho thông tin Tay sai và Ác quỷ như bình thường kể cả khi có ít hơn 7 người chơi.",
         "otherNight": 1,
-        "otherNightReminder": "Nếu đêm nay là đêm mà Ác quỷ giết có thể kết thúc trò chơi, và Ác quỷ được đánh dấu *ĐÊM CUỐI: KHÔNG GIẾT*, thì không gọi Ác quỷ dậy.",
+        "otherNightReminder": "Nếu đêm nay là đêm mà Ác quỷ giết có thể kết thúc trò chơi, và Ác quỷ được đánh dấu *ĐÊM CUỐI: KHÔNG GIẾT*, thì Ác quỷ không giết tối nay. (Không đánh thức họ.)",
         "reminders": [
             "Đêm Cuối: Không Giết"
         ],
         "setup": false,
-        "ability": "Ác quỷ có thể chọn không tấn công & phải làm điều này ít nhất một lần. Người xấu nhận được thông tin ban đầu bình thường.",
+        "ability": "Ác Quỷ có thể chọn không tấn công & phải làm điều này ít nhất một lần. Người xấu nhận được thông tin ban đầu bình thường.",
         "special": null
     }
 ]
