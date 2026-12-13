@@ -771,7 +771,8 @@
         "other_night_order": "Other Night Order",
         "toggle_navigation": "Toggle navigation",
         "notification_armed": "Notification set",
-        "phase_controls": "Day and night controls"
+        "phase_controls": "Day and night controls",
+        "show_reminder": "Show reminder"
     },
     "join": {
         "title": "Join Game Session",

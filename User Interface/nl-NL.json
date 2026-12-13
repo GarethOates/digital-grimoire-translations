@@ -771,7 +771,8 @@
         "other_night_order": "Andere nachtvolgorde",
         "toggle_navigation": "Navigatie in-/uitschakelen",
         "notification_armed": "Melding ingesteld",
-        "phase_controls": "Dag- en nachtbediening"
+        "phase_controls": "Dag- en nachtbediening",
+        "show_reminder": "Toon herinnering"
     },
     "join": {
         "title": "Deelnemen aan spelsessie",

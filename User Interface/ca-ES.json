@@ -771,7 +771,8 @@
         "other_night_order": "Ordre de les altres nits",
         "toggle_navigation": "Commuta la navegació",
         "notification_armed": "Notificació activada",
-        "phase_controls": "Controls de dia i nit"
+        "phase_controls": "Controls de dia i nit",
+        "show_reminder": "Mostra el recordatori"
     },
     "join": {
         "title": "Uneix-te a la sessió de joc",

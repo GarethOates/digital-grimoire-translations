@@ -771,7 +771,8 @@
         "other_night_order": "Andere Nachtreihenfolge",
         "toggle_navigation": "Navigation umschalten",
         "notification_armed": "Benachrichtigung aktiviert",
-        "phase_controls": "Tag- und Nachtsteuerung"
+        "phase_controls": "Tag- und Nachtsteuerung",
+        "show_reminder": "Erinnerung anzeigen"
     },
     "join": {
         "title": "Spielsitzung beitreten",

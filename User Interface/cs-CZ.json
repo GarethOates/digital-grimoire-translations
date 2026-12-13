@@ -771,7 +771,8 @@
         "other_night_order": "Pořadí dalších nocí",
         "toggle_navigation": "Přepnout navigaci",
         "notification_armed": "Upozornění nastaveno",
-        "phase_controls": "Ovládání dne a noci"
+        "phase_controls": "Ovládání dne a noci",
+        "show_reminder": "Zobrazit připomínku"
     },
     "join": {
         "title": "Připojit se k herní relaci",

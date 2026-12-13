@@ -771,7 +771,8 @@
         "other_night_order": "További éjszaka sorrend",
         "toggle_navigation": "Navigáció be- és kikapcsolása",
         "notification_armed": "Értesítés beállítva",
-        "phase_controls": "Nappali és éjszakai vezérlők"
+        "phase_controls": "Nappali és éjszakai vezérlők",
+        "show_reminder": "Emlékeztető megjelenítése"
     },
     "join": {
         "title": "Csatlakozz a játék munkamenethez",

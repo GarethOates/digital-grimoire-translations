@@ -771,7 +771,8 @@
         "other_night_order": "Порядок остальных ночей",
         "toggle_navigation": "Переключить навигацию",
         "notification_armed": "Уведомление включено",
-        "phase_controls": "Управление днём и ночью"
+        "phase_controls": "Управление днём и ночью",
+        "show_reminder": "Показать напоминание"
     },
     "join": {
         "title": "Вход в сессию",

@@ -771,7 +771,8 @@
     "other_night_order": "Ordem das outras noites",
     "toggle_navigation": "Alternar navegação",
     "notification_armed": "Notificação ativada",
-    "phase_controls": "Controles de dia e noite"
+    "phase_controls": "Controles de dia e noite",
+    "show_reminder": "Mostrar lembrete"
   },
   "join": {
     "title": "Entrar na sesão de jogo",

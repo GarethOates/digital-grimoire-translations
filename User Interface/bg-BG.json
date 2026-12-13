@@ -771,7 +771,8 @@
         "other_night_order": "Ред през останалите нощи",
         "toggle_navigation": "Превключване на навигацията",
         "notification_armed": "Известието е активирано",
-        "phase_controls": "Контроли за ден и нощ"
+        "phase_controls": "Контроли за ден и нощ",
+        "show_reminder": "Покажи напомняне"
     },
     "join": {
         "title": "Присъедини се към игра",

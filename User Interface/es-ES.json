@@ -771,7 +771,8 @@
         "other_night_order": "Otro Orden de Noche",
         "toggle_navigation": "Alternar navegación",
         "notification_armed": "Notificación habilitada",
-        "phase_controls": "Controles de día y noche"
+        "phase_controls": "Controles de día y noche",
+        "show_reminder": "Mostrar recordatorio"
     },
     "join": {
         "title": "Unirse a Sesión de Juego",

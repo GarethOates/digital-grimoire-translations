@@ -771,7 +771,8 @@
         "other_night_order": "Rekkefølge for andre netter",
         "toggle_navigation": "Veksle navigasjon",
         "notification_armed": "Varsel aktivert",
-        "phase_controls": "Dag- og nattkontroller"
+        "phase_controls": "Dag- og nattkontroller",
+        "show_reminder": "Vis påminnelse"
     },
     "join": {
         "title": "Bli med i spilløkten",
