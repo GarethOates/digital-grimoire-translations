@@ -12,7 +12,6 @@
         "role": "บทบาท",
         "modifier": "ตัวปรับ",
         "bootlegger_rules": "กฎ Bootlegger",
-        "script_tool": "เปิดใน Script Tool",
         "download_json": "ดาวน์โหลด JSON",
         "botcscripts": "Botcscripts",
         "export_pdf": "ส่งออกเป็น PDF",
@@ -23,8 +22,7 @@
         "language": "ภาษา",
         "jinxes": "ข้อขัดแย้ง",
         "reminder": "เตือนความจำ",
-        "player_count": "{count} ผู้เล่น",
-        "open_wiki": "เปิด {role} บน wiki"
+        "player_count": "{count} ผู้เล่น"
     },
     "teams": {
         "townsfolk": "ชาวเมือง",

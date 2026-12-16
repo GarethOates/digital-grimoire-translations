@@ -12,7 +12,6 @@
         "role": "Ruolo",
         "modifier": "Modificatore",
         "bootlegger_rules": "Regole Bootlegger",
-        "script_tool": "Apri nel Script Tool",
         "download_json": "Scarica JSON",
         "botcscripts": "Botcscripts",
         "export_pdf": "Esporta in PDF",
@@ -23,8 +22,7 @@
         "language": "Lingua",
         "jinxes": "Interazioni Speciali",
         "reminder": "Promemoria",
-        "player_count": "{count} Giocatori",
-        "open_wiki": "Apri {role} sulla wiki"
+        "player_count": "{count} Giocatori"
     },
     "teams": {
         "townsfolk": "Cittadino",

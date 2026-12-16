@@ -12,7 +12,6 @@
         "role": "Rôle",
         "modifier": "Modificateur",
         "bootlegger_rules": "Règles Bootlegger",
-        "script_tool": "Ouvrir dans Script Tool",
         "download_json": "Télécharger JSON",
         "botcscripts": "Botcscripts",
         "export_pdf": "Exporter en PDF",
@@ -23,8 +22,7 @@
         "language": "Langue",
         "jinxes": "Maléfices",
         "reminder": "Rappel",
-        "player_count": "{count} Joueurs",
-        "open_wiki": "Ouvrir {role} sur le wiki"
+        "player_count": "{count} Joueurs"
     },
     "teams": {
         "townsfolk": "Villageois",

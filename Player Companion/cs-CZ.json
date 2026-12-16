@@ -12,7 +12,6 @@
         "role": "Role",
         "modifier": "Modifier",
         "bootlegger_rules": "Bootlegger Rules",
-        "script_tool": "Otevřít v Nástroji skriptů",
         "download_json": "Stáhnout JSON",
         "botcscripts": "Botcscripts",
         "export_pdf": "Exportovat do PDF",
@@ -23,8 +22,7 @@
         "language": "Jazyk",
         "jinxes": "Kletby",
         "reminder": "Připomínka",
-        "player_count": "{count} hráčů",
-        "open_wiki": "Otevřít {role} na wiki"
+        "player_count": "{count} hráčů"
     },
     "teams": {
         "townsfolk": "Měšťan",

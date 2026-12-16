@@ -12,7 +12,6 @@
         "role": "Rol",
         "modifier": "Modificatie",
         "bootlegger_rules": "Bootlegger-regels",
-        "script_tool": "Openen in Script Tool",
         "download_json": "JSON downloaden",
         "botcscripts": "Botcscripts",
         "export_pdf": "Exporteren naar PDF",
@@ -23,8 +22,7 @@
         "language": "Taal",
         "jinxes": "Vervloekingen",
         "reminder": "Herinnering",
-        "player_count": "{count} spelers",
-        "open_wiki": "Open {role} op de wiki"
+        "player_count": "{count} spelers"
     },
     "teams": {
         "townsfolk": "Dorpelingen",

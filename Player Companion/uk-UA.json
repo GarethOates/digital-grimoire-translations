@@ -12,7 +12,6 @@
         "role": "Роль",
         "modifier": "Модифікатор",
         "bootlegger_rules": "Правила Bootlegger",
-        "script_tool": "Відкрити в Script Tool",
         "download_json": "Завантажити JSON",
         "botcscripts": "Botcscripts",
         "export_pdf": "Експортувати в PDF",
@@ -23,8 +22,7 @@
         "language": "Мова",
         "jinxes": "Конфлікти",
         "reminder": "Нагадування",
-        "player_count": "{count} Гравців",
-        "open_wiki": "Відкрити {role} у вікі"
+        "player_count": "{count} Гравців"
     },
     "teams": {
         "townsfolk": "Городяни",

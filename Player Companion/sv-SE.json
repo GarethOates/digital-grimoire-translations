@@ -12,7 +12,6 @@
         "role": "Roll",
         "modifier": "Modifierare",
         "bootlegger_rules": "Bootlegger-regler",
-        "script_tool": "Öppna i Script Tool",
         "download_json": "Ladda ner JSON",
         "botcscripts": "Botcscripts",
         "export_pdf": "Exportera till PDF",
@@ -23,8 +22,7 @@
         "language": "Språk",
         "jinxes": "Förhäxningar",
         "reminder": "Påminnelse",
-        "player_count": "{count} spelare",
-        "open_wiki": "Öppna {role} på wikin"
+        "player_count": "{count} spelare"
     },
     "teams": {
         "townsfolk": "Stadsbor",

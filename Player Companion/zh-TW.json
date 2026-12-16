@@ -12,7 +12,6 @@
         "role": "角色",
         "modifier": "修正",
         "bootlegger_rules": "Bootlegger規則",
-        "script_tool": "在Script Tool中開啟",
         "download_json": "下載JSON",
         "botcscripts": "Botcscripts",
         "export_pdf": "匯出為PDF",
@@ -23,8 +22,7 @@
         "language": "語言",
         "jinxes": "衝突",
         "reminder": "提醒",
-        "player_count": "{count} 名玩家",
-        "open_wiki": "在維基上開啟{role}"
+        "player_count": "{count} 名玩家"
     },
     "teams": {
         "townsfolk": "鎮民",

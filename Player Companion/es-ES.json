@@ -12,7 +12,6 @@
         "role": "Rol",
         "modifier": "Modificador",
         "bootlegger_rules": "Reglas de Bootlegger",
-        "script_tool": "Abrir en Script Tool",
         "download_json": "Descargar JSON",
         "botcscripts": "Botcscripts",
         "export_pdf": "Exportar a PDF",
@@ -23,8 +22,7 @@
         "language": "Idioma",
         "jinxes": "Gafes",
         "reminder": "Recordatorio",
-        "player_count": "{count} Jugadores",
-        "open_wiki": "Abrir {role} en la wiki"
+        "player_count": "{count} Jugadores"
     },
     "teams": {
         "townsfolk": "Aldeano",

@@ -12,7 +12,6 @@
         "role": "Rolle",
         "modifier": "Modifikator",
         "bootlegger_rules": "Bootlegger-Regeln",
-        "script_tool": "Im Script Tool öffnen",
         "download_json": "JSON herunterladen",
         "botcscripts": "Botcscripts",
         "export_pdf": "Als PDF exportieren",
@@ -23,8 +22,7 @@
         "language": "Sprache",
         "jinxes": "Verhexungen",
         "reminder": "Erinnerung",
-        "player_count": "{count} Spieler",
-        "open_wiki": "{role} im Wiki öffnen"
+        "player_count": "{count} Spieler"
     },
     "teams": {
         "townsfolk": "Bürger",

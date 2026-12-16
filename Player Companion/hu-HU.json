@@ -12,7 +12,6 @@
         "role": "Karakter",
         "modifier": "Módosító",
         "bootlegger_rules": "Csempész szabályok",
-        "script_tool": "Megnyitás a Script Toolban",
         "download_json": "JSON letöltése",
         "botcscripts": "Botcscripts",
         "export_pdf": "Exportálás PDF-be",
@@ -23,8 +22,7 @@
         "language": "Nyelv",
         "jinxes": "Átkok",
         "reminder": "Emlékeztető",
-        "player_count": "{count} játékos",
-        "open_wiki": "{role} megnyitása a wikin"
+        "player_count": "{count} játékos"
     },
     "teams": {
         "townsfolk": "Városlakó",

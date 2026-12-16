@@ -12,7 +12,6 @@
         "role": "Rolle",
         "modifier": "Modifikator",
         "bootlegger_rules": "Bootlegger-regler",
-        "script_tool": "Åpne i Script Tool",
         "download_json": "Last ned JSON",
         "botcscripts": "Botcscripts",
         "export_pdf": "Eksporter til PDF",
@@ -23,8 +22,7 @@
         "language": "Språk",
         "jinxes": "Jinxer",
         "reminder": "Påminnelse",
-        "player_count": "{count} spillere",
-        "open_wiki": "Åpne {role} på wiki"
+        "player_count": "{count} spillere"
     },
     "teams": {
         "townsfolk": "Byfolk",

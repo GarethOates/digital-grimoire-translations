@@ -12,7 +12,6 @@
         "role": "Роль",
         "modifier": "Модификатор",
         "bootlegger_rules": "Правила Bootlegger",
-        "script_tool": "Открыть в Script Tool",
         "download_json": "Скачать JSON",
         "botcscripts": "Botcscripts",
         "export_pdf": "Экспортировать в PDF",
@@ -23,8 +22,7 @@
         "language": "Язык",
         "jinxes": "Конфликты",
         "reminder": "Напоминание",
-        "player_count": "{count} игроков",
-        "open_wiki": "Открыть {role} в вики"
+        "player_count": "{count} игроков"
     },
     "teams": {
         "townsfolk": "Горожанин",

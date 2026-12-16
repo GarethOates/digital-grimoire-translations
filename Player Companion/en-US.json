@@ -12,7 +12,6 @@
         "role": "Role",
         "modifier": "Modifier",
         "bootlegger_rules": "Bootlegger Rules",
-        "script_tool": "Open in Script Tool",
         "download_json": "Download JSON",
         "botcscripts": "Botcscripts",
         "export_pdf": "Export to PDF",
@@ -23,8 +22,7 @@
         "language": "Language",
         "jinxes": "Jinxes",
         "reminder": "Reminder",
-        "player_count": "{count} Players",
-        "open_wiki": "Open {role} on the wiki"
+        "player_count": "{count} Players"
     },
     "teams": {
         "townsfolk": "Townsfolk",

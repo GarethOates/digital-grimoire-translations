@@ -12,7 +12,6 @@
         "role": "Rol",
         "modifier": "Modifier",
         "bootlegger_rules": "Bootlegger Rules",
-        "script_tool": "Obre amb l’Eina de creació de guions",
         "download_json": "Baixa el JSON",
         "botcscripts": "Botcscripts",
         "export_pdf": "Exporta a PDF",
@@ -23,8 +22,7 @@
         "language": "Llengua",
         "jinxes": "Embruixos",
         "reminder": "Recordatori",
-        "player_count": "{count} jugadors",
-        "open_wiki": "Obre {role} a la wiki"
+        "player_count": "{count} jugadors"
     },
     "teams": {
         "townsfolk": "Vilatà",

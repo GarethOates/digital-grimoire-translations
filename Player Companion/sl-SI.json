@@ -12,7 +12,6 @@
         "role": "Vloga",
         "modifier": "Modifikator",
         "bootlegger_rules": "Pravila Bootlegger",
-        "script_tool": "Odpri v Script Tool",
         "download_json": "Prenesi JSON",
         "botcscripts": "Botcscripts",
         "export_pdf": "Izvozi v PDF",
@@ -23,8 +22,7 @@
         "language": "Jezik",
         "jinxes": "Spori",
         "reminder": "Opomnik",
-        "player_count": "{count} igralcev",
-        "open_wiki": "Odpri {role} na wikiju"
+        "player_count": "{count} igralcev"
     },
     "teams": {
         "townsfolk": "Meščani",

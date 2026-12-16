@@ -12,7 +12,6 @@
         "role": "Rol",
         "modifier": "Değiştirici",
         "bootlegger_rules": "Bootlegger Kuralları",
-        "script_tool": "Script Tool'da Aç",
         "download_json": "JSON İndir",
         "botcscripts": "Botcscripts",
         "export_pdf": "PDF Olarak Dışa Aktar",
@@ -23,8 +22,7 @@
         "language": "Dil",
         "jinxes": "Çakışmalar",
         "reminder": "Hatırlatıcı",
-        "player_count": "{count} Oyuncu",
-        "open_wiki": "{role} rolünü wiki'de aç"
+        "player_count": "{count} Oyuncu"
     },
     "teams": {
         "townsfolk": "Kasabalı",

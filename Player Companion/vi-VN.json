@@ -12,7 +12,6 @@
         "role": "Vai Trò",
         "modifier": "Điều Chỉnh",
         "bootlegger_rules": "Luật Kẻ Buôn Lậu",
-        "script_tool": "Mở trong Công Cụ Tạo Kịch Bản",
         "download_json": "Tải JSON Xuống",
         "botcscripts": "Botcscripts",
         "export_pdf": "Xuất ra PDF",
@@ -23,8 +22,7 @@
         "language": "Ngôn Ngữ",
         "jinxes": "Ngoại Lệ",
         "reminder": "Dấu Ghi Nhớ",
-        "player_count": "{count} Người Chơi",
-        "open_wiki": "Mở {role} trong wiki"
+        "player_count": "{count} Người Chơi"
     },
     "teams": {
         "townsfolk": "Dân Làng",
