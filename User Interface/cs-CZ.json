@@ -151,8 +151,7 @@
         "game": {
             "title": "Hra",
             "home": "Nová...",
-            "save": "Uložit...",
-            "buy_grimoire": "Koupit Grimoár"
+            "save": "Uložit..."
         },
         "sheets": {
             "rules": "Pravidla"

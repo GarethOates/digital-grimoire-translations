@@ -151,8 +151,7 @@
         "game": {
             "title": "Spel",
             "home": "Nieuw...",
-            "save": "Opslaan...",
-            "buy_grimoire": "Koop een Grimoire"
+            "save": "Opslaan..."
         },
         "sheets": {
             "rules": "Regels"

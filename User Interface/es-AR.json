@@ -151,8 +151,7 @@
         "game": {
             "title": "Partida",
             "home": "Nuevo...",
-            "save": "Guardar...",
-            "buy_grimoire": "Comprá un Grimorio"
+            "save": "Guardar..."
         },
         "sheets": {
             "rules": "Reglas"

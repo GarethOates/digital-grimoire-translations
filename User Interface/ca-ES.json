@@ -151,8 +151,7 @@
         "game": {
             "title": "Partida",
             "home": "Nova…",
-            "save": "Desa…",
-            "buy_grimoire": "Compra un grimori"
+            "save": "Desa…"
         },
         "sheets": {
             "rules": "Regles"

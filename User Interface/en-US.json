@@ -151,8 +151,7 @@
         "game": {
             "title": "Game",
             "home": "New...",
-            "save": "Save...",
-            "buy_grimoire": "Buy a Grimoire"
+            "save": "Save..."
         },
         "sheets": {
             "rules": "Rules"

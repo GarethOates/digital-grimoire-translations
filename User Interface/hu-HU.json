@@ -151,8 +151,7 @@
         "game": {
             "title": "Játék",
             "home": "Új...",
-            "save": "Mentés...",
-            "buy_grimoire": "Vegyél egy grimoárt"
+            "save": "Mentés..."
         },
         "sheets": {
             "rules": "Szabályzat"

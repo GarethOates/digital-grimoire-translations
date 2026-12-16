@@ -84,8 +84,7 @@
         "game": {
             "title": "Spill",
             "home": "Ny...",
-            "save": "Lagre...",
-            "buy_grimoire": "Kjøp en Grimoire"
+            "save": "Lagre..."
         },
         "sheets": {
             "rules": "Regler"
