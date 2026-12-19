@@ -161,5 +161,16 @@
         "buzz_blocked": "Mitteilungen sind für diese Website blockiert. Erlaube sie in den Einstellungen deines Browsers und tippe dann erneut auf die Glocke.",
         "buzz_failed": "Die Weckvibration konnte nicht eingeschaltet werden. Überprüfe deine Verbindung und versuche es erneut.",
         "wake_up": "Aufwachen"
+    },
+    "chat": {
+        "title": "Chat",
+        "placeholder": "Nachricht schreiben",
+        "empty": "Noch keine Nachrichten",
+        "seat_to_write": "Nimm Platz, um hier zu schreiben",
+        "send": "Senden",
+        "storyteller": "Geschichtenerzähler",
+        "storyteller_named": "ST {name}",
+        "whisper_notice": "Der Geschichtenerzähler kann Geflüster lesen.",
+        "global": "Global"
     }
 }

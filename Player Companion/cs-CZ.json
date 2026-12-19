@@ -161,5 +161,16 @@
         "buzz_blocked": "Oznámení jsou pro tento web zablokovaná. Povolte je v nastavení prohlížeče a poté znovu klepněte na zvonek.",
         "buzz_failed": "Budíček vibrací se nepodařilo zapnout. Zkontrolujte připojení a zkuste to znovu.",
         "wake_up": "Vstávej"
+    },
+    "chat": {
+        "title": "Chat",
+        "placeholder": "Napište zprávu",
+        "empty": "Zatím žádné zprávy",
+        "seat_to_write": "Posaďte se na místo, abyste mohli psát",
+        "send": "Odeslat",
+        "storyteller": "Vypravěč",
+        "storyteller_named": "ST {name}",
+        "whisper_notice": "Vypravěč může číst šepoty.",
+        "global": "Společný"
     }
 }

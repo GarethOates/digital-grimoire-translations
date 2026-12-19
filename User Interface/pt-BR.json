@@ -1140,5 +1140,14 @@
     "imported": "Jogos importados do Clocktracker: {count}.",
     "import_none": "Esse arquivo não tem jogos que você conduziu como Narrador.",
     "import_failed": "Não foi possível importar esse arquivo. Use o CSV exatamente como o Clocktracker o exportou."
+  },
+  "chat": {
+    "title": "Chat",
+    "placeholder": "Escreva uma mensagem",
+    "empty": "Nenhuma mensagem ainda",
+    "storyteller_named": "ST {name}",
+    "global": "Global",
+    "whispers": "Sussurros",
+    "whisper_read_only": "Você pode ler sussurros, mas não escrever neles."
   }
 }

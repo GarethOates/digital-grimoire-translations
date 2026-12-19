@@ -161,5 +161,16 @@
         "buzz_blocked": "Les notificacions estan bloquejades per a aquest lloc. Permet-les a la configuració del navegador i torna a tocar la campana.",
         "buzz_failed": "No s'ha pogut activar el brunzit de desvetllament. Comprova la connexió i torna-ho a provar.",
         "wake_up": "Desperta"
+    },
+    "chat": {
+        "title": "Xat",
+        "placeholder": "Escriu un missatge",
+        "empty": "Encara no hi ha missatges",
+        "seat_to_write": "Seu en un seient per escriure aquí",
+        "send": "Envia",
+        "storyteller": "Narrador",
+        "storyteller_named": "ST {name}",
+        "whisper_notice": "El Narrador pot llegir els xiuxiuejos.",
+        "global": "Global"
     }
 }

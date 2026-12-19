@@ -1140,5 +1140,14 @@
         "imported": "Импортирани са {count} игри от Clocktracker.",
         "import_none": "Този файл няма игри, които си водил като Разказвач.",
         "import_failed": "Този файл не можа да се импортира. Използвай CSV файла точно както е експортиран от Clocktracker."
+    },
+    "chat": {
+        "title": "Чат",
+        "placeholder": "Напиши съобщение",
+        "empty": "Още няма съобщения",
+        "storyteller_named": "ST {name}",
+        "global": "Общ",
+        "whispers": "Шепоти",
+        "whisper_read_only": "Можеш да четеш шепотите, но не и да пишеш в тях."
     }
 }

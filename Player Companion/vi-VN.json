@@ -161,5 +161,16 @@
         "buzz_blocked": "Thông báo bị chặn trên trang này. Hãy cho phép nó trong cài đặt trình duyệt, rồi nhấn lại chuông.",
         "buzz_failed": "Không thể bật chuông báo thức. Kiểm tra kết nối và thử lại.",
         "wake_up": "Thức dậy"
+    },
+    "chat": {
+        "title": "Trò chuyện",
+        "placeholder": "Viết tin nhắn",
+        "empty": "Chưa có tin nhắn nào",
+        "seat_to_write": "Hãy ngồi vào một ghế để viết ở đây",
+        "send": "Gửi",
+        "storyteller": "Người Kể Chuyện",
+        "storyteller_named": "ST {name}",
+        "whisper_notice": "Người Kể Chuyện có thể đọc tin nhắn thì thầm.",
+        "global": "Chung"
     }
 }

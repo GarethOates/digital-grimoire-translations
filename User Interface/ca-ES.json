@@ -1140,5 +1140,14 @@
         "imported": "S'han importat {count} partides de Clocktracker.",
         "import_none": "Aquest fitxer no té cap partida que hagis dirigit com a Narrador.",
         "import_failed": "No s'ha pogut importar aquest fitxer. Utilitza el CSV tal com l'ha exportat Clocktracker."
+    },
+    "chat": {
+        "title": "Xat",
+        "placeholder": "Escriu un missatge",
+        "empty": "Encara no hi ha missatges",
+        "storyteller_named": "ST {name}",
+        "global": "Global",
+        "whispers": "Xiuxiuejos",
+        "whisper_read_only": "Pots llegir els xiuxiuejos, però no escriure-hi."
     }
 }

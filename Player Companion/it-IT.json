@@ -161,5 +161,16 @@
         "buzz_blocked": "Le notifiche sono bloccate per questo sito. Consentile nelle impostazioni del browser, poi tocca di nuovo la campanella.",
         "buzz_failed": "Impossibile attivare la vibrazione di risveglio. Controlla la connessione e riprova.",
         "wake_up": "Svegliati"
+    },
+    "chat": {
+        "title": "Chat",
+        "placeholder": "Scrivi un messaggio",
+        "empty": "Ancora nessun messaggio",
+        "seat_to_write": "Siediti per scrivere qui",
+        "send": "Invia",
+        "storyteller": "Narratore",
+        "storyteller_named": "ST {name}",
+        "whisper_notice": "Il Narratore può leggere i sussurri.",
+        "global": "Globale"
     }
 }

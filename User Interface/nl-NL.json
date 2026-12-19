@@ -1140,5 +1140,14 @@
         "imported": "{count} spellen uit Clocktracker geïmporteerd.",
         "import_none": "Dat bestand bevat geen spellen die je als Verteller hebt geleid.",
         "import_failed": "Kon dat bestand niet importeren. Gebruik de CSV precies zoals Clocktracker die heeft geëxporteerd."
+    },
+    "chat": {
+        "title": "Chat",
+        "placeholder": "Schrijf een bericht",
+        "empty": "Nog geen berichten",
+        "storyteller_named": "ST {name}",
+        "global": "Globaal",
+        "whispers": "Gefluister",
+        "whisper_read_only": "Je kunt gefluister lezen, maar er niet in schrijven."
     }
 }

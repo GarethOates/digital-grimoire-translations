@@ -1140,5 +1140,14 @@
         "imported": "Importerte {count} spill fra Clocktracker.",
         "import_none": "Den filen har ingen spill du ledet som historieforteller.",
         "import_failed": "Kunne ikke importere den filen. Bruk CSV-filen nøyaktig slik Clocktracker eksporterte den."
+    },
+    "chat": {
+        "title": "Chat",
+        "placeholder": "Skriv en melding",
+        "empty": "Ingen meldinger ennå",
+        "storyteller_named": "ST {name}",
+        "global": "Global",
+        "whispers": "Hviskinger",
+        "whisper_read_only": "Du kan lese hviskinger, men ikke skrive i dem."
     }
 }

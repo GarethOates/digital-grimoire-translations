@@ -161,5 +161,16 @@
         "buzz_blocked": "此網站的通知已被封鎖。請在瀏覽器設定中允許通知，然後再次點一下鈴鐺。",
         "buzz_failed": "無法開啟喚醒震動。請檢查網路連線後重試。",
         "wake_up": "該醒了"
+    },
+    "chat": {
+        "title": "聊天",
+        "placeholder": "寫一則訊息",
+        "empty": "還沒有訊息",
+        "seat_to_write": "入座後才能在這裡發言",
+        "send": "傳送",
+        "storyteller": "說書人",
+        "storyteller_named": "ST {name}",
+        "whisper_notice": "說書人可以看到悄悄話。",
+        "global": "全體"
     }
 }

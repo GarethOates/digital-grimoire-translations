@@ -1140,5 +1140,14 @@
         "imported": "Z Clocktrackeru bylo importováno her: {count}.",
         "import_none": "Tento soubor neobsahuje žádné hry, které jste vedli jako Vypravěč.",
         "import_failed": "Tento soubor se nepodařilo importovat. Použijte CSV přesně tak, jak ho Clocktracker exportoval."
+    },
+    "chat": {
+        "title": "Chat",
+        "placeholder": "Napište zprávu",
+        "empty": "Zatím žádné zprávy",
+        "storyteller_named": "ST {name}",
+        "global": "Společný",
+        "whispers": "Šepoty",
+        "whisper_read_only": "Šepoty můžete číst, ale nemůžete do nich psát."
     }
 }

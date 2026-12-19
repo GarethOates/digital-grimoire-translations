@@ -161,5 +161,16 @@
         "buzz_blocked": "Powiadomienia są zablokowane dla tej witryny. Zezwól na nie w ustawieniach przeglądarki, a potem dotknij dzwonka jeszcze raz.",
         "buzz_failed": "Nie udało się włączyć wibracji budzącej. Sprawdź połączenie i spróbuj ponownie.",
         "wake_up": "Pobudka"
+    },
+    "chat": {
+        "title": "Czat",
+        "placeholder": "Napisz wiadomość",
+        "empty": "Brak wiadomości",
+        "seat_to_write": "Zajmij miejsce, aby tu pisać",
+        "send": "Wyślij",
+        "storyteller": "Opowiadacz",
+        "storyteller_named": "ST {name}",
+        "whisper_notice": "Opowiadacz może czytać szepty.",
+        "global": "Ogólny"
     }
 }

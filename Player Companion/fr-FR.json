@@ -161,5 +161,16 @@
         "buzz_blocked": "Les notifications sont bloquées pour ce site. Autorisez-les dans les réglages de votre navigateur, puis touchez de nouveau la cloche.",
         "buzz_failed": "Impossible d'activer la vibration de réveil. Vérifiez votre connexion et réessayez.",
         "wake_up": "Réveillez-vous"
+    },
+    "chat": {
+        "title": "Chat",
+        "placeholder": "Écrivez un message",
+        "empty": "Aucun message pour l'instant",
+        "seat_to_write": "Prenez une place pour écrire ici",
+        "send": "Envoyer",
+        "storyteller": "Conteur",
+        "storyteller_named": "ST {name}",
+        "whisper_notice": "Le Conteur peut lire les chuchotements.",
+        "global": "Général"
     }
 }

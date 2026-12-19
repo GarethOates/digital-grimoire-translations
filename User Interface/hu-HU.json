@@ -1140,5 +1140,14 @@
         "imported": "{count} játék importálva a Clocktrackerből.",
         "import_none": "Ebben a fájlban nincs olyan játék, amelyet mesélőként vezettél.",
         "import_failed": "Nem sikerült importálni a fájlt. A CSV-t pontosan úgy használd, ahogy a Clocktracker exportálta."
+    },
+    "chat": {
+        "title": "Csevegés",
+        "placeholder": "Írj egy üzenetet",
+        "empty": "Még nincsenek üzenetek",
+        "storyteller_named": "ST {name}",
+        "global": "Közös",
+        "whispers": "Súgások",
+        "whisper_read_only": "Elolvashatod a súgásokat, de nem írhatsz beléjük."
     }
 }

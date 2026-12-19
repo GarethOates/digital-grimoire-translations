@@ -161,5 +161,16 @@
         "buzz_blocked": "Az értesítések le vannak tiltva ezen az oldalon. Engedélyezd őket a böngésződ beállításaiban, majd koppints újra a csengőre.",
         "buzz_failed": "Nem sikerült bekapcsolni az ébresztő rezgést. Ellenőrizd a kapcsolatot, és próbáld újra.",
         "wake_up": "Ébredj fel"
+    },
+    "chat": {
+        "title": "Csevegés",
+        "placeholder": "Írj egy üzenetet",
+        "empty": "Még nincsenek üzenetek",
+        "seat_to_write": "Foglalj helyet, hogy itt írhass",
+        "send": "Küldés",
+        "storyteller": "Mesélő",
+        "storyteller_named": "ST {name}",
+        "whisper_notice": "A mesélő elolvashatja a súgásokat.",
+        "global": "Közös"
     }
 }

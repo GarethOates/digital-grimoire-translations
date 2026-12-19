@@ -1140,5 +1140,14 @@
         "imported": "{count} partite importate da Clocktracker.",
         "import_none": "Questo file non contiene partite che hai condotto come Narratore.",
         "import_failed": "Impossibile importare questo file. Usa il CSV esattamente come lo ha esportato Clocktracker."
+    },
+    "chat": {
+        "title": "Chat",
+        "placeholder": "Scrivi un messaggio",
+        "empty": "Ancora nessun messaggio",
+        "storyteller_named": "ST {name}",
+        "global": "Globale",
+        "whispers": "Sussurri",
+        "whisper_read_only": "Puoi leggere i sussurri ma non scriverci."
     }
 }

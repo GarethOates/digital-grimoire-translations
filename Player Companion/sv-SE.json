@@ -161,5 +161,16 @@
         "buzz_blocked": "Aviseringar är blockerade för den här webbplatsen. Tillåt dem i webbläsarens inställningar och tryck sedan på klockan igen.",
         "buzz_failed": "Det gick inte att slå på väckningsvibrationen. Kontrollera din anslutning och försök igen.",
         "wake_up": "Vakna"
+    },
+    "chat": {
+        "title": "Chatt",
+        "placeholder": "Skriv ett meddelande",
+        "empty": "Inga meddelanden ännu",
+        "seat_to_write": "Ta en plats för att skriva här",
+        "send": "Skicka",
+        "storyteller": "Berättare",
+        "storyteller_named": "ST {name}",
+        "whisper_notice": "Berättaren kan läsa viskningar.",
+        "global": "Allmänt"
     }
 }

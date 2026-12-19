@@ -161,5 +161,16 @@
         "buzz_blocked": "Notifications are blocked for this site. Allow them in your browser's settings, then tap the bell again.",
         "buzz_failed": "Couldn't turn on the wake-up buzz. Check your connection and try again.",
         "wake_up": "Wake up"
+    },
+    "chat": {
+        "title": "Chat",
+        "placeholder": "Write a message",
+        "empty": "No messages yet",
+        "seat_to_write": "Take a seat to write here",
+        "send": "Send",
+        "storyteller": "Storyteller",
+        "storyteller_named": "ST {name}",
+        "whisper_notice": "The Storyteller can read whispers.",
+        "global": "Global"
     }
 }

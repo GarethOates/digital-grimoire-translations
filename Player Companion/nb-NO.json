@@ -161,5 +161,16 @@
         "buzz_blocked": "Varsler er blokkert for dette nettstedet. Tillat dem i innstillingene til nettleseren, og trykk på bjella igjen.",
         "buzz_failed": "Kunne ikke slå på vekkevibrasjonen. Sjekk tilkoblingen og prøv igjen.",
         "wake_up": "Våkn opp"
+    },
+    "chat": {
+        "title": "Chat",
+        "placeholder": "Skriv en melding",
+        "empty": "Ingen meldinger ennå",
+        "seat_to_write": "Ta plass for å skrive her",
+        "send": "Send",
+        "storyteller": "Historieforteller",
+        "storyteller_named": "ST {name}",
+        "whisper_notice": "Historiefortelleren kan lese hviskinger.",
+        "global": "Global"
     }
 }

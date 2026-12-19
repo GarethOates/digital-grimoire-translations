@@ -161,5 +161,16 @@
         "buzz_blocked": "Obvestila so za to spletno mesto blokirana. Dovolite jih v nastavitvah brskalnika in nato znova tapnite zvonec.",
         "buzz_failed": "Brenčanja za prebujanje ni bilo mogoče vklopiti. Preverite povezavo in poskusite znova.",
         "wake_up": "Zbudite se"
+    },
+    "chat": {
+        "title": "Klepet",
+        "placeholder": "Napišite sporočilo",
+        "empty": "Še ni sporočil",
+        "seat_to_write": "Zasedite sedež, da lahko tu pišete",
+        "send": "Pošlji",
+        "storyteller": "Pripovedovalec",
+        "storyteller_named": "ST {name}",
+        "whisper_notice": "Pripovedovalec lahko bere šepete.",
+        "global": "Globalno"
     }
 }

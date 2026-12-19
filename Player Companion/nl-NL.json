@@ -161,5 +161,16 @@
         "buzz_blocked": "Meldingen zijn geblokkeerd voor deze site. Sta ze toe in de instellingen van je browser en tik dan opnieuw op de bel.",
         "buzz_failed": "De wektrilling kon niet worden aangezet. Controleer je verbinding en probeer het opnieuw.",
         "wake_up": "Wakker worden"
+    },
+    "chat": {
+        "title": "Chat",
+        "placeholder": "Schrijf een bericht",
+        "empty": "Nog geen berichten",
+        "seat_to_write": "Neem plaats om hier te schrijven",
+        "send": "Verstuur",
+        "storyteller": "Verteller",
+        "storyteller_named": "ST {name}",
+        "whisper_notice": "De Verteller kan gefluister lezen.",
+        "global": "Globaal"
     }
 }

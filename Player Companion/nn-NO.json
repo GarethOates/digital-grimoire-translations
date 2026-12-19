@@ -161,5 +161,16 @@
         "buzz_blocked": "Varsel er blokkerte for denne nettstaden. Tillat dei i innstillingane til nettlesaren, og trykk på bjella igjen.",
         "buzz_failed": "Klarte ikkje å slå på vekkevibrasjonen. Sjekk tilkoplinga og prøv på nytt.",
         "wake_up": "Vakn opp"
+    },
+    "chat": {
+        "title": "Chat",
+        "placeholder": "Skriv ei melding",
+        "empty": "Ingen meldingar enno",
+        "seat_to_write": "Ta ein plass for å skrive her",
+        "send": "Send",
+        "storyteller": "Historieforteljar",
+        "storyteller_named": "ST {name}",
+        "whisper_notice": "Historieforteljaren kan lese kviskringar.",
+        "global": "Global"
     }
 }

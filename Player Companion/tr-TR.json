@@ -161,5 +161,16 @@
         "buzz_blocked": "Bu site için bildirimler engellenmiş. Tarayıcınızın ayarlarında izin verin, ardından zile yeniden dokunun.",
         "buzz_failed": "Uyandırma titreşimi açılamadı. Bağlantınızı kontrol edip yeniden deneyin.",
         "wake_up": "Uyan"
+    },
+    "chat": {
+        "title": "Sohbet",
+        "placeholder": "Bir mesaj yazın",
+        "empty": "Henüz mesaj yok",
+        "seat_to_write": "Burada yazmak için bir koltuğa oturun",
+        "send": "Gönder",
+        "storyteller": "Hikâye Anlatıcı",
+        "storyteller_named": "ST {name}",
+        "whisper_notice": "Hikâye Anlatıcı fısıltıları okuyabilir.",
+        "global": "Genel"
     }
 }

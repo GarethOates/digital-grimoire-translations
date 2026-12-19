@@ -161,5 +161,16 @@
         "buzz_blocked": "Las notificaciones están bloqueadas para este sitio. Permitilas en la configuración de tu navegador y después tocá la campana de nuevo.",
         "buzz_failed": "No se pudo activar la vibración para despertar. Revisá tu conexión e intentá de nuevo.",
         "wake_up": "Despertate"
+    },
+    "chat": {
+        "title": "Chat",
+        "placeholder": "Escribí un mensaje",
+        "empty": "Todavía no hay mensajes",
+        "seat_to_write": "Sentate para escribir acá",
+        "send": "Enviar",
+        "storyteller": "Narrador",
+        "storyteller_named": "ST {name}",
+        "whisper_notice": "El Narrador puede leer los susurros.",
+        "global": "Global"
     }
 }

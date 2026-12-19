@@ -1140,5 +1140,14 @@
         "imported": "Imported {count} games from Clocktracker.",
         "import_none": "That file has no games you ran as Storyteller.",
         "import_failed": "Couldn't import that file. Use the CSV exactly as Clocktracker exported it."
+    },
+    "chat": {
+        "title": "Chat",
+        "placeholder": "Write a message",
+        "empty": "No messages yet",
+        "storyteller_named": "ST {name}",
+        "global": "Global",
+        "whispers": "Whispers",
+        "whisper_read_only": "You can read whispers but not write in them."
     }
 }

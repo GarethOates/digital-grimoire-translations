@@ -161,5 +161,16 @@
         "buzz_blocked": "此网站的通知已被屏蔽。请在浏览器设置中允许通知，然后再次点按铃铛。",
         "buzz_failed": "无法开启唤醒震动。请检查网络连接后重试。",
         "wake_up": "该醒了"
+    },
+    "chat": {
+        "title": "聊天",
+        "placeholder": "写一条消息",
+        "empty": "还没有消息",
+        "seat_to_write": "入座后才能在这里发言",
+        "send": "发送",
+        "storyteller": "说书人",
+        "storyteller_named": "ST {name}",
+        "whisper_notice": "说书人可以看到悄悄话。",
+        "global": "全体"
     }
 }
