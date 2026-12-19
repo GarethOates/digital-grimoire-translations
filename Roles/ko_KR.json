@@ -1,0 +1,2529 @@
+[
+    {
+        "id": "dusk",
+        "name": "황혼",
+        "edition": "special",
+        "firstNightReminder": "밤 단계를 시작한다. 모두 눈을 감았는지 확인한다.",
+        "otherNightReminder": "밤 단계를 시작한다. 모두 눈을 감았는지 확인한다."
+    },
+    {
+        "id": "dawn",
+        "name": "새벽",
+        "edition": "special",
+        "firstNightReminder": "잠시 기다린 뒤 모두에게 눈을 뜨라고 한다.",
+        "otherNightReminder": "잠시 기다린 뒤 모두에게 눈을 뜨라고 한다."
+    },
+    {
+        "id": "minioninfo",
+        "name": "하수인 정보",
+        "team": "minion",
+        "edition": "special",
+        "firstNightReminder": "7명 이상이면 하수인들을 함께 깨운다. *이 사람이 악마입니다*를 보여 주고 악마를 가리킨다. *당신의 하수인입니다*를 보여 주고 다른 하수인들을 가리킨다."
+    },
+    {
+        "id": "demoninfo",
+        "name": "악마 정보",
+        "team": "demon",
+        "edition": "special",
+        "firstNightReminder": "7명 이상이면 악마를 깨운다. *당신의 하수인입니다*를 보여 주고 하수인들을 한 명씩 가리킨다. *게임에 없는 캐릭터입니다*와 게임에 없는 선한 캐릭터 토큰 3개를 보여 준다."
+    },
+    {
+        "id": "steward",
+        "name": "시종",
+        "team": "townsfolk",
+        "edition": "carousel",
+        "firstNightReminder": "*알고 있음*으로 표시한 플레이어를 가리킨다.",
+        "reminders": [
+            "알고 있음"
+        ],
+        "setup": false,
+        "ability": "선한 플레이어 1명을 알고 시작한다.",
+        "flavor": "감히 마님을 의심하다니요? 전 평생 마님을 모셨어요. 무려 아홉 해를요!"
+    },
+    {
+        "id": "knight",
+        "name": "기사",
+        "team": "townsfolk",
+        "edition": "carousel",
+        "firstNightReminder": "*알고 있음*으로 표시한 2명을 가리킨다.",
+        "reminders": [
+            "알고 있음",
+            "알고 있음"
+        ],
+        "setup": false,
+        "ability": "악마가 아닌 플레이어 2명을 알고 시작한다.",
+        "flavor": "사람은 거짓말을 할 때마다 세상의 일부를 죽인다."
+    },
+    {
+        "id": "chef",
+        "name": "요리사",
+        "edition": "tb",
+        "team": "townsfolk",
+        "firstNightReminder": "손가락으로 수를 알려 준다.",
+        "reminders": [],
+        "setup": false,
+        "ability": "서로 인접해 앉은 악한 플레이어가 몇 쌍인지 알고 시작한다.",
+        "flavor": "오늘 저녁 예약이 묘하군. 메이웨더 부인이 허드슨 골목의 그 건달과 어울린 적은 한 번도 없었는데. 오늘은 둘이서 한 테이블이라니."
+    },
+    {
+        "id": "noble",
+        "name": "귀족",
+        "edition": "carousel",
+        "team": "townsfolk",
+        "firstNightReminder": "*알고 있음*으로 표시한 3명을 가리킨다.",
+        "reminders": [
+            "알고 있음",
+            "알고 있음",
+            "알고 있음"
+        ],
+        "setup": false,
+        "ability": "플레이어 3명 중 정확히 1명이 악하다는 사실을 알고 시작한다.",
+        "flavor": "빈정거림은 가장 저급한 재치라지요. 허나 선생의 비평에 한 말씀 드리자면, 그것도 재치는 재치랍니다."
+    },
+    {
+        "id": "investigator",
+        "name": "조사관",
+        "edition": "tb",
+        "team": "townsfolk",
+        "firstNightReminder": "해당 하수인 토큰을 보여 주고 *하수인*과 *오답*으로 표시한 2명을 가리킨다.",
+        "reminders": [
+            "하수인",
+            "오답"
+        ],
+        "setup": false,
+        "ability": "스토리텔러가 지정한 2명 중 1명이 특정 하수인이라는 사실을 알고 시작한다. 어떤 하수인인지도 안다.",
+        "flavor": "산책하기 좋은 밤이죠, 모로조프 씨? 아니면… 모로조프 남작님이라 불러야 할까요?"
+    },
+    {
+        "id": "washerwoman",
+        "name": "세탁부",
+        "edition": "tb",
+        "team": "townsfolk",
+        "firstNightReminder": "해당 마을 주민 토큰을 보여 주고 *마을 주민*과 *오답*으로 표시한 2명을 가리킨다.",
+        "reminders": [
+            "마을 주민",
+            "오답"
+        ],
+        "setup": false,
+        "ability": "스토리텔러가 지정한 2명 중 1명이 특정 마을 주민이라는 사실을 알고 시작한다. 어떤 마을 주민인지도 안다.",
+        "flavor": "예복에 핏자국이라뇨? 이건 요리용 셰리주예요. 참 칠칠치도 못하지."
+    },
+    {
+        "id": "clockmaker",
+        "name": "시계공",
+        "edition": "snv",
+        "team": "townsfolk",
+        "firstNightReminder": "손가락으로 수를 알려 준다.",
+        "reminders": [],
+        "setup": false,
+        "ability": "악마에서 가장 가까운 하수인까지 몇 칸 떨어져 있는지 알고 시작한다. (바로 옆자리는 1칸)",
+        "flavor": "방해 말게. 시계는 계속 가야 해. 원은 생명의 상징이자 그 신성한 기계 속에 만물과 모든 답을 품고 있지. 난 일해야 하네."
+    },
+    {
+        "id": "grandmother",
+        "name": "할머니",
+        "edition": "bmr",
+        "team": "townsfolk",
+        "firstNightReminder": "손주를 가리키고 그 캐릭터 토큰을 보여 준다.",
+        "otherNightReminder": "악마가 손주를 죽였다면 할머니도 죽는다. :reminder:",
+        "reminders": [
+            "손주",
+            "사망"
+        ],
+        "setup": false,
+        "ability": "선한 플레이어 1명과 그 캐릭터를 알고 시작한다. 악마가 그 플레이어를 죽이면 당신도 죽는다.",
+        "flavor": "얘야, 나갈 땐 외투 챙기렴. 보온병도, 목도리도. 할미 심장 약한 거 알지? 네가 감기라도 걸리면… 더한 일이라도 생기면 난 어쩌니?"
+    },
+    {
+        "id": "librarian",
+        "name": "사서",
+        "edition": "tb",
+        "team": "townsfolk",
+        "firstNightReminder": "해당 이방인 토큰을 보여 주고 *이방인*과 *오답*으로 표시한 2명을 가리킨다. 이방인이 없다면 0을 알려 준다.",
+        "reminders": [
+            "이방인",
+            "오답"
+        ],
+        "setup": false,
+        "ability": "스토리텔러가 지정한 2명 중 1명이 특정 이방인이라는 사실과 그 캐릭터를 알고 시작한다. 또는 게임에 이방인이 없다는 사실을 알고 시작한다.",
+        "flavor": "물론이죠, 부인. 평소라면 서고에 보관된 마법서를 빌려 드릴 수 있습니다만, 회원이 아니신 듯하군요."
+    },
+    {
+        "id": "shugenja",
+        "name": "수행자",
+        "team": "townsfolk",
+        "edition": "carousel",
+        "firstNightReminder": "시계 방향 또는 반시계 방향을 가리킨다.",
+        "reminders": [],
+        "setup": false,
+        "ability": "가장 가까운 악한 플레이어가 시계 방향에 있는지 반시계 방향에 있는지 알고 시작한다. 거리가 같다면 어느 쪽이든 알려 줄 수 있다.",
+        "flavor": "이것도 꿈. 저것도 꿈. 모두 꿈입니다."
+    },
+    {
+        "id": "pixie",
+        "name": "픽시",
+        "edition": "carousel",
+        "team": "townsfolk",
+        "firstNightReminder": "*광기*로 표시한 마을 주민의 캐릭터 토큰을 보여 준다.",
+        "reminders": [
+            "광기",
+            "능력 있음"
+        ],
+        "setup": false,
+        "ability": "게임에 참가 중인 마을 주민 캐릭터 1개를 알고 시작한다. 자신이 그 캐릭터라고 ‘광기’를 보였다면, 그 플레이어가 죽을 때 해당 능력을 얻는다.",
+        "flavor": "빙글빙글 정원을 돌아라. 소녀들은 이리저리, 소년들은 나무 위로. 픽시는 누가 될까? 웃으며 마을로 가는 귀부인? 도끼로 숲을 베는 나리? 네 것은 내 것, 내 것은 귀한 것. 난 철없는 꼬마 픽시!"
+    },
+    {
+        "id": "bountyhunter",
+        "name": "현상금 사냥꾼",
+        "edition": "carousel",
+        "team": "townsfolk",
+        "firstNightReminder": "*알고 있음*으로 표시한 플레이어를 가리킨다.",
+        "otherNightReminder": "*알고 있음*으로 표시한 플레이어가 오늘 낮이나 오늘 밤에 죽었다면 새로 표시한 플레이어를 가리킨다.",
+        "reminders": [
+            "알고 있음"
+        ],
+        "setup": true,
+        "ability": "악한 플레이어 1명을 알고 시작한다. 그 플레이어가 죽으면 그날 밤 다른 악한 플레이어 1명을 알게 된다. [마을 주민 1명이 악하다]",
+        "flavor": "썩은 내가 진동하는 거리를 홀로 걷는다. 콧속을 파고드는 악취에 혐오가, 그리고 기대가 타오른다. 이 비참한 곳의 병은 밤마다 깊어진다. 그리고 나… 내가 바로 치료제다."
+    },
+    {
+        "id": "empath",
+        "name": "공감능력자",
+        "edition": "tb",
+        "team": "townsfolk",
+        "firstNightReminder": "손가락으로 수를 알려 준다.",
+        "otherNightReminder": "손가락으로 수를 알려 준다.",
+        "reminders": [],
+        "setup": false,
+        "ability": "매일 밤, 살아 있는 두 이웃 중 몇 명이 악한지 알게 된다.",
+        "flavor": "피부가 따끔거려. 여기 뭔가 잘못됐어. 느껴져."
+    },
+    {
+        "id": "highpriestess",
+        "name": "대사제",
+        "team": "townsfolk",
+        "edition": "carousel",
+        "firstNightReminder": "플레이어 1명을 가리킨다.",
+        "otherNightReminder": "플레이어 1명을 가리킨다.",
+        "reminders": [],
+        "setup": false,
+        "ability": "매일 밤, 스토리텔러가 보기에 당신이 꼭 대화해 봐야 할 사람 1명을 알게 된다.",
+        "flavor": "인격을 가면으로 쓰는 인격 뒤에는 생명이 있다. 때로 생명은 가면을 벗고, 심연은 심연에 응답한다."
+    },
+    {
+        "id": "sailor",
+        "name": "선원",
+        "edition": "bmr",
+        "team": "townsfolk",
+        "firstNightReminder": "선원이 생존자 1명을 선택한다. 둘 중 1명에게 만취를 표시한다. :reminder:",
+        "otherNightReminder": "선원이 생존자 1명을 선택한다. 둘 중 1명에게 만취를 표시한다. :reminder:",
+        "reminders": [
+            "만취"
+        ],
+        "setup": false,
+        "ability": "당신은 죽지 않는다. 매일 밤, 생존 플레이어 1명을 선택한다(본인도 가능). 둘 중 1명은 다음 날 낮이 끝날 때까지 만취한다.",
+        "flavor": "술로는 여기 누구든 이길 수 있지! 거기 수다쟁이, 한판 할 텐가? 싫어? 그럼 할머니는? 올드 맥킬리의 향신료 듬뿍 든 럼은 드셔 보셨수? 가슴에 털이 날 거요! 자, 올라타시지!"
+    },
+    {
+        "id": "balloonist",
+        "name": "열기구 조종사",
+        "edition": "carousel",
+        "team": "townsfolk",
+        "firstNightReminder": "아무 플레이어나 1명 가리킨다. :reminder:",
+        "otherNightReminder": "지난밤에 가리킨 플레이어와 캐릭터 유형이 다른 플레이어 1명을 가리킨다. :reminder:",
+        "reminders": [
+            "알고 있음"
+        ],
+        "setup": true,
+        "ability": "매일 밤, 지난밤에 알게 된 플레이어와 캐릭터 유형이 다른 플레이어 1명을 알게 된다. [이방인 +0 또는 +1]",
+        "flavor": "불을 더! 더 높이! 더 높이! 위에서 보니 정말 아름답지 않나요? 강가 버드나무 밑에서 낚시하는 아이들, 서커스 천막 기둥에 비치는 햇살도 보여요? 어라, 포도밭에 웬 노인이 혼자 쓰러져 있잖아? 불 줄여! 아래로! 더 아래로!"
+    },
+    {
+        "id": "general",
+        "name": "장군",
+        "edition": "carousel",
+        "team": "townsfolk",
+        "firstNightReminder": "엄지로 선 우세, 악 우세 또는 대등함을 알려 준다.",
+        "otherNightReminder": "엄지로 선 우세, 악 우세 또는 대등함을 알려 준다.",
+        "reminders": [],
+        "setup": false,
+        "ability": "매일 밤, 스토리텔러가 보기에 선과 악 중 어느 쪽이 우세한지, 아니면 양쪽이 대등한지 알게 된다.",
+        "flavor": "명언이나 남길 시간 없다."
+    },
+    {
+        "id": "preacher",
+        "name": "전도사",
+        "edition": "carousel",
+        "team": "townsfolk",
+        "firstNightReminder": "전도사가 1명을 선택한다. :reminder: 하수인을 선택했다면 전도사를 재우고 그 하수인을 깨운다. *이 캐릭터가 당신을 선택했습니다*와 전도사 토큰을 보여 준다.",
+        "otherNightReminder": "전도사가 1명을 선택한다. :reminder: 하수인을 선택했다면 전도사를 재우고 그 하수인을 깨운다. *이 캐릭터가 당신을 선택했습니다*와 전도사 토큰을 보여 준다.",
+        "reminders": [
+            "능력 없음",
+            "능력 없음",
+            "능력 없음"
+        ],
+        "setup": false,
+        "ability": "매일 밤, 플레이어 1명을 선택한다. 하수인이 선택되면 그 사실을 알게 된다. 지금까지 선택한 하수인은 모두 능력을 잃는다.",
+        "flavor": "가난하고 병든 것보다는 부유하고 건강한 게 낫습니다."
+    },
+    {
+        "id": "chambermaid",
+        "name": "하녀",
+        "edition": "bmr",
+        "team": "townsfolk",
+        "firstNightReminder": "하녀가 본인을 제외한 생존 플레이어 2명을 선택한다. 손가락으로 수를 알려 준다.",
+        "otherNightReminder": "하녀가 본인을 제외한 생존 플레이어 2명을 선택한다. 손가락으로 수를 알려 준다.",
+        "reminders": [],
+        "setup": false,
+        "ability": "매일 밤, 본인을 제외한 생존 플레이어 2명을 선택한다. 그중 몇 명이 오늘 밤 자신의 능력 때문에 깨어났는지 알게 된다.",
+        "flavor": "수상한 건 전혀 못 봤어요, 마님. 송구하지만 뭘 봤다 해도, 말씀하신 대로 주인어른이 열한 시쯤 교수님 연구실에 몰래 들어가 묘한 약을 섞는 모습은 절대 아니었답니다."
+    },
+    {
+        "id": "villageidiot",
+        "name": "마을 백치",
+        "team": "townsfolk",
+        "edition": "carousel",
+        "firstNightReminder": "마을 백치가 여러 명이면 추가된 마을 백치 중 1명에게 *만취*를 표시한다. :reminder: 한 번에 1명씩 깨워 플레이어 1명을 선택하게 한다. 엄지로 성향을 알려 준다.",
+        "otherNightReminder": "마을 백치를 한 번에 1명씩 깨워 플레이어 1명을 선택하게 한다. 엄지로 성향을 알려 준다.",
+        "reminders": [
+            "만취"
+        ],
+        "setup": true,
+        "ability": "매일 밤, 플레이어 1명을 선택해 그 성향을 알게 된다. [마을 백치 0~2명 추가. 추가된 마을 백치 중 1명은 만취한다]",
+        "special": [
+            {
+                "type": "selection",
+                "name": "bag-duplicate"
+            }
+        ],
+        "flavor": "장미는 파랗고 제비꽃은 빨갛네. 방금 한 말은 거꾸로 들어 주게."
+    },
+    {
+        "id": "snakecharmer",
+        "name": "뱀조련사",
+        "edition": "snv",
+        "team": "townsfolk",
+        "firstNightReminder": "뱀조련사가 생존자 1명을 선택한다. 악마라면 *당신은*과 악마 토큰을 보여 주고 엄지를 내린다. 둘의 토큰을 바꾸고 원래 뱀조련사를 재운다. 원래 악마를 깨워 *당신은*과 뱀조련사 토큰을 보여 주고 엄지를 올린다. 새 뱀조련사에게 중독을 표시한다. :reminder:",
+        "otherNightReminder": "뱀조련사가 생존자 1명을 선택한다. 악마라면 *당신은*과 악마 토큰을 보여 주고 엄지를 내린다. 둘의 토큰을 바꾸고 원래 뱀조련사를 재운다. 원래 악마를 깨워 *당신은*과 뱀조련사 토큰을 보여 주고 엄지를 올린다. 새 뱀조련사에게 중독을 표시한다. :reminder:",
+        "reminders": [
+            "중독"
+        ],
+        "setup": false,
+        "ability": "매일 밤, 생존 플레이어 1명을 선택한다. 악마를 선택하면 서로 캐릭터와 성향을 맞바꾼 뒤 새 뱀조련사가 중독된다.",
+        "flavor": "나리, 전 미천한 몸이지만 제 피리는 황금이지요. 신께서 허락하신다면 한 곡조로 사나운 지니도 길들입니다. 밧줄보다 탐욕에 목을 매는 자가 많다지만 전 아닙니다, 나리… 저는요."
+    },
+    {
+        "id": "mathematician",
+        "name": "수학자",
+        "edition": "snv",
+        "team": "townsfolk",
+        "firstNightReminder": "손가락으로 수를 알려 준다.",
+        "otherNightReminder": "손가락으로 수를 알려 준다.",
+        "reminders": [
+            "비정상",
+            "비정상",
+            "비정상",
+            "비정상",
+            "비정상"
+        ],
+        "setup": false,
+        "ability": "매일 밤, 오늘 새벽부터 지금까지 다른 캐릭터의 능력 때문에 자신의 능력이 비정상적으로 작동한 플레이어가 몇 명인지 알게 된다.",
+        "flavor": "기초 산술을 어느 정도 다룰 수 있는 무모순 형식 체계 x는 불완전하다. 즉 x의 언어로 표현할 수 있으나 x 안에서는 증명도 반증도 할 수 없는 명제가 있다. 따라서 자네는 만취했네."
+    },
+    {
+        "id": "king",
+        "name": "왕",
+        "edition": "carousel",
+        "team": "townsfolk",
+        "firstNightReminder": "악마를 깨워 *이 플레이어는*과 왕 토큰을 보여 주고 왕을 가리킨다.",
+        "otherNightReminder": "죽은 플레이어 수가 생존자 수 이상이면 생존자 1명의 캐릭터 토큰을 보여 준다.",
+        "reminders": [],
+        "setup": false,
+        "ability": "매일 밤, 죽은 플레이어 수가 생존자 수 이상이면 살아 있는 캐릭터 1개를 알게 된다. 악마는 당신이 왕임을 안다.",
+        "flavor": "필멸의 다툼이 빚는 낯선 선율과 신비와 설움이 감미로운 죽음의 밤 사이, 길고도 찬란한 운명의 기쁨이 자유로이 피어나네. 저마다 칠한 얼굴을 드러낼 때마다 그 정원에 꽃이 피네."
+    },
+    {
+        "id": "dreamer",
+        "name": "몽상가",
+        "edition": "snv",
+        "team": "townsfolk",
+        "firstNightReminder": "몽상가가 1명을 가리킨다. 선한 캐릭터와 악한 캐릭터 토큰을 하나씩 보여 준다. 하나는 그 플레이어의 캐릭터여야 한다.",
+        "otherNightReminder": "몽상가가 1명을 가리킨다. 선한 캐릭터와 악한 캐릭터 토큰을 하나씩 보여 준다. 하나는 그 플레이어의 캐릭터여야 한다.",
+        "reminders": [],
+        "setup": false,
+        "ability": "매일 밤, 본인과 여행자를 제외한 플레이어 1명을 선택한다. 선한 캐릭터 1개와 악한 캐릭터 1개를 알게 되며, 둘 중 하나가 그 플레이어의 캐릭터다.",
+        "flavor": "시계공이 기억나. 하늘은 붉고 프랙털 삼각형이 비처럼 내렸어. 제비꽃 향과 보글거리는 소리. 눈이 빛나고 수염이 듬성듬성 난 여자가 하늘을 향해 쉭쉭댔지. 그때 잠에서 깼어."
+    },
+    {
+        "id": "fortuneteller",
+        "name": "점쟁이",
+        "edition": "tb",
+        "team": "townsfolk",
+        "firstNightReminder": "점쟁이가 2명을 선택한다. 그중 악마나 *미끼*가 있으면 고개를 끄덕이고, 없으면 가로젓는다.",
+        "otherNightReminder": "점쟁이가 2명을 선택한다. 그중 악마나 *미끼*가 있으면 고개를 끄덕이고, 없으면 가로젓는다.",
+        "reminders": [
+            "미끼"
+        ],
+        "setup": false,
+        "ability": "매일 밤, 플레이어 2명을 선택해 그중에 악마가 있는지 알게 된다. 단, 선한 플레이어 중 1명은 당신에게 악마로 보인다. 본인일 수도 있다.",
+        "flavor": "당신 영혼에서 거대한 악이 느껴져요! 하긴… 향수 탓일지도요. 전 딱총나무 열매에 알레르기가 있거든요."
+    },
+    {
+        "id": "cultleader",
+        "name": "사교 교주",
+        "edition": "carousel",
+        "team": "townsfolk",
+        "firstNightReminder": "교주의 성향이 바뀌었다면 *당신은* 정보 토큰을 보여 준다. 엄지로 성향을 알려 준다.",
+        "otherNightReminder": "교주의 성향이 바뀌었다면 *당신은* 정보 토큰을 보여 준다. 엄지로 성향을 알려 준다.",
+        "reminders": [],
+        "setup": false,
+        "ability": "매일 밤, 살아 있는 이웃 한 명과 같은 성향이 된다. 선한 플레이어가 모두 당신의 교단에 가입하기로 하면 당신의 팀이 승리한다.",
+        "flavor": "스스로 지혜롭다 여기더니 어리석은 자가 되었도다."
+    },
+    {
+        "id": "flowergirl",
+        "name": "꽃파는 소녀",
+        "edition": "snv",
+        "team": "townsfolk",
+        "otherNightReminder": "고개를 끄덕이거나 가로젓는다.",
+        "reminders": [
+            "악마 투표함",
+            "악마 투표 안 함"
+        ],
+        "setup": false,
+        "ability": "매일 밤*, 오늘 낮에 악마가 투표했는지 알게 된다. 그 후 악마가 바뀌어도 투표 당시의 악마를 기준으로 한다.",
+        "flavor": "어제의 제비꽃은 시들어 죽었지만 오늘은 내 양귀비가 피어나네."
+    },
+    {
+        "id": "towncrier",
+        "name": "포고자",
+        "edition": "snv",
+        "team": "townsfolk",
+        "otherNightReminder": "고개를 끄덕이거나 가로젓는다.",
+        "reminders": [
+            "하수인 지명 안 함",
+            "하수인 지명함"
+        ],
+        "setup": false,
+        "ability": "매일 밤*, 오늘 낮에 하수인이 지명했는지 알게 된다.",
+        "flavor": "들으시오! 미궁에서 마녀가 요술을 부렸소! 천재 서번트가 진실을 밝혔소! 마을이 위험하오! 들으시오!"
+    },
+    {
+        "id": "oracle",
+        "name": "오라클",
+        "edition": "snv",
+        "team": "townsfolk",
+        "otherNightReminder": "손가락으로 수를 알려 준다.",
+        "reminders": [],
+        "setup": false,
+        "ability": "매일 밤*, 현재 죽은 플레이어 중 몇 명이 악한지 알게 된다.",
+        "flavor": "선택받은 자만이 장막 너머를 볼 수 있다. 잠들지 못한 망자들은 말없이 얼어붙은 북쪽을 가리킨다."
+    },
+    {
+        "id": "undertaker",
+        "name": "장의사",
+        "edition": "tb",
+        "team": "townsfolk",
+        "otherNightReminder": "오늘 낮에 처형으로 죽은 플레이어가 있다면 그 캐릭터 토큰을 보여 준다.",
+        "reminders": [
+            "오늘 사망"
+        ],
+        "setup": false,
+        "ability": "매일 밤*, 오늘 낮에 처형으로 죽은 플레이어의 캐릭터를 알게 된다.",
+        "flavor": "흠… 이게 뭘까? 왼쪽 장화는 굽까지 닳았고 장화 혀 밑엔 부싯돌 부스러기가 있군. 군인의 복장이야."
+    },
+    {
+        "id": "innkeeper",
+        "name": "여관주인",
+        "edition": "bmr",
+        "team": "townsfolk",
+        "otherNightReminder": "여관주인이 2명을 선택한다. 둘 다 보호하고 그중 1명에게 만취를 표시한다. :reminder: :reminder: :reminder:",
+        "reminders": [
+            "안전",
+            "안전",
+            "만취"
+        ],
+        "setup": false,
+        "ability": "매일 밤*, 플레이어 2명을 선택한다(본인도 가능). 그 둘은 오늘 밤 죽지 않는다. 단, 그중 1명은 다음 날 낮이 끝날 때까지 만취한다.",
+        "flavor": "들어오시오, 나그네여. 지친 몸을 쉬고 한잔하며 즐기시오. 오늘 밤은 어둠의 군세도 그대를 괴롭히지 못하리니."
+    },
+    {
+        "id": "monk",
+        "name": "수도승",
+        "edition": "tb",
+        "team": "townsfolk",
+        "otherNightReminder": "수도승이 본인 외에 1명을 선택한다. 해당 플레이어에게 *안전*을 표시한다. :reminder:",
+        "reminders": [
+            "안전"
+        ],
+        "setup": false,
+        "ability": "매일 밤*, 본인을 제외한 플레이어 1명을 선택한다. 그 플레이어는 오늘 밤 악마로부터 안전하다.",
+        "flavor": "오늘 밤은 죽음의 바람이 부는군요. 형제여, 폭풍이 그칠 때까지 수도원에 머무시오. 내 말에 걸고, 내 목숨에 걸고 그대를 지키리다."
+    },
+    {
+        "id": "gambler",
+        "name": "도박꾼",
+        "edition": "bmr",
+        "team": "townsfolk",
+        "otherNightReminder": "도박꾼이 플레이어 1명과 캐릭터 1개를 선택한다. :reminder:",
+        "reminders": [
+            "사망"
+        ],
+        "setup": false,
+        "ability": "매일 밤*, 플레이어 1명을 선택하고 그 캐릭터를 추측한다(본인도 가능). 틀리면 당신이 죽는다.",
+        "flavor": "앞면이면 내가 이기고, 뒷면이면 네가 지는 거야."
+    },
+    {
+        "id": "acrobat",
+        "name": "기예꾼",
+        "edition": "carousel",
+        "team": "townsfolk",
+        "otherNightReminder": "기예꾼이 1명을 선택한다. :reminder:",
+        "reminders": [
+            "사망",
+            "선택됨"
+        ],
+        "setup": false,
+        "ability": "매일 밤*, 플레이어 1명을 선택한다. 그 플레이어가 오늘 밤 만취 또는 중독 상태이거나 새로 그 상태가 되면 당신이 죽는다.",
+        "flavor": "신사 숙녀 여러분, 모자를 꼭 붙드십시오! 여러분의 환호와 경탄을 위해 이 몸이 중력의 법칙을 거스르고 허공에서 춤추는 묘기를 선보이겠습니다!"
+    },
+    {
+        "id": "exorcist",
+        "name": "퇴마사",
+        "edition": "bmr",
+        "team": "townsfolk",
+        "otherNightReminder": "퇴마사가 1명을 선택한다. :reminder: 퇴마사를 재운다. 악마를 선택했다면 악마를 깨워 *이 캐릭터가 당신을 선택했습니다*와 퇴마사 토큰을 보여 주고 퇴마사를 가리킨다.",
+        "reminders": [
+            "선택됨"
+        ],
+        "setup": false,
+        "ability": "매일 밤*, 지난밤과 다른 플레이어 1명을 선택한다. 악마를 선택하면 악마는 당신이 누구인지 알게 된 뒤 오늘 밤 자신의 능력으로 깨어나지 않는다.",
+        "flavor": "주 예수 그리스도의 이름과 권능으로 모든 부정한 영과 사탄의 권세, 지옥의 적과 악마의 군단과 무리를 쫓아내노라. 신의 교회와 그분의 형상대로 지으시고 거룩한 어린양의 피로 구원하신 영혼에게서 멀리 떠나라!"
+    },
+    {
+        "id": "lycanthrope",
+        "name": "늑대인간",
+        "edition": "carousel",
+        "team": "townsfolk",
+        "otherNightReminder": "늑대인간이 생존자 1명을 선택한다. :reminder:",
+        "reminders": [
+            "악으로 판정",
+            "사망"
+        ],
+        "setup": false,
+        "ability": "매일 밤*, 살아 있는 플레이어 1명을 선택한다. 선하다면 그 플레이어는 죽고 오늘 밤 악마는 아무도 죽이지 못한다. 선한 플레이어 1명은 악한 것으로 판정된다.",
+        "flavor": "문명의 얇은 껍질 아래 광기가 울부짖고 있다."
+    },
+    {
+        "id": "gossip",
+        "name": "험담꾼",
+        "edition": "bmr",
+        "team": "townsfolk",
+        "otherNightReminder": "험담꾼의 주장으로 누군가 죽어야 한다면 1명을 죽인다. :reminder:",
+        "reminders": [
+            "사망"
+        ],
+        "setup": false,
+        "ability": "매일 낮, 공개적으로 한 가지 주장을 할 수 있다. 그 말이 사실이면 그날 밤 플레이어 1명이 죽는다.",
+        "flavor": "어쩌고저쩌고 이러쿵저러쿵 쑥덕쑥덕 속닥속닥 어쩌고저쩌고 이러쿵저러쿵. 그렇다니까."
+    },
+    {
+        "id": "savant",
+        "name": "서번트",
+        "edition": "snv",
+        "team": "townsfolk",
+        "reminders": [],
+        "setup": false,
+        "ability": "매일 낮, 개인적으로 스토리텔러를 방문해 두 가지 정보를 얻을 수 있다. 하나는 참이고 하나는 거짓이다.",
+        "flavor": "바닥에 성냥개비 일흔두 개… 해는 일찍 지는데 달은 그대로… 찢긴 천… 저택에 깃든 악… 셋씩 셋… 우리가 믿던 자는 겉과 달라… 녹색 불빛은 마그네슘… 잔여물은 있지만 무늬가 틀려… 바닥에 성냥개비 일흔두 개…"
+    },
+    {
+        "id": "alsaahir",
+        "name": "알사히르",
+        "team": "townsfolk",
+        "edition": "carousel",
+        "reminders": [],
+        "setup": false,
+        "ability": "매일 낮, 누가 하수인이고 누가 악마인지 공개적으로 추측할 수 있다. 하수인과 악마를 모두 정확히 맞히면 선팀이 승리한다.",
+        "flavor": "내가 여기 있는 건 너 때문이고, 네가 여기 있는 건 나 때문이다."
+    },
+    {
+        "id": "engineer",
+        "name": "기계공",
+        "edition": "carousel",
+        "team": "townsfolk",
+        "firstNightReminder": "기계공이 하수인들이나 악마를 정할 수 있다. 기계공을 재운 뒤 대상자를 한 명씩 깨워 *당신은*과 새 캐릭터 토큰을 보여 준다. :reminder:",
+        "otherNightReminder": "기계공이 하수인들이나 악마를 정할 수 있다. 기계공을 재운 뒤 대상자를 한 명씩 깨워 *당신은*과 새 캐릭터 토큰을 보여 준다. :reminder:",
+        "reminders": [
+            "능력 없음"
+        ],
+        "setup": false,
+        "ability": "게임당 한 번, 밤에 게임에 참가할 하수인들을 정하거나 악마를 정한다.",
+        "flavor": "휘어지면 좋지. 부러지면, 뭐, 어차피 고쳐야 할 물건이었겠지."
+    },
+    {
+        "id": "nightwatchman",
+        "name": "야경꾼",
+        "edition": "carousel",
+        "team": "townsfolk",
+        "firstNightReminder": "야경꾼이 1명을 선택할 수 있다. 야경꾼을 재우고 상대를 깨워 *이 플레이어는*과 야경꾼 토큰을 보여 준 뒤 야경꾼을 가리킨다. :reminder:",
+        "otherNightReminder": "야경꾼이 1명을 선택할 수 있다. 야경꾼을 재우고 상대를 깨워 *이 플레이어는*과 야경꾼 토큰을 보여 준 뒤 야경꾼을 가리킨다. :reminder:",
+        "reminders": [
+            "능력 없음"
+        ],
+        "setup": false,
+        "ability": "게임당 한 번, 밤에 플레이어 1명을 선택한다. 그 플레이어는 당신이 야경꾼임을 알게 된다.",
+        "flavor": "밤은 춥고 외롭지만 달과 별, 상쾌한 바람과 돌길을 두드리는 가죽 장화 소리가 벗이 되어 주지. 저기 흐린 창 뒤에 촛불이 어른거리는군…"
+    },
+    {
+        "id": "courtier",
+        "name": "대신",
+        "edition": "bmr",
+        "team": "townsfolk",
+        "firstNightReminder": "대신이 캐릭터 1개를 선택할 수 있다. :reminder: :reminder:",
+        "otherNightReminder": "대신이 캐릭터 1개를 선택할 수 있다. :reminder: :reminder:",
+        "reminders": [
+            "만취 3",
+            "만취 2",
+            "만취 1",
+            "능력 없음"
+        ],
+        "setup": false,
+        "ability": "게임당 한 번, 밤에 캐릭터 1개를 선택한다. 그 캐릭터는 3일 밤낮 동안 만취한다. (밤-낮-밤-낮-밤-낮)",
+        "flavor": "양 한 마리가 이끄는 사자 백 마리보다 사자 한 마리가 이끄는 양 백 마리가 더 두렵소."
+    },
+    {
+        "id": "seamstress",
+        "name": "재봉사",
+        "edition": "snv",
+        "team": "townsfolk",
+        "firstNightReminder": "재봉사가 본인 외에 2명을 선택할 수 있다. 성향이 같으면 고개를 끄덕이고 다르면 가로젓는다. :reminder:",
+        "otherNightReminder": "재봉사가 본인 외에 2명을 선택할 수 있다. 성향이 같으면 고개를 끄덕이고 다르면 가로젓는다. :reminder:",
+        "reminders": [
+            "능력 없음"
+        ],
+        "setup": false,
+        "ability": "게임당 한 번, 밤에 본인을 제외한 플레이어 2명을 선택해 둘의 성향이 같은지 알 수 있다.",
+        "flavor": "캐시미어 코트를 입은 이방인이 우리 벨에게 청혼했다면서요? 벨이 승낙까지 했다고요? 그래도 해리와 그 저글러가 축제에서 한 짓에 비하면 별것 아니죠! 제 입이 가벼웠다면 할 말이 참 많을 텐데… 정말로요."
+    },
+    {
+        "id": "philosopher",
+        "name": "철학자",
+        "edition": "snv",
+        "team": "townsfolk",
+        "firstNightReminder": "철학자가 캐릭터 1개를 선택할 수 있다. 필요하면 캐릭터 토큰을 교체한다. :reminder:",
+        "otherNightReminder": "철학자가 캐릭터 1개를 선택할 수 있다. 필요하면 캐릭터 토큰을 교체한다. :reminder:",
+        "reminders": [
+            "만취"
+        ],
+        "remindersGlobal": [
+            "철학자임"
+        ],
+        "setup": false,
+        "ability": "게임당 한 번, 밤에 선한 캐릭터 1개를 선택해 그 능력을 얻는다. 그 캐릭터가 게임에 참가 중이라면 해당 플레이어는 만취한다.",
+        "special": [
+            {
+                "type": "reveal",
+                "name": "replace-character"
+            }
+        ],
+        "flavor": "세상에 실재하는 게 하나라도 있다면 그건 맥주다. 마셔라, 내일은 죽을지도 모르니."
+    },
+    {
+        "id": "huntsman",
+        "name": "사냥꾼",
+        "edition": "carousel",
+        "team": "townsfolk",
+        "firstNightReminder": "사냥꾼이 생존자 1명을 선택할 수 있다. :reminder: 아가씨를 선택했다면 사냥꾼을 재우고 아가씨를 깨워 *당신은*과 새 캐릭터 토큰을 보여 준다.",
+        "otherNightReminder": "사냥꾼이 생존자 1명을 선택할 수 있다. :reminder: 아가씨를 선택했다면 사냥꾼을 재우고 아가씨를 깨워 *당신은*과 새 캐릭터 토큰을 보여 준다.",
+        "reminders": [
+            "능력 없음"
+        ],
+        "setup": true,
+        "ability": "게임당 한 번, 밤에 생존 플레이어 1명을 선택한다. 아가씨를 선택하면 아가씨는 게임에 없는 마을 주민 캐릭터가 된다. [아가씨 추가]",
+        "flavor": "오두막은 따뜻하고 튼튼하다. 문 옆엔 도끼, 불가엔 마르는 장화, 냄비엔 보글대는 사슴 스튜… 잠깐! 골짜기에 비명이 울린다! 빗물과 진흙과 매서운 바람이 늑대 냄새를 덮지만 나는 길을 안다. 흔들림 없이, 내가 간다."
+    },
+    {
+        "id": "professor",
+        "name": "교수",
+        "edition": "bmr",
+        "team": "townsfolk",
+        "otherNightReminder": "교수가 죽은 플레이어 1명을 선택할 수 있다. 마을 주민이라면 되살린다. :reminder: :reminder:",
+        "reminders": [
+            "생존",
+            "능력 없음"
+        ],
+        "setup": false,
+        "ability": "게임당 한 번, 밤*에 죽은 플레이어 1명을 선택한다. 그 플레이어가 마을 주민이라면 다시 살아난다.",
+        "flavor": "간단합니다. 개조한 기 증폭기에 유압식 교란기를 연결하고 유사도라핀 20㏄를 넣어 Z 수치를 20% 이상 유지하면 남편분은 괜찮을 겁니다. 이제 번개 한 번만 치면 돼요."
+    },
+    {
+        "id": "artist",
+        "name": "예술가",
+        "edition": "snv",
+        "team": "townsfolk",
+        "reminders": [
+            "능력 없음"
+        ],
+        "setup": false,
+        "ability": "게임당 한 번, 낮에 개인적으로 스토리텔러에게 예 또는 아니요로 답할 수 있는 질문을 하나 한다.",
+        "flavor": "세상에! 눈부시군! 내 작품은 그야말로… 뭐라더라… 걸작! 신께서 모습을 드러내셨도다! 그래!"
+    },
+    {
+        "id": "slayer",
+        "name": "슬레이어",
+        "edition": "tb",
+        "team": "townsfolk",
+        "reminders": [
+            "능력 없음"
+        ],
+        "setup": false,
+        "ability": "게임당 한 번, 낮에 공개적으로 플레이어 1명을 선택한다. 그 플레이어가 악마라면 죽는다.",
+        "flavor": "죽어."
+    },
+    {
+        "id": "fisherman",
+        "name": "낚시꾼",
+        "edition": "carousel",
+        "team": "townsfolk",
+        "reminders": [
+            "능력 없음"
+        ],
+        "setup": false,
+        "ability": "게임당 한 번, 낮에 스토리텔러를 찾아가 당신의 팀이 승리하는 데 도움이 될 조언을 듣는다.",
+        "flavor": "이 강에서 내가 가장 좋아하던 자리야. 수도원에서 시장까지 햇살이 무지개를 놓는 게 보이지? 대어를 낚기에 딱이었지. 내가 나이를 먹을수록 그때 잡은 놈들도 점점 커지더군."
+    },
+    {
+        "id": "princess",
+        "name": "공주",
+        "team": "townsfolk",
+        "edition": "carousel",
+        "otherNightReminder": "오늘 처형된 플레이어를 공주가 지명했다면 악마를 평소처럼 깨우되, 악마의 능력으로는 아무도 죽지 않는다. :reminder:",
+        "reminders": [
+            "살해 불가"
+        ],
+        "setup": false,
+        "ability": "당신의 첫 낮에 당신이 지명한 플레이어가 처형되면, 그날 밤 악마는 아무도 죽이지 못한다.",
+        "flavor": "경들이여, 우리의 말은 비단실에 매인 사냥개와 같습니다. 부디 친절로 실을 단단히 엮어, 고삐가 풀려 궁정을 갈기갈기 찢는 일이 없게 하소서."
+    },
+    {
+        "id": "juggler",
+        "name": "저글러",
+        "edition": "snv",
+        "team": "townsfolk",
+        "otherNightReminder": "손가락으로 수를 알려 준다.",
+        "reminders": [
+            "정답",
+            "정답",
+            "정답",
+            "정답",
+            "정답"
+        ],
+        "setup": false,
+        "ability": "당신의 첫 낮에 최대 5명의 캐릭터를 공개적으로 추측한다. 그날 밤 몇 개를 맞혔는지 알게 된다.",
+        "flavor": "요청하신 다음 묘기에는 꽃 한 송이, 콩 한 자루, 장난감 뱀, 붓 한 자루, 그리고 휘발유로 작동하는 전동 전정기가 필요합니다. 제 마지막 묘기가 될지도 모르겠군요. 이런."
+    },
+    {
+        "id": "soldier",
+        "name": "군인",
+        "edition": "tb",
+        "team": "townsfolk",
+        "reminders": [],
+        "setup": false,
+        "ability": "악마로부터 안전하다.",
+        "flavor": "다윗이 골리앗에게, 테세우스가 미노타우로스에게, 아르주나가 바가닷타에게 말했듯이… 안 돼."
+    },
+    {
+        "id": "alchemist",
+        "name": "연금술사",
+        "edition": "carousel",
+        "team": "townsfolk",
+        "firstNightReminder": "*당신은*과 해당 하수인 토큰을 보여 준다.",
+        "reminders": [],
+        "remindersGlobal": [
+            "연금술사임"
+        ],
+        "setup": false,
+        "ability": "하수인의 능력 하나를 갖는다. 이 능력을 사용할 때 스토리텔러가 다른 선택을 요구할 수 있다.",
+        "special": [
+            {
+                "type": "reveal",
+                "name": "replace-character"
+            }
+        ],
+        "flavor": "대지의 속을 찾아가라. 정제하면 감춰진 돌을 찾으리라. 황금 위에 붉은 것이 놓여 있나니. 말쿠트 안의 케테르."
+    },
+    {
+        "id": "cannibal",
+        "name": "식인종",
+        "edition": "carousel",
+        "team": "townsfolk",
+        "reminders": [
+            "중독",
+            "먹잇감"
+        ],
+        "setup": false,
+        "ability": "가장 최근에 처형으로 죽은 플레이어의 능력을 갖는다. 그 플레이어가 악하다면 선한 플레이어가 처형으로 죽을 때까지 중독된다.",
+        "flavor": "난 광대가 싫어. 맛이 너무 우스꽝스럽거든."
+    },
+    {
+        "id": "amnesiac",
+        "name": "기억상실자",
+        "edition": "carousel",
+        "team": "townsfolk",
+        "firstNightReminder": "기억상실자에게 정해 준 능력에 필요한 절차를 진행한다.",
+        "otherNightReminder": "기억상실자에게 정해 준 능력에 필요한 절차를 진행한다.",
+        "reminders": [
+            "?",
+            "?",
+            "?"
+        ],
+        "setup": false,
+        "ability": "당신의 능력이 무엇인지 모른다. 매일 낮, 스토리텔러에게 비공개로 능력을 추측해 말하면 얼마나 근접했는지 알게 된다.",
+        "flavor": "잠깐. 뭐라고. 누구? 아, 알겠어. 잠깐. 뭐라고?"
+    },
+    {
+        "id": "farmer",
+        "name": "농부",
+        "edition": "carousel",
+        "team": "townsfolk",
+        "otherNightReminder": "오늘 밤 농부가 죽었다면 살아 있는 선한 플레이어 1명을 깨워 *당신은*과 농부 토큰을 보여 준다.",
+        "reminders": [],
+        "setup": false,
+        "ability": "당신이 밤에 죽으면 살아 있는 선한 플레이어 1명이 농부가 된다.",
+        "flavor": "아무리 높으신 분이라도 밥은 먹어야지. 우리가 없으면 도시는 굶어 죽어."
+    },
+    {
+        "id": "minstrel",
+        "name": "음유시인",
+        "edition": "bmr",
+        "team": "townsfolk",
+        "reminders": [
+            "모두 만취"
+        ],
+        "setup": false,
+        "ability": "하수인이 처형으로 죽으면, 당신과 여행자를 제외한 모든 플레이어가 다음 날 낮이 끝날 때까지 만취한다.",
+        "flavor": "내 위를 사뿐히 걷는 그대 발소리도 나는 들으리… 사랑한다는 말만 잊지 않는다면… 내 꿈은 더 따뜻하고 달콤해지리… 그대 올 때까지 나는 그저 평화로이 잠들리."
+    },
+    {
+        "id": "ravenkeeper",
+        "name": "레이븐키퍼",
+        "edition": "tb",
+        "team": "townsfolk",
+        "otherNightReminder": "오늘 밤 레이븐키퍼가 죽었다면 깨워 1명을 선택하게 한다. 선택한 플레이어의 캐릭터 토큰을 보여 준다.",
+        "reminders": [],
+        "setup": false,
+        "ability": "밤에 죽으면 깨어나 플레이어 1명을 선택한다. 그 플레이어의 캐릭터를 알게 된다.",
+        "flavor": "내 새들이 복수해 줄 것이다! 날아라, 착하고 충직한 내 새들아! 저택으로, 강으로, 골목으로, 응접실로! 날아라!"
+    },
+    {
+        "id": "sage",
+        "name": "현자",
+        "edition": "snv",
+        "team": "townsfolk",
+        "otherNightReminder": "악마가 현자를 죽였다면 현자를 깨워 악마를 포함한 2명을 가리킨다.",
+        "reminders": [],
+        "setup": false,
+        "ability": "악마가 당신을 죽이면 스토리텔러가 지정한 플레이어 2명 중 1명이 악마라는 사실을 알게 된다.",
+        "flavor": "비밀은 저 산더미 같은 책 속에 있어! 단어와 단어 사이에 숨어 기다리지. 얘야, 초를 더 가져오너라! 잉크도! 이 필기가 난해해 보여도 지옥의 수수께끼가 풀리고 있단다."
+    },
+    {
+        "id": "choirboy",
+        "name": "성가대 소년",
+        "edition": "carousel",
+        "team": "townsfolk",
+        "otherNightReminder": "악마가 왕을 죽였다면 악마를 가리킨다.",
+        "reminders": [],
+        "setup": true,
+        "ability": "악마가 왕을 죽이면 누가 악마인지 알게 된다. [왕 추가]",
+        "flavor": "봤어요, 정말이에요. 예배당 의자에서 찬송가를 정리하는데 파이프오르간에서 무서운 곡이 흘러나왔어요. 연주자는 긴 망토를 두르고 긴 손가락으로 건반을 눌렀죠. 모자는… 꼭… 당신 것 같았어요."
+    },
+    {
+        "id": "banshee",
+        "name": "밴시",
+        "team": "townsfolk",
+        "edition": "carousel",
+        "otherNightReminder": "오늘 밤 악마가 밴시를 죽였다면 모두에게 밴시의 죽음을 알린다. :reminder:",
+        "reminders": [
+            "능력 있음"
+        ],
+        "setup": false,
+        "ability": "악마가 당신을 죽이면 모두가 그 사실을 알게 된다. 그때부터 매일 두 번 지명할 수 있고 지명 한 건마다 두 번 투표할 수 있다.",
+        "flavor": "푸른 네 눈, 붉은 네 머리. 이제 머지않아 무덤에 누우리."
+    },
+    {
+        "id": "tealady",
+        "name": "찻집여인",
+        "edition": "bmr",
+        "team": "townsfolk",
+        "reminders": [
+            "죽지 않음",
+            "죽지 않음"
+        ],
+        "setup": false,
+        "ability": "살아 있는 두 이웃이 모두 선하면 그 둘은 죽지 않는다.",
+        "flavor": "추울 때는 차가 몸을 덥혀 주고, 더울 때는 식혀 주지. 울적할 때는 기운을 북돋고, 들뜰 때는 마음을 가라앉혀 준단다."
+    },
+    {
+        "id": "mayor",
+        "name": "시장",
+        "edition": "tb",
+        "team": "townsfolk",
+        "reminders": [],
+        "setup": false,
+        "ability": "생존자가 3명뿐이고 낮에 아무도 처형되지 않으면 당신의 팀이 승리한다. 당신이 밤에 죽을 때 다른 플레이어가 대신 죽을 수도 있다.",
+        "flavor": "우리의 차이는 접어 두고 이 무의미한 살육을 멈춥시다. 어쨌든 우리 모두 납세자 아닙니까. 뭐, 대부분은요."
+    },
+    {
+        "id": "fool",
+        "name": "광대",
+        "edition": "bmr",
+        "team": "townsfolk",
+        "reminders": [
+            "능력 없음"
+        ],
+        "setup": false,
+        "ability": "어떤 이유로든 처음 죽게 될 때, 죽지 않는다.",
+        "flavor": "…그러자 왕이 말했지. “뭐라고?! 난 커스터드 대포는커녕 고무 바지 한 벌도 가져 본 적 없는데!” 호호! 유쾌한 날이군!"
+    },
+    {
+        "id": "virgin",
+        "name": "처녀",
+        "edition": "tb",
+        "team": "townsfolk",
+        "reminders": [
+            "능력 없음"
+        ],
+        "setup": false,
+        "ability": "당신이 처음 지명됐을 때 지명자가 마을 주민이면 그 지명자는 즉시 처형된다.",
+        "flavor": "나는 결백합니다. 죄 없는 자들이여, 스스로 몸을 던져 나 대신 고통받으세요. 그대들의 독기 어린 비난으로 내 명예를 더럽힐 순 없습니다."
+    },
+    {
+        "id": "magician",
+        "name": "마술사",
+        "edition": "carousel",
+        "team": "townsfolk",
+        "firstNightReminder": "하수인에게 정보를 줄 때는 마술사와 악마를, 악마에게 정보를 줄 때는 마술사와 하수인들을 가리킨다.",
+        "reminders": [],
+        "setup": false,
+        "ability": "악마는 당신이 하수인이라고 생각하고, 하수인들은 당신이 악마라고 생각한다.",
+        "flavor": "하나… 둘… 아브라… 셋… 넷… 카다브라… 펑! 신사 숙녀 여러분, 보시다시피 판즈워스 선장의 금화 자루가 사라졌습니다! 흔적도 없이요! 감사합니다. 좋은 밤 되십시오!"
+    },
+    {
+        "id": "poppygrower",
+        "name": "양귀비 재배꾼",
+        "edition": "carousel",
+        "team": "townsfolk",
+        "firstNightReminder": "하수인 정보와 악마 정보 단계를 건너뛴다. 악마를 깨워 *게임에 없는 캐릭터입니다*와 게임에 없는 선한 캐릭터 토큰 3개를 보여 준다.",
+        "otherNightReminder": "양귀비 재배꾼이 오늘 낮이나 밤에 죽었다면 하수인들을 깨워 *이 사람이 악마입니다*를 보여 주고 악마를 가리킨다. 하수인들을 재운 뒤 악마를 깨워 *당신의 하수인입니다*를 보여 주고 하수인들을 가리킨다.",
+        "reminders": [
+            "악팀 깨우기"
+        ],
+        "setup": false,
+        "ability": "하수인과 악마는 서로를 모른다. 당신이 죽으면 그날 밤 서로가 누구인지 알게 된다.",
+        "flavor": "깊은 숲 비밀의 나무 사이에 검은 양귀비가 산다. 그 춤에 눈길을 주면 홀리고, 짙은 향기를 맡으면 영영 길을 잃고 빛과 어둠의 신에게 종이 된다."
+    },
+    {
+        "id": "pacifist",
+        "name": "평화주의자",
+        "edition": "bmr",
+        "team": "townsfolk",
+        "reminders": [],
+        "setup": false,
+        "ability": "선한 플레이어가 처형되면 죽지 않을 수도 있다.",
+        "flavor": "벌주고 싶은 충동이 강한 자를 모두 경계하라."
+    },
+    {
+        "id": "atheist",
+        "name": "무신론자",
+        "edition": "carousel",
+        "team": "townsfolk",
+        "reminders": [],
+        "setup": true,
+        "ability": "스토리텔러는 게임 규칙을 어길 수 있다. 스토리텔러가 처형되면 선팀이 승리한다. 당신이 죽어도 이 능력은 유지된다. [악한 캐릭터 없음]",
+        "special": [
+            {
+                "type": "selection",
+                "name": "good-duplicate"
+            },
+            {
+                "type": "selection",
+                "name": "evil-duplicate"
+            }
+        ],
+        "flavor": "쓸데없는 추측과 망상은 그만둡시다. 모든 일에는 합리적 설명이 있어요. 눈에 보이지 않을 만큼 작은 찻잔이 행성 주위를 돌고 있을 수도 있겠지요. 하지만 나는 내 두 손에 들린 진짜 찻잔으로 차를 마시겠습니다."
+    },
+    {
+        "id": "hermit",
+        "name": "둔세자",
+        "team": "outsider",
+        "edition": "carousel",
+        "reminders": [
+            "1",
+            "2",
+            "3"
+        ],
+        "setup": true,
+        "ability": "모든 이방인의 능력을 갖는다. [이방인 -0 또는 -1]",
+        "flavor": "세상에서 잊히고 버려진 곳에서 영혼의 빛이 손짓한다."
+    },
+    {
+        "id": "butler",
+        "name": "집사",
+        "edition": "tb",
+        "team": "outsider",
+        "firstNightReminder": "집사가 본인 외에 1명을 선택한다. :reminder:",
+        "otherNightReminder": "집사가 본인 외에 1명을 선택한다. :reminder:",
+        "reminders": [
+            "주인"
+        ],
+        "setup": false,
+        "ability": "매일 밤, 본인을 제외한 플레이어 1명을 선택한다. 다음 날 그 플레이어가 투표할 때만 당신도 투표할 수 있다.",
+        "flavor": "예, 주인님… 아닙니다, 주인님… 물론입니다, 주인님."
+    },
+    {
+        "id": "goon",
+        "name": "깡패",
+        "edition": "bmr",
+        "team": "outsider",
+        "reminders": [
+            "만취"
+        ],
+        "setup": false,
+        "ability": "매일 밤, 자신의 능력으로 당신을 처음 선택한 플레이어는 즉시 만취한다. 만취는 다음 날 낮이 끝날 때까지 지속된다. 당신은 그 사람과 같은 성향이 된다.",
+        "flavor": "예, 두목. 그 영감한테 아주 잘 설명했습죠. 두 번 설명 듣고 싶진 않답니다. 아뇨, 의사는 무슨. 그냥 칼에 좀 찔렸어요. 아침이면 낫겠죠."
+    },
+    {
+        "id": "ogre",
+        "name": "오우거",
+        "team": "outsider",
+        "edition": "carousel",
+        "firstNightReminder": "오우거가 본인 외에 1명을 선택한다. :reminder:",
+        "reminders": [
+            "친구"
+        ],
+        "setup": false,
+        "ability": "당신의 첫 밤에 본인을 제외한 플레이어 1명을 선택한다. 만취했거나 중독됐어도 그 플레이어와 같은 성향이 된다. 어떤 성향인지는 알 수 없다.",
+        "flavor": "으르렁… 씩."
+    },
+    {
+        "id": "lunatic",
+        "name": "미치광이",
+        "edition": "bmr",
+        "team": "outsider",
+        "firstNightReminder": "7명 이상이면 미치광이를 깨워 *당신의 하수인입니다*를 보여 주고 임의의 플레이어들을 가리킨다. *게임에 없는 캐릭터입니다*와 선한 캐릭터 토큰 3개를 보여 주고 재운다. 악마를 깨워 *당신은*과 악마 토큰, *이 플레이어는*과 미치광이 토큰을 차례로 보여 주고 미치광이를 가리킨다.",
+        "otherNightReminder": "미치광이가 자신이 아는 악마처럼 행동하게 한 뒤 재운다. 진짜 악마를 깨워 미치광이 토큰을 보여 주고 미치광이와 그가 선택한 대상들을 차례로 가리킨다.",
+        "reminders": [
+            "선택됨",
+            "선택됨",
+            "선택됨"
+        ],
+        "setup": false,
+        "ability": "자신이 악마라고 생각하지만 실제로는 아니다. 진짜 악마는 당신이 누구인지, 밤에 누구를 선택하는지 안다.",
+        "flavor": "내가 곧 밤이다… 아마도."
+    },
+    {
+        "id": "drunk",
+        "name": "주정뱅이",
+        "edition": "tb",
+        "team": "outsider",
+        "reminders": [],
+        "remindersGlobal": [
+            "주정뱅이임"
+        ],
+        "setup": true,
+        "ability": "당신은 자신이 주정뱅이임을 모른다. 자신이 마을 주민 중 하나라고 생각하지만 실제로는 아니다.",
+        "special": [
+            {
+                "type": "selection",
+                "name": "bag-disabled"
+            },
+            {
+                "type": "reveal",
+                "name": "replace-character"
+            }
+        ],
+        "flavor": "여보, 난 사람 만날 때만 마셔요. 딸꾹! 뭐, 사람을 좀… 꺼억… 많이 만나긴 하지."
+    },
+    {
+        "id": "tinker",
+        "name": "땜장이",
+        "edition": "bmr",
+        "team": "outsider",
+        "otherNightReminder": "땜장이가 죽을 수도 있다. :reminder:",
+        "reminders": [
+            "사망"
+        ],
+        "setup": false,
+        "ability": "게임 도중 언제든지 죽을 수 있다.",
+        "flavor": "뭐가 문제인지 알겠군. 마침 좋은 생각이 났어! 여기만 살짝 손보면 이 투석기가 두 배는 멀리 쏠 수 있을…"
+    },
+    {
+        "id": "recluse",
+        "name": "은둔자",
+        "edition": "tb",
+        "team": "outsider",
+        "reminders": [],
+        "setup": false,
+        "ability": "악한 것으로, 또 하수인이나 악마로 판정될 수 있다. 죽어서도 마찬가지다.",
+        "flavor": "어이, 내 잔디밭에서 그 더러운 발 치우지 못해! 으르릉. 남쪽 것들이 쫓아올 게야! 썩 꺼져! 내 식구 근처에서 악마니 뭐니 쌈박질은 어림없어. 가라니까!"
+    },
+    {
+        "id": "golem",
+        "name": "골렘",
+        "edition": "carousel",
+        "team": "outsider",
+        "reminders": [
+            "지명 불가"
+        ],
+        "setup": false,
+        "ability": "게임당 한 번만 지명할 수 있다. 당신이 지명한 플레이어가 악마가 아니라면 그 플레이어는 죽는다.",
+        "flavor": "골렘 도와? 골렘 부숴! 골렘 도왔어."
+    },
+    {
+        "id": "sweetheart",
+        "name": "연인",
+        "edition": "snv",
+        "team": "outsider",
+        "otherNightReminder": "연인이 죽었다면 즉시 1명이 만취한다. 아직 처리하지 않았다면 지금 표시한다. :reminder:",
+        "reminders": [
+            "만취"
+        ],
+        "setup": false,
+        "ability": "당신이 죽으면 그때부터 플레이어 1명이 계속 만취한다.",
+        "flavor": "그녀를 결코 잊지 않겠어. 결코."
+    },
+    {
+        "id": "plaguedoctor",
+        "name": "역병 의사",
+        "team": "outsider",
+        "edition": "carousel",
+        "otherNightReminder": "역병 의사가 죽었다면 스토리텔러가 하수인 능력을 얻는다. 아직 정하지 않았다면 지금 정한다. :reminder:",
+        "reminders": [
+            "스토리텔러 능력"
+        ],
+        "setup": false,
+        "ability": "당신이 죽으면 스토리텔러가 하수인 능력 하나를 얻는다.",
+        "flavor": "가마니 좀 이쓰세요. 나으려면 시가니 걸려요. 몰약, 몰약."
+    },
+    {
+        "id": "klutz",
+        "name": "모지리",
+        "edition": "snv",
+        "team": "outsider",
+        "reminders": [],
+        "setup": false,
+        "ability": "자신이 죽었다는 사실을 알게 되면 공개적으로 생존 플레이어 1명을 선택해야 한다. 그 플레이어가 악하다면 당신의 팀이 패배한다.",
+        "flavor": "이런."
+    },
+    {
+        "id": "moonchild",
+        "name": "문차일드",
+        "edition": "bmr",
+        "team": "outsider",
+        "otherNightReminder": "문차일드가 선택한 선한 플레이어가 오늘 밤 죽어야 한다면 죽인다. :reminder:",
+        "reminders": [
+            "사망"
+        ],
+        "setup": false,
+        "ability": "자신이 죽었다는 사실을 알게 되면 2분 안에 공개적으로 생존 플레이어 1명을 선택해야 한다. 선한 플레이어를 선택했다면 그 플레이어는 그날 밤 죽는다.",
+        "flavor": "전갈자리가 연인을 곁눈질하는 지금, 네가 선택할 차례다. 내 손바닥에 은화를 얹으면 운명을 보여 주지. 내 목에 칼을 대면 별에 맹세코 후회하게 될 거야."
+    },
+    {
+        "id": "saint",
+        "name": "성자",
+        "edition": "tb",
+        "team": "outsider",
+        "reminders": [],
+        "setup": false,
+        "ability": "당신이 처형으로 죽으면 당신의 팀이 패배한다.",
+        "flavor": "지혜는 평화를, 인내는 지혜를 낳습니다. 두려워 마십시오. 두려움도 지나갈 날이 오리니. 함께 기도합시다. 하나 된 소망으로 우리 모두 성자가 되기를."
+    },
+    {
+        "id": "barber",
+        "name": "이발사",
+        "edition": "snv",
+        "team": "outsider",
+        "otherNightReminder": "이발사가 오늘 낮이나 밤에 죽었다면 악마에게 *이 캐릭터가 당신을 선택했습니다*와 이발사 토큰을 보여 준다. 악마가 2명을 선택하면 한 명씩 깨워 *당신은*과 새 캐릭터 토큰을 보여 준다.",
+        "reminders": [
+            "오늘 밤 이발"
+        ],
+        "setup": false,
+        "ability": "당신이 오늘 낮이나 밤에 죽었다면 그날 밤 악마는 플레이어 2명을 선택해 캐릭터를 서로 바꿀 수 있다. 본인은 선택할 수 있지만 다른 악마는 선택할 수 없다. 성향은 바뀌지 않는다.",
+        "flavor": "예전엔 이발사와 외과의사가 한 직업이었다는 거 아셨나요? 모르셨다고요? 이젠 아시겠네요."
+    },
+    {
+        "id": "hatter",
+        "name": "모자 장수",
+        "team": "outsider",
+        "edition": "carousel",
+        "otherNightReminder": "모자 장수가 죽었다면 하수인과 악마를 깨운다. 각자 새 캐릭터를 선택할 수 있다. 바뀐 사람에게 *당신은*과 새 캐릭터 토큰을 보여 준다.",
+        "reminders": [
+            "오늘 밤 다과회"
+        ],
+        "setup": false,
+        "ability": "당신이 오늘 낮이나 밤에 죽었다면 그날 밤 하수인은 새 하수인 캐릭터를, 악마는 새 악마 캐릭터를 선택해 바뀔 수 있다.",
+        "flavor": "한 모자, 두 모자, 세 모자, 새 모자. 네 모자, 내 모자, 다섯 모자, 다 써 모자!"
+    },
+    {
+        "id": "mutant",
+        "name": "돌연변이",
+        "edition": "snv",
+        "team": "outsider",
+        "reminders": [],
+        "setup": false,
+        "ability": "자신이 이방인이라는 ‘광기’를 보이면(다른 사람들을 그렇게 설득하려고 노력하면) 처형될 수 있다.",
+        "flavor": "난 괴물이 아니야! 사람이란 말이야! 자비를 베풀어 줘!"
+    },
+    {
+        "id": "politician",
+        "name": "정치인",
+        "edition": "carousel",
+        "team": "outsider",
+        "reminders": [],
+        "setup": false,
+        "ability": "당신의 팀이 패배하는 데 가장 큰 책임이 당신에게 있다면 성향을 바꾸고 승리한다. 죽어서도 마찬가지다.",
+        "flavor": "좋은 질문 감사합니다. 진심입니다. 그런데 우리가 정말 물어야 할 것은…"
+    },
+    {
+        "id": "zealot",
+        "name": "광신자",
+        "team": "outsider",
+        "edition": "carousel",
+        "reminders": [],
+        "setup": false,
+        "ability": "생존자가 5명 이상이라면 모든 지명에 반드시 투표해야 한다.",
+        "flavor": "당신과 대화하는 건 즐거워요. 사고방식이 마음에 들어요. 나와 참 비슷하거든요. 당신이 미쳤다는 점만 빼면요."
+    },
+    {
+        "id": "damsel",
+        "name": "아가씨",
+        "edition": "carousel",
+        "team": "outsider",
+        "firstNightReminder": "하수인 정보 단계에 하수인들에게 아가씨 토큰을 보여 준다. 빠뜨렸다면 지금 보여 준다. 사냥꾼이 아가씨를 선택했다면 아가씨에게 *당신은*과 새 캐릭터 토큰을 보여 준다.",
+        "otherNightReminder": "사냥꾼이 아가씨를 선택했다면 아가씨에게 *당신은*과 새 캐릭터 토큰을 보여 준다.",
+        "reminders": [
+            "추측 사용"
+        ],
+        "setup": false,
+        "ability": "모든 하수인이 아가씨가 게임에 있음을 안다. 하수인이 당신을 공개적으로 아가씨라고 맞히면 당신의 팀이 패배한다. 하수인 전체에 기회는 한 번뿐이다.",
+        "flavor": "머리엔 손대지 마, 자기야."
+    },
+    {
+        "id": "snitch",
+        "name": "밀고자",
+        "edition": "carousel",
+        "team": "outsider",
+        "firstNightReminder": "하수인을 한 명씩 깨워 *게임에 없는 캐릭터입니다*와 게임에 없는 캐릭터 토큰 3개를 보여 준다.",
+        "reminders": [],
+        "setup": false,
+        "ability": "각 하수인은 블러핑용 캐릭터를 3개씩 받는다.",
+        "flavor": "존이 그랬어요."
+    },
+    {
+        "id": "heretic",
+        "name": "배교자",
+        "edition": "carousel",
+        "team": "outsider",
+        "reminders": [],
+        "setup": false,
+        "ability": "승리할 쪽이 패배하고 패배할 쪽이 승리한다. 당신이 죽어도 마찬가지다.",
+        "flavor": "성당 지붕을 부수고 유리창을 산산이 깬 우박도 사막의 태양 아래 죽어 가는 어린양처럼 다시 녹아 땅으로 스며든다. 이것이 광인의 비유다."
+    },
+    {
+        "id": "puzzlemaster",
+        "name": "퍼즐마스터",
+        "edition": "carousel",
+        "team": "outsider",
+        "reminders": [
+            "만취",
+            "추측 사용"
+        ],
+        "setup": false,
+        "ability": "플레이어 1명이 만취한다. 당신이 죽어도 만취는 풀리지 않는다. 게임당 한 번, 그 플레이어를 추측해 맞히면 누가 악마인지 알게 된다. 틀리면 거짓 정보를 얻는다.",
+        "flavor": "무엇이 그저 다른 무엇일 뿐이라 여기는 순간 실수는 코앞이다. 침착하게, 침착하게. 마땅히 어떠해야 하는가와 실제로 어떠한가를 혼동하지 말게."
+    },
+    {
+        "id": "mezepheles",
+        "name": "메제펠레스",
+        "edition": "carousel",
+        "team": "minion",
+        "firstNightReminder": "비밀 단어를 보여 준다.",
+        "otherNightReminder": "비밀 단어를 처음 말한 선한 플레이어를 깨운다. *당신은*을 보여 주고 엄지를 내린다. :reminder: :reminder:",
+        "reminders": [
+            "악으로 변함",
+            "능력 없음"
+        ],
+        "setup": false,
+        "ability": "비밀 단어 하나를 알고 시작한다. 이 단어를 처음 말한 선한 플레이어는 그날 밤 악해진다.",
+        "flavor": "오직 마음에서 우러나온 말만이 타인의 마음을 네 뜻대로 돌릴 수 있다."
+    },
+    {
+        "id": "godfather",
+        "name": "대부",
+        "edition": "bmr",
+        "team": "minion",
+        "firstNightReminder": "게임에 참가 중인 모든 이방인의 캐릭터 토큰을 보여 준다.",
+        "otherNightReminder": "오늘 낮에 이방인이 죽었다면 대부가 1명을 선택해 죽인다. :reminder:",
+        "reminders": [
+            "오늘 사망",
+            "사망"
+        ],
+        "setup": true,
+        "ability": "게임에 어떤 이방인이 있는지 알고 시작한다. 오늘 낮에 이방인이 죽었다면 그날 밤 플레이어 1명을 선택해 죽인다. [이방인 -1 또는 +1]",
+        "flavor": "보통은 그저 사업이지. 하지만 내 딸을 모욕하면 나를 모욕하는 거고, 나를 모욕하면 내 가족을 모욕하는 거야. 조심하게. 불의의 사고라도 당하면 참 안타까울 테니."
+    },
+    {
+        "id": "poisoner",
+        "name": "독살범",
+        "edition": "tb",
+        "team": "minion",
+        "firstNightReminder": "독살범이 1명을 선택한다. :reminder:",
+        "otherNightReminder": "독살범이 1명을 선택한다. :reminder:",
+        "reminders": [
+            "중독"
+        ],
+        "setup": false,
+        "ability": "매일 밤, 플레이어 1명을 선택한다. 그 플레이어는 오늘 밤과 다음 날 낮 동안 중독된다.",
+        "flavor": "화합물 베타에 알파를 넣고… 너무 많이 넣지 마!"
+    },
+    {
+        "id": "devilsadvocate",
+        "name": "악마의 대변인",
+        "edition": "bmr",
+        "team": "minion",
+        "firstNightReminder": "악마의 대변인이 지난밤과 다른 생존자 1명을 선택한다. :reminder:",
+        "otherNightReminder": "악마의 대변인이 지난밤과 다른 생존자 1명을 선택한다. :reminder:",
+        "reminders": [
+            "처형 시 생존"
+        ],
+        "setup": false,
+        "ability": "매일 밤, 지난밤과 다른 생존 플레이어 1명을 선택한다(본인도 가능). 그 플레이어는 다음 날 처형되어도 죽지 않는다.",
+        "flavor": "이의가 기각되더라도 검찰이 동사 활용의 오류 또는 오해 소지를 금한 제27조 B항을 위반했으므로 의뢰인은 무죄입니다. 간밤에 배심원 아홉이 죽은 것은 정황일 뿐이며 윌스 대 툴레 판례에 따르면 오히려 무죄 방면의 근거입니다."
+    },
+    {
+        "id": "spy",
+        "name": "스파이",
+        "edition": "tb",
+        "team": "minion",
+        "firstNightReminder": "스파이가 충분히 살펴볼 때까지 그리모어를 보여 준다.",
+        "otherNightReminder": "스파이가 충분히 살펴볼 때까지 그리모어를 보여 준다.",
+        "reminders": [],
+        "setup": false,
+        "special": [
+            {
+                "type": "signal",
+                "name": "grimoire",
+                "time": "night"
+            }
+        ],
+        "ability": "매일 밤, 그리모어를 본다. 선한 것으로, 또 마을 주민이나 이방인으로 판정될 수 있다. 죽어서도 마찬가지다.",
+        "flavor": "술 좀 빚는 사람은 다 알지. 스파이가 둘로 보이는 술만큼 빨리 문제를 일으키는 술은 없다는 걸."
+    },
+    {
+        "id": "harpy",
+        "name": "하피",
+        "team": "minion",
+        "edition": "carousel",
+        "firstNightReminder": "하피가 2명을 순서대로 선택한다. :reminder: :reminder: 하피를 재우고 첫 번째 사람을 깨운다. *이 캐릭터가 당신을 선택했습니다*와 하피 토큰을 보여 주고 두 번째 사람을 가리킨다.",
+        "otherNightReminder": "하피가 2명을 순서대로 선택한다. :reminder: :reminder: 하피를 재우고 첫 번째 사람을 깨운다. *이 캐릭터가 당신을 선택했습니다*와 하피 토큰을 보여 주고 두 번째 사람을 가리킨다.",
+        "reminders": [
+            "광기",
+            "두 번째"
+        ],
+        "setup": false,
+        "ability": "매일 밤, 플레이어 2명을 순서대로 선택한다. 다음 날 첫 번째 플레이어는 두 번째 플레이어가 악하다는 ‘광기’를 보여야 한다. 그러지 않으면 한 명 또는 둘 다 죽을 수 있다.",
+        "flavor": "이토록 눈부신 날도, 머리 위에 이토록 불길한 날갯짓도 처음이구나."
+    },
+    {
+        "id": "witch",
+        "name": "마녀",
+        "edition": "snv",
+        "team": "minion",
+        "firstNightReminder": "마녀가 1명을 선택한다. :reminder:",
+        "otherNightReminder": "마녀가 1명을 선택한다. :reminder:",
+        "reminders": [
+            "저주"
+        ],
+        "setup": false,
+        "ability": "매일 밤, 플레이어 1명을 선택한다. 그 플레이어가 다음 날 지명하면 죽는다. 생존자가 3명뿐이면 이 능력을 잃는다.",
+        "flavor": "염소 피 세 방울. 분노로 쥐어뜯은 머리카락 한 줌. 이름을 부르고 그림자를 드리운다. 가시덤불 길에 왼발부터 내딛고 뒤돌아보지 마라."
+    },
+    {
+        "id": "cerenovus",
+        "name": "세레노부스",
+        "edition": "snv",
+        "team": "minion",
+        "firstNightReminder": "세레노부스가 플레이어 1명과 선한 캐릭터 1개를 선택한다. :reminder: 세레노부스를 재우고 대상을 깨운다. *이 캐릭터가 당신을 선택했습니다*, 세레노부스 토큰, 주장해야 할 캐릭터 토큰 순으로 보여 준다.",
+        "otherNightReminder": "세레노부스가 플레이어 1명과 선한 캐릭터 1개를 선택한다. :reminder: 세레노부스를 재우고 대상을 깨운다. *이 캐릭터가 당신을 선택했습니다*, 세레노부스 토큰, 주장해야 할 캐릭터 토큰 순으로 보여 준다.",
+        "reminders": [
+            "광기"
+        ],
+        "setup": false,
+        "ability": "매일 밤, 플레이어 1명과 선한 캐릭터 1개를 선택한다. 그 플레이어는 다음 날 자신이 그 캐릭터라는 ‘광기’를 보여야 한다. 그러지 않으면 처형될 수 있다.",
+        "flavor": "현실은 그저 하나의 의견일 뿐. 정확히는 내 의견이지."
+    },
+    {
+        "id": "fearmonger",
+        "name": "공포의 전령",
+        "edition": "carousel",
+        "team": "minion",
+        "firstNightReminder": "공포의 전령이 1명을 선택한다. :reminder: 공포의 전령이 대상을 선택했다고 모두에게 알린다.",
+        "otherNightReminder": "공포의 전령이 1명을 선택한다. :reminder: 지난밤과 다른 대상이면 공포의 전령이 대상을 선택했다고 모두에게 알린다.",
+        "reminders": [
+            "공포"
+        ],
+        "setup": false,
+        "ability": "매일 밤, 플레이어 1명을 선택한다. 당신의 지명으로 그 플레이어가 처형되면 그 사람의 팀이 패배한다. 새 대상을 선택할 때마다 모두가 그 사실을 안다.",
+        "flavor": "심연을 오래 들여다보지 않도록 조심하라. 심연 또한 그대를 들여다볼지니."
+    },
+    {
+        "id": "pithag",
+        "name": "마귀할멈",
+        "edition": "snv",
+        "team": "minion",
+        "otherNightReminder": "마귀할멈이 1명과 캐릭터 1개를 선택한다. 게임에 없는 캐릭터라면 마귀할멈을 재우고 대상을 깨워 *당신은*과 새 캐릭터 토큰을 보여 준다.",
+        "reminders": [],
+        "setup": false,
+        "ability": "매일 밤*, 플레이어 1명과 캐릭터 1개를 선택한다. 게임에 없는 캐릭터라면 그 사람은 해당 캐릭터가 된다. 성향은 바뀌지 않는다. 악마가 새로 생기면 그날 밤의 죽음은 스토리텔러가 정한다.",
+        "flavor": "가마솥을 빙빙 돌아 독이 밴 내장을 던져라. 찬 돌 밑에서 서른하루 밤낮 잠자며 독을 흘린 두꺼비야, 마법의 솥에서 네가 먼저 끓어라."
+    },
+    {
+        "id": "psychopath",
+        "name": "사이코패스",
+        "edition": "carousel",
+        "team": "minion",
+        "reminders": [],
+        "setup": false,
+        "ability": "매일 낮, 지명이 시작되기 전에 공개적으로 플레이어 1명을 선택해 죽일 수 있다. 당신이 처형되면 가위바위보에서 졌을 때만 죽는다.",
+        "flavor": "놀랐지!"
+    },
+    {
+        "id": "assassin",
+        "name": "암살자",
+        "edition": "bmr",
+        "team": "minion",
+        "otherNightReminder": "암살자가 1명을 선택할 수 있다. 죽음을 막는 효과가 있어도 대상은 죽는다. :reminder: :reminder:",
+        "reminders": [
+            "사망",
+            "능력 없음"
+        ],
+        "setup": false,
+        "ability": "게임당 한 번, 밤*에 플레이어 1명을 선택한다. 어떤 이유로 죽을 수 없는 상태라도 그 플레이어는 죽는다.",
+        "flavor": "…"
+    },
+    {
+        "id": "wizard",
+        "name": "마법사",
+        "edition": "carousel",
+        "team": "minion",
+        "firstNightReminder": "마법사의 소원을 처리하는 데 필요한 절차를 진행한다.",
+        "otherNightReminder": "마법사의 소원을 처리하는 데 필요한 절차를 진행한다.",
+        "reminders": [
+            "?",
+            "?"
+        ],
+        "setup": false,
+        "ability": "게임당 한 번, 소원을 빌 수 있다. 소원이 이루어지면 대가가 따르거나 소원의 내용에 관한 단서가 남을 수 있다.",
+        "flavor": "모든 남자와 여자는 별이다. 사랑이 곧 법이니, 의지 아래의 사랑이라."
+    },
+    {
+        "id": "widow",
+        "name": "미망인",
+        "edition": "carousel",
+        "team": "minion",
+        "firstNightReminder": "미망인에게 그리모어를 충분히 보여 주고 1명을 선택하게 한다. :reminder: 미망인을 재운다. *알고 있음*으로 표시한 플레이어를 깨워 미망인 토큰을 보여 준다. :reminder:",
+        "reminders": [
+            "중독",
+            "알고 있음"
+        ],
+        "remindersGlobal": [],
+        "setup": false,
+        "special": [
+            {
+                "name": "grimoire",
+                "type": "signal",
+                "time": "night"
+            }
+        ],
+        "ability": "당신의 첫 밤에 그리모어를 보고 플레이어 1명을 선택해 중독시킨다. 선한 플레이어 1명은 미망인이 게임에 있음을 안다.",
+        "flavor": "와인 좀 더 드릴까요? 07년산 샤토 데르고는 아주 특별한 빈티지랍니다. 그럼요, 아주 특별하지요."
+    },
+    {
+        "id": "xaan",
+        "name": "잔",
+        "edition": "carousel",
+        "team": "minion",
+        "firstNightReminder": "X가 1이면 잔에게 *X* 알림 토큰을 놓는다. :reminder: :reminder:",
+        "otherNightReminder": "잔의 알림 토큰을 현재 밤에 맞게 바꾼다. X번째 밤이면 *X* 알림 토큰을 놓는다. :reminder: :reminder:",
+        "reminders": [
+            "첫 번째 밤",
+            "두 번째 밤",
+            "세 번째 밤",
+            "X"
+        ],
+        "setup": true,
+        "ability": "X번째 밤부터 다음 낮이 끝날 때까지 모든 마을 주민이 중독된다. [이방인 X명]",
+        "flavor": "쓰러진다. 하나씩. 둘씩, 셋씩, 다섯씩."
+    },
+    {
+        "id": "marionette",
+        "name": "꼭두각시",
+        "edition": "carousel",
+        "team": "minion",
+        "firstNightReminder": "악마를 깨워 *이 플레이어는*과 꼭두각시 토큰을 보여 주고 꼭두각시를 가리킨다.",
+        "reminders": [],
+        "remindersGlobal": [
+            "꼭두각시임"
+        ],
+        "setup": true,
+        "ability": "자신이 선한 캐릭터라고 생각하지만 실제로는 아니다. 악마는 당신이 누구인지 안다. [악마의 이웃에 앉는다]",
+        "special": [
+            {
+                "type": "selection",
+                "name": "bag-disabled"
+            },
+            {
+                "type": "reveal",
+                "name": "replace-character"
+            }
+        ],
+        "flavor": "말, 말. 우리가 기댈 거라곤 말뿐이지."
+    },
+    {
+        "id": "wraith",
+        "name": "악령",
+        "team": "minion",
+        "edition": "carousel",
+        "firstNightReminder": "다른 악한 플레이어가 깨어날 때마다 악령도 깨운다.",
+        "otherNightReminder": "다른 악한 플레이어가 깨어날 때마다 악령도 깨운다.",
+        "reminders": [],
+        "setup": false,
+        "ability": "밤에 원할 때 눈을 뜰 수 있다. 다른 악한 플레이어가 깨어날 때 당신도 깨어난다.",
+        "flavor": "영원한 그림자 앞에서 떨지어다. 성벽의 낮은 속삭임이 네 꿈을 뒤쫓고, 네 영혼은 영원한 파수꾼 앞에 고개를 숙이리라.",
+        "special": [
+            {
+                "type": "player",
+                "name": "open-eyes",
+                "time": "night"
+            }
+        ]
+    },
+    {
+        "id": "summoner",
+        "name": "소환사",
+        "team": "minion",
+        "edition": "carousel",
+        "firstNightReminder": "*게임에 없는 캐릭터입니다*와 게임에 없는 선한 캐릭터 토큰 3개를 보여 준다.",
+        "otherNightReminder": "소환사의 알림 토큰을 현재 밤에 맞게 바꾼다. :reminder: 세 번째 밤이면 소환사가 1명과 악마 캐릭터 1개를 선택한다. 소환사를 재우고 상대를 깨워 *당신은*과 악마 토큰을 보여 주고 엄지를 내린다.",
+        "reminders": [
+            "첫 번째 밤",
+            "두 번째 밤",
+            "세 번째 밤"
+        ],
+        "setup": true,
+        "ability": "블러핑용 캐릭터 3개를 받는다. 세 번째 밤에 플레이어 1명을 선택한다. 그 플레이어는 당신이 정한 악마가 되고 악해진다. [악마 없이 시작]",
+        "flavor": "북방의 수호자여, 내 지성으로 그대를 베노라. 동방의 수호자여, 내 의지로 그대를 지배하노라. 남방의 수호자여, 저 너머의 힘으로 신비가 드러나리라. 서방의 수호자여, 어둠 속 방패여."
+    },
+    {
+        "id": "eviltwin",
+        "name": "못된 쌍둥이",
+        "edition": "snv",
+        "team": "minion",
+        "firstNightReminder": "쌍둥이를 함께 깨워 서로를 확인하게 한다. 각자에게 상대방의 캐릭터 토큰을 보여 준다.",
+        "reminders": [
+            "쌍둥이"
+        ],
+        "setup": false,
+        "ability": "당신과 반대 팀 플레이어 1명은 서로가 누구인지 안다. 둘 중 선한 쌍둥이가 처형되면 악팀이 승리한다. 둘 다 살아 있는 동안 선팀은 승리할 수 없다.",
+        "flavor": "난 세라가 아니야! 클라라야! 쟤가 세라라고! 나쁜 애는 세라야! 내가 아니라!"
+    },
+    {
+        "id": "goblin",
+        "name": "고블린",
+        "edition": "carousel",
+        "team": "minion",
+        "reminders": [
+            "주장함"
+        ],
+        "setup": false,
+        "ability": "지명됐을 때 공개적으로 자신이 고블린이라고 주장하고 그날 처형되면 당신의 팀이 승리한다.",
+        "flavor": "고블린을 모욕하지 않는 게 좋아요. 정말, 정말로요. 그나저나 전혀 다른 얘긴데… 케이크 한 조각 더 먹어도 돼요?"
+    },
+    {
+        "id": "boomdandy",
+        "name": "폭탄마",
+        "edition": "carousel",
+        "team": "minion",
+        "reminders": [],
+        "setup": false,
+        "ability": "당신이 처형되면 3명을 제외한 모두가 죽는다. 10부터 1까지 거꾸로 센 뒤 가장 많은 사람이 가리킨 플레이어가 죽는다.",
+        "special": [
+            {
+                "type": "ability",
+                "name": "pointing",
+                "time": "day"
+            }
+        ],
+        "flavor": "째깍… 째깍… 째깍… 쾅."
+    },
+    {
+        "id": "mastermind",
+        "name": "배후인물",
+        "edition": "bmr",
+        "team": "minion",
+        "reminders": [],
+        "setup": false,
+        "ability": "악마가 처형으로 죽어 게임이 끝날 상황이면 하루 더 진행한다. 다음 날 누군가 처형되면 그 사람이 죽었는지와 관계없이 그 사람의 팀이 패배한다.",
+        "flavor": "그 괴물의 촉수는 교회 문에 못 박혔다. 어머니들과 아이들이 거리에서 춤을 춘다. 훌륭해. 모든 게 계획대로야."
+    },
+    {
+        "id": "scarletwoman",
+        "name": "부정한 여자",
+        "edition": "tb",
+        "team": "minion",
+        "otherNightReminder": "오늘 부정한 여자가 악마가 됐다면 *당신은*과 해당 악마 토큰을 차례로 보여 준다.",
+        "reminders": [
+            "악마임"
+        ],
+        "setup": false,
+        "ability": "여행자를 제외하고 5명 이상이 살아 있을 때 악마가 죽으면 당신이 그 악마가 된다.",
+        "flavor": "당신은 보랏빛 불꽃 의회의 비밀을 보여 주었죠. 불과 욕망 속에서 야수처럼 하나 된 나는 영원히 당신의 종이에요. 하지만 오늘 밤은, 그대여, 내가 당신의 주인입니다."
+    },
+    {
+        "id": "vizier",
+        "name": "재상",
+        "team": "minion",
+        "edition": "carousel",
+        "firstNightReminder": "누가 재상인지 모두에게 알린다.",
+        "reminders": [],
+        "setup": false,
+        "ability": "모두가 당신이 재상임을 안다. 당신은 낮에 죽지 않는다. 선한 플레이어가 투표했다면 지명된 플레이어를 즉시 처형할 수 있다.",
+        "flavor": "이번에도 탁월한 결정이십니다, 전하. 주교와 부딪힌 사소한 잘못에도 전하의 ‘정의’와 ‘자비’가 마땅하지요. 정원을 거니시고 미술관에서 폰 슈트라우프의 조각도 감상하시지요. 편히 쉬십시오. 모든 건… 제게 맡기시고요."
+    },
+    {
+        "id": "organgrinder",
+        "name": "거리의 악사",
+        "edition": "carousel",
+        "team": "minion",
+        "firstNightReminder": "거리의 악사가 만취하려면 고개를 끄덕이고, 맨정신을 유지하려면 고개를 가로젓는다. :reminder:",
+        "otherNightReminder": "거리의 악사가 만취하려면 고개를 끄덕이고, 맨정신을 유지하려면 고개를 가로젓는다. :reminder:",
+        "reminders": [
+            "처형 대상자",
+            "만취"
+        ],
+        "setup": false,
+        "ability": "모두 눈을 감고 투표하며 득표수는 비공개다. 매일 밤, 다음 날 낮이 끝날 때까지 자신이 만취할지 선택한다.",
+        "special": [
+            {
+                "type": "vote",
+                "name": "hidden"
+            }
+        ],
+        "flavor": "빙글빙글 손잡이 돌아가네. 춤을 출수록 아는 건 줄어드네."
+    },
+    {
+        "id": "boffin",
+        "name": "과학자",
+        "team": "minion",
+        "edition": "carousel",
+        "firstNightReminder": "과학자와 악마를 깨워 *이 캐릭터가 당신을 선택했습니다*와 과학자 토큰을 보여 준 뒤 게임에 없는 선한 캐릭터 토큰을 보여 준다.",
+        "reminders": [],
+        "setup": false,
+        "ability": "악마는 만취하거나 중독돼도 게임에 없는 선한 캐릭터의 능력 하나를 갖는다. 당신과 악마는 어떤 능력인지 안다.",
+        "flavor": "광대하고 고요한 별의 수소. 탄소와 산소, 네온 기체까지 모두 파괴됐지. 분자의 혼돈과 엔트로피, 새로운 우주 현상, 원자의 혼돈에서 비롯된 재탄생과 조밀한 물질의 붕괴. 이 작은 병 하나에 다 들었어."
+    },
+    {
+        "id": "baron",
+        "name": "남작",
+        "edition": "tb",
+        "team": "minion",
+        "reminders": [],
+        "setup": true,
+        "ability": "게임 준비 단계에서 마을 주민 2명을 이방인 2명으로 대체한다. [이방인 +2]",
+        "flavor": "마을 꼴이 말이 아니군. 값싼 외국인 노동자라… 그거야. 광산에 집어넣게. 고된 일이 누굴 해친 적 있나? 토 다는 놈은 귀싸대기 한 대면 돼. 결국은 수지타산 아닌가?"
+    },
+    {
+        "id": "yaggababble",
+        "name": "야가바블",
+        "team": "demon",
+        "edition": "carousel",
+        "firstNightReminder": "야가바블에게 비밀 문구를 보여 준다.",
+        "otherNightReminder": "오늘 야가바블이 공개적으로 비밀 문구를 말한 횟수만큼 한 번에 1명씩 죽을 수 있다. :reminder:",
+        "reminders": [
+            "사망",
+            "사망",
+            "사망"
+        ],
+        "setup": false,
+        "ability": "비밀 문구 하나를 알고 시작한다. 오늘 공개적으로 그 문구를 말한 횟수만큼, 한 번에 1명씩 죽을 수도 있다.",
+        "flavor": "모르그가의 살인 사건? 가짜 뉴스! 배스커빌 황야의 사냥개? 가짜 뉴스! 나일강을 항해하다 죽었다고? 가짜 뉴스!"
+    },
+    {
+        "id": "pukka",
+        "name": "푸카",
+        "edition": "bmr",
+        "team": "demon",
+        "firstNightReminder": "푸카가 1명을 선택해 중독시킨다. :reminder:",
+        "otherNightReminder": "푸카가 1명을 선택해 중독시킨다. :reminder: 이전에 중독시킨 플레이어는 죽고, 그 후 중독이 풀린다. :reminder:",
+        "reminders": [
+            "중독",
+            "중독",
+            "사망"
+        ],
+        "setup": false,
+        "ability": "매일 밤, 플레이어 1명을 선택해 중독시킨다. 그 전에 푸카가 중독시킨 플레이어는 죽고, 그 후 중독이 풀린다.",
+        "flavor": "이 아름다운 집에 따스하게 맞아 주시다니 참 친절하시군요. 실수로 긁어서 정말 죄송합니다. 작은 상처니 괜찮을 거예요. 미안한 마음에 이 금 이쑤시개를 드리니 부디 받아 주세요."
+    },
+    {
+        "id": "lilmonsta",
+        "name": "릴 몬스타",
+        "edition": "carousel",
+        "team": "demon",
+        "firstNightReminder": "하수인들을 깨워 1명을 정하게 한다. :reminder: 하수인들을 재우고 선택된 사람을 깨워 *당신은*과 릴 몬스타 토큰을 보여 준다.",
+        "otherNightReminder": "하수인들을 깨워 1명을 정하게 한다. :reminder: 하수인들을 재우고 선택된 사람을 깨워 *당신은*과 릴 몬스타 토큰을 보여 준다. 1명이 죽을 수 있다. :reminder:",
+        "reminders": [],
+        "remindersGlobal": [
+            "악마임",
+            "사망"
+        ],
+        "setup": true,
+        "ability": "매일 밤, 하수인들이 릴 몬스타를 돌볼 사람을 정한다. 그 사람이 ‘악마’가 된다. 매일 밤*, 1명이 죽을 수 있다. [하수인 +1]",
+        "special": [
+            {
+                "type": "ability",
+                "name": "pointing",
+                "time": "night",
+                "global": "minion"
+            },
+            {
+                "type": "selection",
+                "name": "bag-disabled"
+            },
+            {
+                "type": "reveal",
+                "name": "replace-character"
+            }
+        ],
+        "flavor": "첫째, 귀엽게 굴기. 둘째, 세계 정복. 셋째, 아침 맘마."
+    },
+    {
+        "id": "nodashii",
+        "name": "노다시이",
+        "edition": "snv",
+        "team": "demon",
+        "otherNightReminder": "노다시이가 1명을 선택해 죽인다. :reminder:",
+        "reminders": [
+            "사망",
+            "중독",
+            "중독"
+        ],
+        "setup": false,
+        "ability": "매일 밤*, 플레이어 1명을 선택해 죽인다. 당신의 양쪽에서 가장 가까운 마을 주민 1명씩은 중독된다. (생존 여부 무관)",
+        "flavor": "아르녹의 죄악을 걸고 네 지독한 악취를 느낀다. 저주받은 태양과 낄낄대는 잡신의 군세를 걸고 너를 타락시킨다. 축복받은 밤과 부정한 바다의 심연을 걸고 이 세상에서의 네 비루한 목숨을 끝낸다."
+    },
+    {
+        "id": "imp",
+        "name": "임프",
+        "edition": "tb",
+        "team": "demon",
+        "otherNightReminder": "임프가 1명을 선택한다. :reminder: 자신을 선택해 죽었다면 살아 있는 하수인 1명의 토큰을 여분의 임프 토큰으로 바꾼다. 원래 임프를 재우고 새 임프를 깨워 *당신은*과 임프 토큰을 보여 준다.",
+        "reminders": [
+            "사망"
+        ],
+        "setup": false,
+        "ability": "매일 밤*, 플레이어 1명을 선택해 죽인다. 이 방법으로 자신을 죽이면 하수인 1명이 임프가 된다.",
+        "flavor": "정신을 날카롭게, 칼은 더 날카롭게 벼립시다. 우리 사이에 숨어든 악은 순박한 우리를 짓밟고 마을을 망치려 무슨 짓이든 할 겁니다. 아무도 믿지 마세요. 꼭 누군가를 믿어야 한다면, 나를 믿으세요."
+    },
+    {
+        "id": "shabaloth",
+        "name": "샤발롯",
+        "edition": "bmr",
+        "team": "demon",
+        "otherNightReminder": "지난밤에 선택한 죽은 플레이어 1명이 다시 살아날 수 있다. :reminder: 샤발롯이 2명을 선택해 죽인다. :reminder: :reminder:",
+        "reminders": [
+            "사망",
+            "사망",
+            "생존"
+        ],
+        "setup": false,
+        "ability": "매일 밤*, 플레이어 2명을 선택해 죽인다. 지난밤에 선택한 플레이어 중 죽은 1명을 토해 내 다시 살릴 수도 있다.",
+        "flavor": "블라르그 프타그 느므 마탄! 노 쇼 굼타 므식 나 유우우. 플루우우우우르그 흐시이익."
+    },
+    {
+        "id": "ojo",
+        "name": "오조",
+        "team": "demon",
+        "edition": "carousel",
+        "otherNightReminder": "오조가 캐릭터 1개를 선택한다. 게임에 없다면 스토리텔러가 대상을 정한다. :reminder:",
+        "reminders": [
+            "사망"
+        ],
+        "setup": false,
+        "ability": "매일 밤*, 캐릭터 1개를 선택한다. 그 캐릭터는 죽는다. 게임에 없는 캐릭터라면 스토리텔러가 누가 죽을지 정한다.",
+        "flavor": "달 없는 밤의 모닥불처럼… 네가 보인다, 필멸자여."
+    },
+    {
+        "id": "kazali",
+        "name": "카잘리",
+        "team": "demon",
+        "edition": "carousel",
+        "firstNightReminder": "카잘리가 누가 어떤 하수인이 될지 정한다. 한 명씩 깨워 *당신은*과 해당 하수인 토큰을 보여 주고 엄지를 내린다.",
+        "otherNightReminder": "카잘리가 1명을 선택해 죽인다. :reminder:",
+        "reminders": [
+            "사망"
+        ],
+        "setup": true,
+        "ability": "매일 밤*, 플레이어 1명을 선택해 죽인다. [누가 어떤 하수인이 될지 당신이 정한다. 이방인 수 증감 가능]",
+        "flavor": "곤(ㅈ)ㅏ7레6스. 주8의. 장4치4가 역10전됨. 시99스6템 오류. 재설{7}정."
+    },
+    {
+        "id": "po",
+        "name": "포",
+        "edition": "bmr",
+        "team": "demon",
+        "otherNightReminder": "포가 1명을 선택하거나 아무도 선택하지 않을 수 있다. :reminder: 직전에 아무도 선택하지 않았다면 반드시 3명을 선택한다. :reminder: :reminder: :reminder:",
+        "reminders": [
+            "사망",
+            "사망",
+            "사망",
+            "3회 공격"
+        ],
+        "setup": false,
+        "ability": "매일 밤*, 플레이어 1명을 선택해 죽이거나 아무도 선택하지 않을 수 있다. 직전 선택이 ‘아무도 선택하지 않음’이었다면 오늘 밤에는 반드시 3명을 선택해 죽인다.",
+        "flavor": "꽃 한 송이 드릴까요? 너무 외로워요."
+    },
+    {
+        "id": "zombuul",
+        "name": "좀부울",
+        "edition": "bmr",
+        "team": "demon",
+        "otherNightReminder": "오늘 낮에 아무도 죽지 않았다면 좀부울이 1명을 선택해 죽인다. :reminder:",
+        "reminders": [
+            "오늘 사망",
+            "사망"
+        ],
+        "setup": false,
+        "ability": "매일 밤*, 오늘 낮에 아무도 죽지 않았다면 플레이어 1명을 선택해 죽인다. 당신은 처음 죽게 될 때 살아남지만 죽은 것으로 판정된다.",
+        "flavor": "나는. 모르겠다. 너희의 방식을. 같은 인간이여. 보여 다오. 성스러운 이들이. 누워 잠든. 흙을. 나도. 자야 한다. 곧."
+    },
+    {
+        "id": "vigormortis",
+        "name": "비고모르티스",
+        "edition": "snv",
+        "team": "demon",
+        "otherNightReminder": "비고모르티스가 1명을 선택한다. :reminder: 하수인을 죽였다면 그 하수인은 능력을 유지하고 이웃한 마을 주민 1명이 중독된다. :reminder: :reminder:",
+        "reminders": [
+            "사망",
+            "능력 있음",
+            "능력 있음",
+            "능력 있음",
+            "중독",
+            "중독",
+            "중독"
+        ],
+        "setup": true,
+        "ability": "매일 밤*, 플레이어 1명을 선택해 죽인다. 당신이 죽인 하수인은 능력을 유지하며, 그 하수인의 양쪽에서 가장 가까운 마을 주민 중 1명이 중독된다. [이방인 -1]",
+        "flavor": "모든 문은 하나의 문이요, 모든 열쇠는 하나의 열쇠요, 모든 잔은 하나의 잔이다. 내가 주는 물을 마시는 자는 영원히 목마르지 않으리니, 그 안에서 물이 샘솟아 영원한 생명에 이르리라."
+    },
+    {
+        "id": "vortox",
+        "name": "볼톡스",
+        "edition": "snv",
+        "team": "demon",
+        "otherNightReminder": "볼톡스가 1명을 선택해 죽인다. :reminder:",
+        "reminders": [
+            "사망"
+        ],
+        "setup": false,
+        "ability": "매일 밤*, 플레이어 1명을 선택해 죽인다. 마을 주민의 능력으로 얻는 정보는 항상 거짓이다. 매일 낮, 아무도 처형되지 않으면 악팀이 승리한다.",
+        "flavor": "검정은 하양. 옳음은 그름. 왼쪽은 오른쪽. 위는 길고 아래는 보인다. 짧으면 눈이 먼다. 나를 따라 답을 찾아라."
+    },
+    {
+        "id": "legion",
+        "name": "군단",
+        "edition": "carousel",
+        "team": "demon",
+        "otherNightReminder": "플레이어 1명이 죽을 수 있다. :reminder:",
+        "reminders": [
+            "사망",
+            "처형 대상자"
+        ],
+        "setup": true,
+        "ability": "매일 밤*, 플레이어 1명이 죽을 수 있다. 악한 플레이어만 투표했다면 처형은 실패한다. 당신은 하수인으로도 판정된다. [대부분의 플레이어가 군단이다]",
+        "special": [
+            {
+                "type": "selection",
+                "name": "bag-duplicate"
+            }
+        ],
+        "flavor": "우리는 겨울날의 찬바람. 달 없는 밤의 그림자. 네 찻잔 속의 독이자 귓가의 속삭임. 우리는 어디에나 있다."
+    },
+    {
+        "id": "fanggu",
+        "name": "팡구",
+        "edition": "snv",
+        "team": "demon",
+        "otherNightReminder": "팡구가 1명을 선택한다. :reminder: 처음으로 이 공격에 이방인이 죽게 되면 대신 팡구가 죽는다. 이방인 토큰을 여분의 팡구 토큰으로 바꾼다. 원래 팡구를 재우고 대상을 깨워 *당신은*과 팡구 토큰을 보여 주고 엄지를 내린다. :reminder:",
+        "reminders": [
+            "사망",
+            "사용함"
+        ],
+        "setup": true,
+        "ability": "매일 밤*, 플레이어 1명을 선택해 죽인다. 이 능력으로 처음 죽게 되는 이방인은 악한 팡구가 되고 당신이 대신 죽는다. 게임 전체에서 한 번만 일어난다. [이방인 +1]",
+        "flavor": "네 성벽과 무기는 꿈속의 연기에 불과하다."
+    },
+    {
+        "id": "lordoftyphon",
+        "name": "티폰의 군주",
+        "team": "demon",
+        "edition": "carousel",
+        "firstNightReminder": "티폰의 군주의 이웃들을 깨워 *당신은*과 해당 하수인 토큰을 보여 주고 엄지를 내린다.",
+        "otherNightReminder": "티폰의 군주가 1명을 선택해 죽인다. :reminder:",
+        "reminders": [
+            "사망"
+        ],
+        "setup": true,
+        "ability": "매일 밤*, 플레이어 1명을 선택해 죽인다. [악한 캐릭터들은 한 줄로 이어져 앉고 당신은 그 사이에 앉는다. 하수인 +1. 이방인 수 증감 가능]",
+        "flavor": "별들이 허공에 비밀을 속삭이는 우주의 그늘진 구석, 잊힌 그곳에는 그저 스치듯 보기만 해도 인간의 이성이 풀어헤쳐지는 심오한 진실이 있다."
+    },
+    {
+        "id": "lleech",
+        "name": "거무리",
+        "edition": "carousel",
+        "team": "demon",
+        "firstNightReminder": "거무리가 숙주 1명을 선택해 중독시킨다. :reminder:",
+        "otherNightReminder": "거무리가 플레이어 1명을 선택해 죽인다. :reminder:",
+        "reminders": [
+            "사망",
+            "중독"
+        ],
+        "setup": false,
+        "ability": "매일 밤*, 플레이어 1명을 선택해 죽인다. 게임 시작 시 숙주 1명을 선택해 중독시킨다. 숙주가 죽으면 당신도 죽는다. 숙주가 살아 있는 한 당신은 죽지 않는다.",
+        "flavor": "맛있고 맛있고 맛있고 맛있고 맛있고 맛있고 맛있는 뇌… 아니, 파이! 그래, 맛있는 파이. 그 말이 하고 싶었어."
+    },
+    {
+        "id": "alhadikhia",
+        "name": "알 하디키아",
+        "edition": "carousel",
+        "team": "demon",
+        "otherNightReminder": "알 하디키아가 3명을 선택하면 모두에게 대상을 알린다. :reminder: :reminder: :reminder: 순서대로 한 명씩 깨워 고개를 끄덕이거나 가로저어 생사를 선택하게 한다. 한 명을 재운 뒤 다음 사람을 깨운다.",
+        "reminders": [
+            "1",
+            "2",
+            "3"
+        ],
+        "setup": false,
+        "ability": "매일 밤*, 플레이어 3명을 선택할 수 있다. 모두가 그 3명을 알게 된다. 각자 말없이 생사를 선택하되, 결과적으로 셋 다 살아 있으면 셋 다 죽는다.",
+        "flavor": "침묵은 금이다."
+    },
+    {
+        "id": "riot",
+        "name": "폭도",
+        "edition": "carousel",
+        "otherNightReminder": "폭도의 알림 토큰을 해당 날짜로 바꾼다. :reminder: 세 번째 밤이면 하수인들을 깨워 *당신은*과 폭도 토큰을 보여 줄 수 있다.",
+        "team": "demon",
+        "reminders": [
+            "첫 번째 낮",
+            "두 번째 낮",
+            "세 번째 낮"
+        ],
+        "setup": false,
+        "ability": "세 번째 낮에 하수인들이 폭도가 된다. 그날 지명된 플레이어는 죽으며 반드시 즉시 살아 있는 플레이어 1명을 지명해야 한다.",
+        "flavor": "혁명 만세! 나의 혁명 만세!"
+    },
+    {
+        "id": "leviathan",
+        "name": "레비아탄",
+        "edition": "carousel",
+        "team": "demon",
+        "firstNightReminder": "레비아탄이 게임에 있다고 알린다. :reminder:",
+        "otherNightReminder": "레비아탄의 알림 토큰을 해당 날짜로 바꾼다. :reminder: 레비아탄이 게임에 있다고 다시 알릴 수 있다.",
+        "reminders": [
+            "첫 번째 낮",
+            "두 번째 낮",
+            "세 번째 낮",
+            "네 번째 낮",
+            "다섯 번째 낮",
+            "선한 플레이어 처형됨"
+        ],
+        "setup": false,
+        "ability": "선한 플레이어가 2명 이상 처형되면 악팀이 승리한다. 모두가 레비아탄이 게임에 있음을 안다. 다섯 번째 낮이 지나면 악팀이 승리한다.",
+        "flavor": "끝까지 너와 맞서리라. 지옥의 심장에서 너를 찌르리라. 증오를 담아 마지막 숨을 네게 내뱉으리라."
+    },
+    {
+        "id": "thief",
+        "name": "도둑",
+        "edition": "tb",
+        "team": "traveller",
+        "firstNightReminder": "도둑이 본인 외에 1명을 선택한다. :reminder:",
+        "otherNightReminder": "도둑이 본인 외에 1명을 선택한다. :reminder:",
+        "reminders": [
+            "마이너스 표"
+        ],
+        "setup": false,
+        "ability": "매일 밤, 본인을 제외한 플레이어 1명을 선택한다. 그 플레이어의 표는 다음 날 음수로 집계된다.",
+        "special": [
+            {
+                "type": "vote",
+                "name": "multiplier",
+                "value": -1
+            }
+        ],
+        "flavor": "난 암것도 안 했슈. 어젯밤엔 그 골목에 가지도 않았다고! 그 잘난 서류가 잔뜩 든 브루노 시장님 가방을 훔친 건 내가 아녀. 게다가 너무 무거워서 멀리 들고 가지도 못했을걸."
+    },
+    {
+        "id": "bureaucrat",
+        "name": "관료",
+        "edition": "tb",
+        "team": "traveller",
+        "firstNightReminder": "관료가 본인 외에 1명을 선택한다. :reminder:",
+        "otherNightReminder": "관료가 본인 외에 1명을 선택한다. :reminder:",
+        "reminders": [
+            "3표"
+        ],
+        "setup": false,
+        "ability": "매일 밤, 본인을 제외한 플레이어 1명을 선택한다. 그 플레이어의 표는 다음 날 3표로 집계된다.",
+        "special": [
+            {
+                "type": "vote",
+                "name": "multiplier",
+                "value": 3
+            }
+        ],
+        "flavor": "여기 서명하세요. 여기도. 여기도. 그으으리고 여기까지요. 다들 알아볼 수 있게 쓰셨다면 오늘 중으로 정리가 끝나겠네요. 서류가 뒤섞인 지도 꽤 됐죠. 제 기억으론 어제 정오였나…"
+    },
+    {
+        "id": "barista",
+        "name": "바리스타",
+        "edition": "snv",
+        "team": "traveller",
+        "firstNightReminder": "1명을 정해 깨우고 *이 캐릭터가 당신을 선택했습니다*와 바리스타 토큰을 보여 준다. 손가락으로 1 또는 2를 알려 준다. :reminder:",
+        "otherNightReminder": "1명을 정해 깨우고 *이 캐릭터가 당신을 선택했습니다*와 바리스타 토큰을 보여 준다. 손가락으로 1 또는 2를 알려 준다. :reminder:",
+        "reminders": [
+            "맨정신·건강",
+            "두 번 행동",
+            "?",
+            "?"
+        ],
+        "setup": false,
+        "ability": "매일 밤, 1명이 다음 날 낮이 끝날 때까지 다음 중 한 효과를 받고 어느 쪽인지 안다. ① 만취와 중독이 풀리고 참된 정보를 얻는다. ② 능력이 두 번 작동한다.",
+        "flavor": "크림 뺀 커피 한 잔이요, 손님? 죄송하지만 마침 크림이 다 떨어져서요. 우유를 빼 드리면 어떨까요?"
+    },
+    {
+        "id": "harlot",
+        "name": "매춘부",
+        "edition": "snv",
+        "team": "traveller",
+        "otherNightReminder": "매춘부가 생존자 1명을 선택하면 재운다. 상대를 깨워 *이 캐릭터가 당신을 선택했습니다*와 매춘부 토큰을 보여 준다. 상대가 끄덕이면 매춘부를 깨워 상대의 캐릭터 토큰을 보여 준다. 둘 다 죽을 수 있다. :reminder: :reminder:",
+        "reminders": [
+            "사망",
+            "사망"
+        ],
+        "setup": false,
+        "ability": "매일 밤*, 생존 플레이어 1명을 선택한다. 그 사람이 동의하면 그 캐릭터를 알게 되지만 두 사람 모두 죽을 수도 있다.",
+        "flavor": "반가워요, 선원님. 고민을 진심으로 들어 줄 사람이 필요해 보이네요. 제가 참 잘 듣거든요. 아주, 아주 잘요."
+    },
+    {
+        "id": "butcher",
+        "name": "도살자",
+        "edition": "snv",
+        "team": "traveller",
+        "reminders": [],
+        "setup": false,
+        "ability": "매일 낮, 첫 번째 처형이 끝나면 다시 지명할 수 있다.",
+        "flavor": "닭고기 맛이네. 더 주세요."
+    },
+    {
+        "id": "cacklejack",
+        "name": "낄낄이",
+        "edition": "carousel",
+        "team": "traveller",
+        "otherNightReminder": "새벽이 되기 전 *나는 아님* 표시가 없는 1명을 정한다. 그 사람을 깨워 *당신은*과 새 캐릭터 토큰을 보여 준다.",
+        "reminders": [
+            "나는 아님"
+        ],
+        "setup": false,
+        "ability": "매일 낮, 플레이어 1명을 선택한다. 그날 밤 선택한 사람과 다른 플레이어 1명의 캐릭터가 바뀐다.",
+        "flavor": "전선 α를 전선 β에. 불 켜! 부저 꺼! 와장창! 팔은 쭈욱. 손가락은 코로. 가아아만 있어. 뿅뿅 빵빵! 하하하!"
+    },
+    {
+        "id": "gunslinger",
+        "name": "총잡이",
+        "edition": "tb",
+        "team": "traveller",
+        "reminders": [],
+        "setup": false,
+        "ability": "매일 낮, 첫 번째 투표 집계가 끝난 뒤 투표한 사람 중 1명을 선택해 죽일 수 있다.",
+        "flavor": "이제 누군가 직접 나설 때가 됐지. 그 누군가는… 바로 나야."
+    },
+    {
+        "id": "matron",
+        "name": "선생님",
+        "edition": "bmr",
+        "team": "traveller",
+        "reminders": [],
+        "setup": false,
+        "ability": "매일 낮, 플레이어를 두 명씩 최대 세 쌍 선택해 각 쌍의 자리를 맞바꿀 수 있다. 플레이어들은 밀담을 위해 자리를 떠날 수 없다.",
+        "flavor": "페더보텀 양, 조용히 하세요. 러더퍼드 군, 찻잔은 손가락 네 개로만 드는 겁니다. 자녀가 아홉인 건 알아요. 나이가 많든 적든 무례해도 된다는 뜻은 아니랍니다."
+    },
+    {
+        "id": "gangster",
+        "name": "갱단원",
+        "edition": "carousel",
+        "team": "traveller",
+        "reminders": [],
+        "setup": false,
+        "ability": "하루에 한 번, 살아 있는 한쪽 이웃이 동의하면 살아 있는 반대쪽 이웃을 죽일 수 있다.",
+        "flavor": "구두가 참 멋지군요. 작은 사고로 망가지면 얼마나 안타깝겠어요. 그러고 보니 소매 단추도 마음에 드네요."
+    },
+    {
+        "id": "bonecollector",
+        "name": "뼈수집가",
+        "edition": "snv",
+        "team": "traveller",
+        "otherNightReminder": "뼈수집가가 죽은 플레이어 1명을 선택할 수 있다. :reminder: 필요하면 그 플레이어를 깨워 능력을 사용하게 한다.",
+        "reminders": [
+            "능력 없음",
+            "능력 있음"
+        ],
+        "setup": false,
+        "ability": "게임당 한 번, 밤*에 죽은 플레이어 1명을 선택한다. 그 사람은 다음 날 낮이 끝날 때까지 능력을 되찾는다.",
+        "flavor": "나는 많은 걸 모으지. 머리카락, 이빨, 옷가지, 시의 조각, 헤어진 연인들의 꿈. 비술을 알려 줄 순 없지만 값은 싸다네. 보름달 아래 상심으로 죽은 귀부인의 피를 가져오게. 답을 주지."
+    },
+    {
+        "id": "judge",
+        "name": "판사",
+        "edition": "bmr",
+        "team": "traveller",
+        "reminders": [
+            "능력 없음"
+        ],
+        "setup": false,
+        "ability": "게임당 한 번, 다른 플레이어가 지명했다면 해당 지명의 처형을 강제로 성사시키거나 무산시킬 수 있다.",
+        "flavor": "살인, 사기, 방화, 절도, 경찰 사칭, 무면허 의료 행위, 명예 훼손, 국왕 시해 및 쓰레기 무단 투기 혐의로 피고인에게 유죄를 선고한다."
+    },
+    {
+        "id": "apprentice",
+        "name": "견습생",
+        "edition": "bmr",
+        "team": "traveller",
+        "firstNightReminder": "*당신은*과 마을 주민 또는 하수인 토큰을 보여 준다. 견습생 토큰을 해당 캐릭터 토큰으로 바꾼다. :reminder:",
+        "reminders": [
+            "견습생임"
+        ],
+        "setup": false,
+        "ability": "당신의 첫 밤에 선하다면 마을 주민 능력 하나를, 악하다면 하수인 능력 하나를 얻는다.",
+        "special": [
+            {
+                "type": "signal",
+                "name": "grimoire",
+                "time": "night"
+            }
+        ],
+        "flavor": "몇 년을 떠돌며 술법을 익혔지요. 무슨 술법이냐고요? 그저 평범한 사람들의 재주랍니다. 걱정하실 것 없어요. 아직은요."
+    },
+    {
+        "id": "beggar",
+        "name": "거지",
+        "edition": "tb",
+        "team": "traveller",
+        "reminders": [],
+        "setup": false,
+        "ability": "투표하려면 투표 토큰을 써야 한다. 죽은 플레이어가 자신의 투표 토큰을 당신에게 주면 그 사람의 성향을 알게 된다. 당신은 만취하거나 중독되지 않는다.",
+        "flavor": "나리, 가난한 이를 도와주시겠어요? 마님, 동전 한 닢만요. 고맙습니다. 복 받으실 거예요! 정말 마음씨 고운 분이시군요! 오늘 밤엔 근사한 걸 먹겠어!"
+    },
+    {
+        "id": "deviant",
+        "name": "일탈주의자",
+        "edition": "snv",
+        "team": "traveller",
+        "reminders": [],
+        "setup": false,
+        "ability": "오늘 당신이 사람들을 웃겼다면 추방으로 죽지 않는다.",
+        "flavor": "실로 그 숙녀분의 재담이었소."
+    },
+    {
+        "id": "scapegoat",
+        "name": "희생양",
+        "edition": "tb",
+        "team": "traveller",
+        "reminders": [],
+        "setup": false,
+        "ability": "당신과 같은 성향의 플레이어가 처형될 때, 당신이 대신 처형될 수도 있다.",
+        "flavor": "안녕하세요! 무도회에 초대해 주셔서 감사합니다. 외지인인 제가 보기에도 다들 참 친절하시군요. 아주 잘 지낼 수 있겠어요. 그런데 저 밧줄은 다 어디 쓰시려고요?"
+    },
+    {
+        "id": "gnome",
+        "name": "노움",
+        "edition": "carousel",
+        "team": "traveller",
+        "reminders": [
+            "친구"
+        ],
+        "setup": false,
+        "ability": "모두가 당신과 같은 성향인 플레이어 1명이 누구인지 알고 시작한다. 그 사람을 지명하는 사람은 누구든 당신이 죽일 수 있다.",
+        "flavor": "넷을 세든 맥주 일곱을 세든, 안 오는 게 오는 거지. 삐걱대는 마룻장에 골탕 먹일 장난 하나, 말도 안 되게 자그맣지. 커다란 글은 기쁨 따라 흘러서, 들은 것보다 보이는 게 크지도 않다네. 에헴."
+    },
+    {
+        "id": "bishop",
+        "name": "주교",
+        "edition": "bmr",
+        "team": "traveller",
+        "reminders": [
+            "선 지명",
+            "악 지명"
+        ],
+        "setup": false,
+        "ability": "스토리텔러만 지명할 수 있다. 매일 낮, 당신과 반대 팀인 플레이어가 최소 1명은 지명되어야 한다.",
+        "flavor": "성부와 성자와 성령의 이름으로… 우리는 신의 뜻을 따르니, 신께서 우리에게 바라시는 바다."
+    },
+    {
+        "id": "voudon",
+        "name": "부두술사",
+        "edition": "bmr",
+        "team": "traveller",
+        "reminders": [],
+        "setup": false,
+        "ability": "당신과 죽은 플레이어만 투표할 수 있다. 죽은 플레이어는 투표 토큰 없이 투표할 수 있다. 생존자 수의 절반 이상을 득표할 필요가 없다.",
+        "flavor": "어서 오세요. 앉으세요. 깊게 숨 쉬세요. 죽은 자들의 땅으로 들어가세요. 그들의 눈으로 보고 그들의 목소리로 말하세요. 언어 하나로는 절대 충분하지 않아요."
+    },
+    {
+        "id": "angel",
+        "firstNightReminder": "천사가 보호하는 플레이어들을 모두에게 알린다. :reminder:",
+        "reminders": [
+            "보호",
+            "보호",
+            "벌칙"
+        ],
+        "setup": false,
+        "name": "천사",
+        "team": "fabled",
+        "edition": "fabled",
+        "ability": "초보 플레이어가 죽는 데 가장 큰 책임이 있는 사람에게 나쁜 일이 생길 수 있다.",
+        "flavor": "죄 없는 자여, 감히 내가 택한 이에게 손을 들어 보아라. 천 개의 폭풍이 품은 분노와 정의로 그 어리석은 자를 내리치리라."
+    },
+    {
+        "id": "buddhist",
+        "firstNightReminder": "승려의 영향을 받는 플레이어들을 모두에게 알린다.",
+        "reminders": [],
+        "setup": false,
+        "name": "승려",
+        "team": "fabled",
+        "edition": "fabled",
+        "ability": "매일 낮이 시작된 뒤 2분 동안 숙련자는 말할 수 없다.",
+        "flavor": "그대가 던진 가시는 내 침묵에 내려앉아 꽃이 된다."
+    },
+    {
+        "id": "deusexfiasco",
+        "reminders": [
+            "실수"
+        ],
+        "setup": true,
+        "name": "데우스 엑스 피아스코",
+        "team": "fabled",
+        "edition": "carousel",
+        "ability": "게임당 최소 한 번, 스토리텔러는 실수를 하고 이를 바로잡은 뒤 공개적으로 실수를 인정한다.",
+        "flavor": "버그도 기능이고, 오류도 미세 조정이지. 고장도 개성이야."
+    },
+    {
+        "id": "djinn",
+        "reminders": [],
+        "setup": false,
+        "name": "지니",
+        "team": "fabled",
+        "edition": "fabled",
+        "ability": "지니의 특별 규칙을 적용한다. 모두가 그 규칙을 안다.",
+        "flavor": "우리는 여기 없다. 너는 실재하지 않는다. 모든 것이 환상이다. 네 질문은 맑은 날의 불타는 산이다."
+    },
+    {
+        "id": "doomsayer",
+        "reminders": [],
+        "setup": false,
+        "name": "종말론자",
+        "team": "fabled",
+        "edition": "fabled",
+        "ability": "생존자가 4명 이상이라면 살아 있는 각 플레이어는 게임당 한 번, 자신과 같은 성향의 누군가를 죽게 하겠다고 공개적으로 선언할 수 있다.",
+        "flavor": "일곱째 날, 까마귀 마을에 홍수와 역병이 덮치리라! 망자는 일어서고 산 자는 회개하리라! 오, 이 불경한 날이여! 큰 희생만이 그들을 구하리라! 노스트로스의 현자들이 말했듯 나 또한 말하노라."
+    },
+    {
+        "id": "duchess",
+        "otherNightReminder": "*방문자* 또는 *거짓 정보*로 표시한 사람을 한 명씩 깨운다. *이 캐릭터가 당신을 선택했습니다*와 공작부인 토큰을 보여 준다. 손가락으로 수를 알려 준다.",
+        "reminders": [
+            "방문자",
+            "방문자",
+            "거짓 정보"
+        ],
+        "setup": false,
+        "name": "공작부인",
+        "team": "fabled",
+        "edition": "fabled",
+        "ability": "매일 낮, 플레이어 3명이 당신을 방문할 수 있다. 그날 밤* 방문자들은 방문자 중 몇 명이 악한지 각자 알게 된다. 단, 1명은 거짓 정보를 얻는다.",
+        "flavor": "접견은 정확히 여섯 시부터 일곱 시까지입니다. 차는 여섯 시 십오 분, 스콘은 여섯 시 사십오 분. 늦지 마세요. 늘 그렇듯 정장 차림입니다."
+    },
+    {
+        "id": "ferryman",
+        "reminders": [],
+        "setup": false,
+        "name": "뱃사공",
+        "team": "fabled",
+        "edition": "carousel",
+        "ability": "마지막 낮에 죽은 플레이어 모두가 투표 토큰을 되찾는다.",
+        "special": [
+            {
+                "name": "ghost-votes",
+                "type": "ability",
+                "time": "day"
+            }
+        ],
+        "flavor": "의로운 꿈이 찾아올 때 그 무게는 진실과 같다."
+    },
+    {
+        "id": "fibbin",
+        "reminders": [
+            "능력 없음"
+        ],
+        "setup": false,
+        "name": "장난꾸러기",
+        "team": "fabled",
+        "edition": "fabled",
+        "ability": "게임당 한 번, 선한 플레이어 1명이 잘못된 정보를 얻을 수도 있다.",
+        "flavor": "히히히. 히. 히. 히."
+    },
+    {
+        "id": "fiddler",
+        "reminders": [],
+        "setup": false,
+        "name": "바이올리니스트",
+        "team": "fabled",
+        "edition": "fabled",
+        "ability": "게임당 한 번, 악마가 몰래 반대 팀 플레이어 1명을 선택한다. 모든 플레이어가 둘 중 누가 승리할지 선택한다.",
+        "special": [
+            {
+                "name": "pointing",
+                "type": "ability",
+                "time": "day"
+            }
+        ],
+        "flavor": "바이올린 대결이라면 네가 날 절대 못 이긴다는 데 목숨을 걸지! 진탕 마시고 술집을 꽉 채워 신나게 놀아 보자고. 아침이 오면 널 보기 좋게 걷어차 주마, 이 얼간아."
+    },
+    {
+        "id": "hellslibrarian",
+        "reminders": [
+            "벌칙"
+        ],
+        "setup": false,
+        "name": "지옥의 사서",
+        "team": "fabled",
+        "edition": "fabled",
+        "ability": "스토리텔러가 조용히 해 달라고 요청했는데도 말하는 사람에게 나쁜 일이 생길 수 있다.",
+        "flavor": "쉬이잇. 조용히 해 주세요. 사서의 심기를 건드리지 않는 게 좋아요. 성질이 고약하다고 하더군요."
+    },
+    {
+        "id": "revolutionary",
+        "reminders": [
+            "오판정?",
+            "같은 성향",
+            "같은 성향"
+        ],
+        "setup": false,
+        "name": "혁명가",
+        "team": "fabled",
+        "edition": "fabled",
+        "ability": "이웃한 플레이어 2명이 같은 성향임을 모두가 안다. 게임당 한 번, 둘 중 1명이 실제와 다르게 판정된다.",
+        "flavor": "뭉치면 속였고, 흩어지면 멈췄다."
+    },
+    {
+        "id": "sentinel",
+        "reminders": [],
+        "setup": true,
+        "name": "보초",
+        "team": "fabled",
+        "edition": "fabled",
+        "ability": "이방인이 1명 더 많거나 적을 수 있다.",
+        "flavor": "성함을 대십시오. 서류를 주십시오. 무기도 주십시오."
+    },
+    {
+        "id": "spiritofivory",
+        "reminders": [
+            "악 추가 불가"
+        ],
+        "setup": false,
+        "name": "상아의 정령",
+        "team": "fabled",
+        "edition": "fabled",
+        "ability": "악한 플레이어는 게임 시작 때보다 최대 1명까지만 늘어날 수 있다.",
+        "flavor": "황무지가 부른다. 뼈는 살이 되고 다시 흙이 된다. 위대한 정령은 자라나고, 지켜보고, 이끈다. 인간은 귀를 기울이거나, 더는 존재하지 않거나."
+    },
+    {
+        "id": "toymaker",
+        "firstNightReminder": "7명 미만이어도 하수인 정보와 악마 정보 단계를 진행한다.",
+        "otherNightReminder": "악마가 공격하면 게임이 끝날 수 있고 악마에게 *마지막 밤 공격 금지*가 표시돼 있다면 악마를 깨우지 않는다.",
+        "reminders": [
+            "마지막 밤 공격 금지"
+        ],
+        "setup": false,
+        "name": "장난감 제작자",
+        "team": "fabled",
+        "edition": "fabled",
+        "ability": "악마는 공격하지 않기로 할 수 있으며 게임당 최소 한 번은 반드시 공격을 쉬어야 한다. 악한 플레이어들은 평소처럼 시작 정보를 받는다.",
+        "flavor": "윙윙거려요! 계단도 내려가요! 밤엔 따뜻하고 설탕처럼 달아요! 아이들이 열광하는 신제품… 따끈따끈 윙윙이 뚜벅봇 요술 장치! 온 가족이 즐겨요!"
+    },
+    {
+        "id": "bigwig",
+        "firstNightReminder": "",
+        "otherNightReminder": "",
+        "reminders": [],
+        "setup": false,
+        "name": "거물",
+        "team": "loric",
+        "edition": "loric",
+        "ability": "지명된 사람은 1명을 선택한다. 투표 전까지 선택된 사람만 말할 수 있으며 지명된 사람이 선하다는 ‘광기’를 보여야 한다. 그러지 않으면 선택된 사람이 죽을 수 있다.",
+        "flavor": "허영은 묻는다. 인기가 있는가? 비겁함은 묻는다. 안전한가? 양심은 묻는다. 옳은가? 우리 중 누가 묻겠는가. 진실인가?"
+    },
+    {
+        "id": "bootlegger",
+        "reminders": [
+            "?",
+            "?"
+        ],
+        "setup": true,
+        "name": "밀주업자",
+        "team": "loric",
+        "edition": "loric",
+        "ability": "이 스크립트에는 창작 캐릭터나 자체 규칙이 있다.",
+        "flavor": "태어날 때 아버지처럼 ‘홈브루 맥홈브루페이스’라는 이름을 받았지. 품격 있던 시대에 어울리는 점잖은 이름이야."
+    },
+    {
+        "id": "gardener",
+        "reminders": [],
+        "setup": true,
+        "name": "정원사",
+        "team": "loric",
+        "edition": "loric",
+        "ability": "스토리텔러가 모든 플레이어의 캐릭터를 직접 배정한다.",
+        "special": [
+            {
+                "name": "distribute-roles",
+                "type": "ability",
+                "time": "pregame"
+            }
+        ],
+        "flavor": "궤변이 어리석음이 되고 위선이 잔인함이 되면 정원으로 물러나라. 노년의 마지막 사랑은 꽃과 돌이다."
+    },
+    {
+        "id": "godofug",
+        "reminders": [
+            "모자"
+        ],
+        "setup": false,
+        "name": "우그의 신",
+        "team": "loric",
+        "edition": "loric",
+        "ability": "우그 모자가 1개 있다. 모자를 쓴 사람은 한 번에 한 음절씩만 말해야 하며 두 표를 행사한다. 말하기 규칙을 어기면 모자를 넘긴다.",
+        "flavor": "단순한 것에서 아름다움을 보는 내 아이들에게 복이 있나니.",
+        "special": [
+            {
+                "type": "vote",
+                "name": "multiplier",
+                "value": 2
+            },
+            {
+                "type": "reminder",
+                "name": "public"
+            }
+        ]
+    },
+    {
+        "id": "hindu",
+        "reminders": [],
+        "setup": false,
+        "name": "힌두교도",
+        "team": "loric",
+        "edition": "loric",
+        "ability": "처음으로 죽는 4명은 죽는 즉시 같은 성향의 여행자로 환생한다.",
+        "flavor": "네 사람이 죽음에 들고 네 여행자가 다시 일어서네. 네 마음은 의로움에 굳게 서고 네 사람은 다시 스러지지 않으리."
+    },
+    {
+        "id": "knaves",
+        "reminders": [],
+        "setup": false,
+        "name": "두 악당",
+        "team": "loric",
+        "edition": "loric",
+        "ability": "스토리텔러는 2명이다. 한 명은 거짓을, 한 명은 진실을 말한다. 게임당 한 번, 황혼에 서로 역할을 바꿀 수 있다.",
+        "flavor": "모든 벽은 문이다. 모든 끼니는 잔치다."
+    },
+    {
+        "id": "pope",
+        "reminders": [],
+        "setup": true,
+        "name": "교황",
+        "team": "loric",
+        "edition": "loric",
+        "ability": "같은 선한 캐릭터가 여럿 등장한다. 중복된 캐릭터가 블러핑용으로도 주어질 수 있다.",
+        "flavor": "…지극히 아름다운 이들이여.",
+        "special": [
+            {
+                "type": "selection",
+                "name": "good-duplicate"
+            },
+            {
+                "type": "selection",
+                "name": "evil-duplicate"
+            }
+        ]
+    },
+    {
+        "id": "stormcatcher",
+        "firstNightReminder": "지정한 캐릭터를 발표한다. 게임에 있으면 *폭풍의 눈*을 표시한다. 악한 플레이어를 한 명씩 깨워 해당 캐릭터 토큰을 보여 주고 표시한 사람을 가리킨다. 게임에 없으면 각각에게 *게임에 없는 캐릭터입니다*와 해당 토큰을 보여 준다.",
+        "reminders": [
+            "폭풍의 눈"
+        ],
+        "setup": false,
+        "name": "폭풍잡이",
+        "team": "loric",
+        "edition": "loric",
+        "ability": "선한 캐릭터 1개를 공개적으로 지정한다. 그 캐릭터가 게임에 있다면 처형으로만 죽을 수 있다. 단, 악한 플레이어들은 그 사람이 누구인지 알게 된다.",
+        "flavor": "새벽이면 신전의 긴 그림자가 분수로 기어온다. 황혼이면 오벨리스크가 붉은 햇살을 막아 아치 아래 더운 물을 식힌다. 모든 선이 이곳으로 모인다. 폭풍이 온다. 사과나무 사이 자갈과 초목이 가득한 이 성스러운 곳이 바로 그 눈이다."
+    },
+    {
+        "id": "tor",
+        "firstNightReminder": "하수인 정보와 악마 정보 단계를 건너뛴다.",
+        "otherNightReminder": "오늘 밤 죽은 플레이어에게 *당신은*과 본인의 캐릭터 토큰을 보여 준다. 엄지로 성향을 알려 준다.",
+        "reminders": [],
+        "setup": true,
+        "name": "토르",
+        "team": "loric",
+        "edition": "loric",
+        "ability": "플레이어들은 자신의 캐릭터와 성향을 모른다. 죽으면 두 가지를 알게 된다.",
+        "flavor": "천둥을 목소리로, 번개를 검으로 삼는 나, 영원한 파수꾼은 금단의 문에 다가오는 어리석은 자를 삼킨다. 보라, 나의 신성한 목표를! 바위투성이 대지의 배에서 딱정벌레를 몰아내고 하늘과 땅이 만나는 언덕 위에서 별의 그물로 사로잡으리라."
+    },
+    {
+        "id": "ventriloquist",
+        "reminders": [
+            "광기"
+        ],
+        "setup": false,
+        "name": "복화술사",
+        "team": "loric",
+        "edition": "loric",
+        "ability": "지명된 동안 자신이 이전에 주장했던 것과 다른 캐릭터라는 ‘광기’를 보인 플레이어는 그날 처형되어도 죽지 않을 수 있다.",
+        "flavor": "자, 여러분 모이세요! 제 친구 찰리입니다. 입이 얼마나 험한지 노새도 얼굴을 붉힐 정도죠. 그래도 걱정 마세요. 말은 전부 제가 하니까요… 정말 그럴까요?"
+    },
+    {
+        "id": "zenomancer",
+        "reminders": [
+            "목표",
+            "목표",
+            "목표"
+        ],
+        "setup": false,
+        "name": "제노맨서",
+        "team": "loric",
+        "edition": "loric",
+        "ability": "한 명 이상의 플레이어가 각자 목표를 받는다. 목표를 이룬 사람은 참된 정보 하나를 얻는다.",
+        "flavor": "우주는 명사보다 동사에 가깝다고들 하지. 그 밑엔 거북이, 또 거북이. 끝까지 거북이라네, 친구여. 저 아래 끝까지 거북이야."
+    }
+]
