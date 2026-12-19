@@ -220,6 +220,26 @@ def check_roles_file(path, canon):
         )
 
 
+# A simple ICU plural contains translatable text inside its branches.
+# Keep the variable, selectors and number signs structural. Leave nested
+# arguments or unsupported syntax to the existing strict comparison.
+PLURAL = re.compile(
+    r"\{(\w+),\s*plural,\s*((?:\w+\s*\{[^{}]*\}\s*)+)\}"
+)
+BRANCH = re.compile(r"(\w+)\s*\{([^{}]*)\}")
+
+
+def placeholders(message):
+    def structure(match):
+        branches = sorted(
+            (selector, body.count("#"))
+            for selector, body in BRANCH.findall(match[2])
+        )
+        return "{" + match[1] + ", plural, " + repr(branches) + "}"
+
+    return sorted(BRACE.findall(PLURAL.sub(structure, message)))
+
+
 def check_ui_file(path, base):
     data, problem = load_json(path)
     if problem:
@@ -234,12 +254,12 @@ def check_ui_file(path, base):
     for key, value in flat.items():
         if key not in base or not isinstance(value, str) or not isinstance(base[key], str):
             continue
-        if sorted(BRACE.findall(base[key])) != sorted(BRACE.findall(value)):
+        if placeholders(base[key]) != placeholders(value):
             error(
                 path,
                 f"'{key}' has different {{placeholders}} to English "
-                f"(en: {sorted(BRACE.findall(base[key]))}, "
-                f"here: {sorted(BRACE.findall(value))}). "
+                f"(en: {placeholders(base[key])}, "
+                f"here: {placeholders(value)}). "
                 "These are substituted at runtime and must match exactly.",
             )
 
