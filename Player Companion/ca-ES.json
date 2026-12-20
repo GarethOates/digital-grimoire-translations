@@ -130,6 +130,8 @@
         "bluffs": "Farols",
         "dead_vote": "Vot del mort",
         "dead_vote_used": "Vot del mort utilitzat",
+        "has_nominated": "Ha acusat avui",
+        "was_nominated": "Ha estat acusat avui",
         "dead_votes": "Vots dels morts",
         "edit_bluffs": "Canvia els farols",
         "end_vote": "Fi",

@@ -130,6 +130,8 @@
         "confirm": "确认",
         "dead_vote": "死亡票",
         "dead_vote_used": "死亡票已使用",
+        "has_nominated": "今天已提名",
+        "was_nominated": "今天已被提名",
         "dead_votes": "死亡票",
         "edit_bluffs": "更改伪装角色",
         "end_vote": "结束",

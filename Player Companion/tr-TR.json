@@ -130,6 +130,8 @@
         "confirm": "Onayla",
         "dead_vote": "Ölü oyu",
         "dead_vote_used": "Ölü oyu kullanıldı",
+        "has_nominated": "Bugün aday gösterdi",
+        "was_nominated": "Bugün aday gösterildi",
         "dead_votes": "Ölü oyları",
         "edit_bluffs": "Blöfleri değiştir",
         "end_vote": "Bitir",

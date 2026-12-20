@@ -130,6 +130,8 @@
         "bluffs": "Bluffs",
         "dead_vote": "Vote de mort",
         "dead_vote_used": "Vote de mort utilisé",
+        "has_nominated": "A nominé aujourd'hui",
+        "was_nominated": "A été nominé aujourd'hui",
         "dead_votes": "Votes de mort",
         "edit_bluffs": "Modifier les bluffs",
         "end_vote": "Fin",

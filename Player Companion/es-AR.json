@@ -130,6 +130,8 @@
         "bluffs": "Faroles",
         "dead_vote": "Voto de muerto",
         "dead_vote_used": "Voto de muerto usado",
+        "has_nominated": "Nominó hoy",
+        "was_nominated": "Fue nominado hoy",
         "dead_votes": "Votos de muertos",
         "edit_bluffs": "Cambiar faroles",
         "end_vote": "Fin",

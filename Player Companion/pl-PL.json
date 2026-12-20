@@ -130,6 +130,8 @@
         "bluffs": "Blefy",
         "dead_vote": "Głos zmarłego",
         "dead_vote_used": "Głos zmarłego wykorzystany",
+        "has_nominated": "Dziś nominował(a)",
+        "was_nominated": "Dziś nominowany(-a)",
         "dead_votes": "Głosy zmarłych",
         "edit_bluffs": "Zmień blefy",
         "end_vote": "Koniec",

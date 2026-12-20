@@ -130,6 +130,8 @@
         "bluffs": "Blafy",
         "dead_vote": "Hlas mrtvého",
         "dead_vote_used": "Hlas mrtvého využit",
+        "has_nominated": "Dnes nominoval(a)",
+        "was_nominated": "Dnes byl(a) nominován(a)",
         "dead_votes": "Hlasy mrtvých",
         "edit_bluffs": "Změnit blafy",
         "end_vote": "Konec",

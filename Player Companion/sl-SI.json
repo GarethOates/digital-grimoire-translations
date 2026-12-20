@@ -130,6 +130,8 @@
         "confirm": "Potrdi",
         "dead_vote": "Glas mrtvega",
         "dead_vote_used": "Glas mrtvega porabljen",
+        "has_nominated": "Danes je nominiral(a)",
+        "was_nominated": "Danes je bil(a) nominiran(a)",
         "dead_votes": "Glasovi mrtvih",
         "edit_bluffs": "Spremeni blefe",
         "end_vote": "Konec",

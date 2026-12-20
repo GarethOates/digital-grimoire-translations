@@ -127,6 +127,8 @@
         "dead_votes": "Dead votes",
         "dead_vote": "Dead vote",
         "dead_vote_used": "Dead vote used",
+        "has_nominated": "Has nominated today",
+        "was_nominated": "Was nominated today",
         "bluffs": "Bluffs",
         "add_roles": "Add {count} roles",
         "remove_roles": "Remove {count} roles",

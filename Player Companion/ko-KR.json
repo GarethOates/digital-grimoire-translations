@@ -127,6 +127,8 @@
         "dead_votes": "사망자 투표권",
         "dead_vote": "사망자 투표권",
         "dead_vote_used": "사망자 투표권 사용함",
+        "has_nominated": "오늘 지명함",
+        "was_nominated": "오늘 지명됨",
         "bluffs": "블러핑",
         "add_roles": "캐릭터 {count}개 추가",
         "remove_roles": "캐릭터 {count}개 제거",

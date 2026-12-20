@@ -130,6 +130,8 @@
         "bluffs": "Bluffs",
         "dead_vote": "Dode stem",
         "dead_vote_used": "Dode stem gebruikt",
+        "has_nominated": "Heeft vandaag genomineerd",
+        "was_nominated": "Is vandaag genomineerd",
         "dead_votes": "Dode stemmen",
         "edit_bluffs": "Bluffs wijzigen",
         "end_vote": "Einde",

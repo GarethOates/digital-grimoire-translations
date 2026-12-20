@@ -130,6 +130,8 @@
         "bluffs": "Blöffök",
         "dead_vote": "Halott szavazat",
         "dead_vote_used": "Halott szavazat felhasználva",
+        "has_nominated": "Ma már gyanúsított",
+        "was_nominated": "Ma már gyanúsították",
         "dead_votes": "Halott szavazatok",
         "edit_bluffs": "Blöffök módosítása",
         "end_vote": "Vége",

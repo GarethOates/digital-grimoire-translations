@@ -130,6 +130,8 @@
         "bluffs": "Bluffar",
         "dead_vote": "Dödsröst",
         "dead_vote_used": "Dödsröst använd",
+        "has_nominated": "Har nominerat i dag",
+        "was_nominated": "Blev nominerad i dag",
         "dead_votes": "Dödsröster",
         "edit_bluffs": "Ändra bluffar",
         "end_vote": "Avsluta",

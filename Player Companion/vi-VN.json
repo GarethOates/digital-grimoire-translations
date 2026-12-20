@@ -127,6 +127,8 @@
         "dead_votes": "Phiếu chết",
         "dead_vote": "Phiếu chết",
         "dead_vote_used": "Phiếu chết đã dùng",
+        "has_nominated": "Đã biểu quyết hôm nay",
+        "was_nominated": "Đã bị biểu quyết hôm nay",
         "bluffs": "Vai trò lừa",
         "add_roles": "Thêm {count} vai trò",
         "remove_roles": "Bỏ {count} vai trò",
