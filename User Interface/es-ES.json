@@ -405,6 +405,7 @@
             "code_label": "Código del pueblo",
             "open_on_screen": "Abre la Vista del Pueblo en una tele o una tablet de repuesto:",
             "rename": "Renombrar pueblo",
+            "name_taken": "Ese nombre ya está en uso",
             "title": "Pueblo",
             "screen_heading": "Pantalla grande"
         },

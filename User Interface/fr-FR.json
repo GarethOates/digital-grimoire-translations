@@ -338,6 +338,7 @@
             "code_label": "Code du village",
             "open_on_screen": "Ouvrez la Vue du village sur une télé ou une tablette de secours :",
             "rename": "Renommer le village",
+            "name_taken": "Ce nom est déjà pris",
             "title": "Village",
             "screen_heading": "Grand écran"
         },

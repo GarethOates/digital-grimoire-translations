@@ -405,6 +405,7 @@
             "code_label": "Codice città",
             "open_on_screen": "Apri la Vista Città su una TV o un tablet di riserva:",
             "rename": "Rinomina città",
+            "name_taken": "Questo nome è già in uso",
             "title": "Città",
             "screen_heading": "Schermo grande"
         },

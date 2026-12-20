@@ -405,6 +405,7 @@
             "code_label": "Town code",
             "open_on_screen": "Open the Town view on a TV or spare tablet:",
             "rename": "Rename town",
+            "name_taken": "That name is already taken",
             "title": "Town",
             "screen_heading": "Big screen"
         },

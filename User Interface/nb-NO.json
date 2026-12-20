@@ -338,6 +338,7 @@
             "code_label": "Bykode",
             "open_on_screen": "Åpne byvisningen på en TV eller et ekstra nettbrett:",
             "rename": "Gi nytt navn til byen",
+            "name_taken": "Det navnet er allerede i bruk",
             "title": "By",
             "screen_heading": "Stor skjerm"
         },

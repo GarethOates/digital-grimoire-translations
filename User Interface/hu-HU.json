@@ -405,6 +405,7 @@
             "code_label": "Városkód",
             "open_on_screen": "Nyisd meg a Város nézetet egy TV-n vagy tartalék táblagépen:",
             "rename": "Város átnevezése",
+            "name_taken": "Ez a név már foglalt",
             "title": "Város",
             "screen_heading": "Nagy képernyő"
         },

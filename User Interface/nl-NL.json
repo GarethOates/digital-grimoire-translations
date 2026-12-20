@@ -405,6 +405,7 @@
             "code_label": "Stadscode",
             "open_on_screen": "Open de Stadweergave op een tv of extra tablet:",
             "rename": "Stad hernoemen",
+            "name_taken": "Die naam is al in gebruik",
             "title": "Stad",
             "screen_heading": "Groot scherm"
         },

@@ -405,6 +405,7 @@
             "code_label": "Codi del poble",
             "open_on_screen": "Obriu la Vista del poble en un televisor o una tauleta de recanvi:",
             "rename": "Reanomena el poble",
+            "name_taken": "Aquest nom ja està en ús",
             "title": "Poble",
             "screen_heading": "Pantalla gran"
         },

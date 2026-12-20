@@ -405,6 +405,7 @@
             "code_label": "Kód města",
             "open_on_screen": "Otevřete Pohled města na televizi nebo náhradním tabletu:",
             "rename": "Přejmenovat město",
+            "name_taken": "Toto jméno je již obsazené",
             "title": "Město",
             "screen_heading": "Velká obrazovka"
         },

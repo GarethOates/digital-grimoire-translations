@@ -405,6 +405,7 @@
             "code_label": "Stadtcode",
             "open_on_screen": "Öffnen Sie die Stadtansicht auf einem Fernseher oder einem Ersatz-Tablet:",
             "rename": "Stadt umbenennen",
+            "name_taken": "Dieser Name ist bereits vergeben",
             "title": "Stadt",
             "screen_heading": "Großer Bildschirm"
         },

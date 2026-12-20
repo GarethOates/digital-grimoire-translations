@@ -405,6 +405,7 @@
       "code_label": "Código da cidade",
       "open_on_screen": "Abra a Visão da Cidade em uma TV ou tablet reserva:",
       "rename": "Renomear cidade",
+      "name_taken": "Esse nome já está em uso",
       "title": "Cidade",
       "screen_heading": "Tela grande"
     },
