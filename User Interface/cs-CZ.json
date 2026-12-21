@@ -520,17 +520,8 @@
     "setup": {
         "marionette_adjacency_warning": "Neplatné nastavení: Loutka musí sedět vedle Démona. Démon je nyní mezi dvěma ostatními Přisluhovači.",
         "layout_help": "Vyberte tvar zasedacího pořádku.\nToto lze později ručně upravit.",
-        "choose_script": "Vyberte si svůj skript",
+        "choose_script": "Načtěte své role",
         "players": "{count} hráčů",
-        "trouble_brewing": "Potíže Přicházejí",
-        "trouble_brewing_desc": "Původní skript. Ideální pro začátečníky, kteří se učí hru.",
-        "recommended": "Doporučeno",
-        "bad_moon_rising": "Čas Krvavého Měsíce",
-        "bad_moon_rising_desc": "Obsahuje mechaniky smrti a vzkříšení.",
-        "sects_and_violets": "Sekty a Fialky",
-        "sects_and_violets_desc": "Pokročilý skript s šílenstvím a informačním chaosem.",
-        "custom_scripts": "Vlastní skripty",
-        "custom_scripts_desc": "Vyhledejte experimentální skripty od komunity.",
         "select_random_roles": "Vybrat náhodné role",
         "shuffle_roles": "Zamíchat role",
         "travellers_to_show": "Pocestní k zobrazení",
@@ -593,7 +584,7 @@
         "add_all_reminders": "Přidat všechny připomínky",
         "show_role_details": "Zobrazit detaily role",
         "hide_role_details": "Skrýt detaily role",
-        "show_spy_view": "Zobrazit pohled Špeha",
+        "show_spy_view": "Zobrazit pohled Grimoáru",
         "lock_tokens": "Zamknout žetony",
         "unlock_tokens": "Odemknout žetony",
         "spy_put_seat_at_bottom": "Umístit místo dolů",
@@ -671,8 +662,8 @@
         "start_passing": "Zahájit předávání",
         "pass_to": "Předejte zařízení:",
         "draw_my_character": "Vylosovat svou roli",
-        "hand_back": "Vraťte zařízení Vypravěči",
-        "storyteller_unlock": "Jsem Vypravěč",
+        "hand_back": "Vraťte zařízení Hernímu mistrovi",
+        "storyteller_unlock": "Jsem Herní mistr",
         "public_offer": "Žeton {role} je v sáčku. Chcete ho?",
         "take_it": "Vzít si ho",
         "draw_another": "Vylosovat jiný",
@@ -713,7 +704,7 @@
         "edit_night_icons": "Upravit ikony pořadí v noci...",
         "seat": "Místo",
         "no_timer": "Žádný aktivní časovač",
-        "timer_hint": "Časovač se zobrazí, jakmile ho Vypravěč spustí",
+        "timer_hint": "Časovač se zobrazí, jakmile ho Herní mistr spustí",
         "timer_title": "Časovač: {mode} - {time}",
         "countdown": "Odpočet",
         "hours_short": "h",
@@ -804,7 +795,7 @@
         "skip_dead": "Přeskočit mrtvé"
     },
     "lock": {
-        "title": "Zámek pro Vypravěče",
+        "title": "Zámek pro Herního mistra",
         "description": "Pro odhalení Grimoáru je nutný 4-místný PIN. Tento PIN se používá také pro režim Hra na jednom zařízení.",
         "arm": "Začít Hru na jednom zařízení",
         "exit": "Ukončit Hru na jednom zařízení",
@@ -812,13 +803,13 @@
         "enrol_pin_confirm": "Povrďte PIN",
         "enrol_pin_mismatch": "PIN se neshoduje",
         "change_pin": "Změnit PIN",
-        "unlock_title": "Jen pro Vypravěče",
+        "unlock_title": "Jen pro Herního mistra",
         "unlock_pin_prompt": "Zadejte 4-místný PIN",
         "check_pin_prompt": "Zadejte svůj PIN, abyste ověřili, že si ho pamatujete",
         "unlock_pin_wrong": "Nesprávný PIN",
         "backspace": "Smazat",
         "unlock_throttled": "Moc pokusů. Vyčkejte {seconds} sekund.",
-        "reset_hint": "Zapomněli jste PIN? Vypněte Zámek pro Vypravěče v Nastavení."
+        "reset_hint": "Zapomněli jste PIN? Vypněte Zámek pro Herního mistra v Nastavení."
     },
     "notifications": {
         "nominated": "{player} ({role}) byl nominován",
@@ -832,17 +823,21 @@
             "player_chosen": "{player} s připomínkou {reminder} od role {role} byl v noci vybrán"
         }
     },
+    "teams": {
+        "townsfolk": "Vesničané",
+        "outsider": "Vyvrhelové",
+        "minion": "Pochopové",
+        "demon": "Zloduši",
+        "traveller": "Návštěvníci",
+        "fabled": "Pomocníci",
+        "loric": "Komparzisté"
+    },
     "splash": {
         "question": "Vedete hru, nebo v ní hrajete?",
-        "storyteller": "Vypravěč",
+        "storyteller": "Herní mistr",
         "storyteller_hint": "Připravte a veďte hru",
         "player_hint": "Připojte se k městu, podívejte se na skript a pořadí v noci",
         "town_hint": "Zobrazte Město na televizi, aby ho viděli všichni",
-        "youtube": "Sledujte na YouTube",
-        "video_setup_title": "Rychlé nastavení - Trouble Brewing",
-        "video_setup_description": "Spusťte hru Trouble Brewing pro 7 hráčů, od pojmenování hráčů až po přidání připomínek.",
-        "video_quick_actions_title": "Rychlé akce",
-        "video_quick_actions_description": "Dvojitým klepnutím na hráče ho označíte jako mrtvého a dalším klepnutím utratíte jeho hlas mrtvého.",
         "donation": "Pokud si vážíte práce, kterou jsem do tohoto nástroje vložil,",
         "donation_link": "dary",
         "donation_thanks": "jsou srdečně vítány. Děkuji."
@@ -880,8 +875,8 @@
                 "body": "Klepnutím na role je vložíte do pytlíku. Počty ukazují, co tento počet hráčů potřebuje."
             },
             "npcs": {
-                "title": "Cestovatelé, Legendy (Fabled) a Loric",
-                "body": "Přidejte Cestovatele pro hráče, kteří přijdou pozdě nebo odejdou dříve, a všechny Legendy (Fabled) nebo Loric, které tato hra používá."
+                "title": "{traveller}, {fabled} a {loric}",
+                "body": "Hráči, kteří přijdou pozdě nebo odejdou dříve: {traveller}. Přidejte také skupiny, které tato hra používá: {fabled} nebo {loric}."
             },
             "start_setup": {
                 "title": "Začít",
@@ -956,11 +951,11 @@
         "grimoire": {
             "good_player": {
                 "title": "Dobrý hráč",
-                "body": "Klepnutím na hráče otevřete jeho nabídku. Přetažením ho přesunete. Modrý obrázek tohoto hráče ukazuje, že je v týmu dobra. Během hry označuje Podivína tyrkysový okraj."
+                "body": "Klepnutím na hráče otevřete jeho nabídku. Přetažením ho přesunete. Modrý obrázek tohoto hráče ukazuje, že je v týmu dobra. Během hry označuje tyrkysový okraj hráče ze skupiny: {outsider}."
             },
             "evil_player": {
                 "title": "Zlý hráč",
-                "body": "Červený obrázek tohoto hráče ukazuje, že je v týmu zla. Během hry označuje Démona tmavě červený okraj."
+                "body": "Červený obrázek tohoto hráče ukazuje, že je v týmu zla. Během hry označuje tmavě červený okraj hráče ze skupiny: {demon}."
             },
             "seat_menu": {
                 "title": "Nabídka hráče",
@@ -979,7 +974,7 @@
             },
             "view": {
                 "title": "Zobrazit",
-                "body": "Přeuspořádat hráče (vyberte rozložení a přetáhněte hráče do pořadí), otevřete pohled Špeha, přečtěte si historii hry nebo změňte pozadí."
+                "body": "Přeuspořádat hráče (vyberte rozložení a přetáhněte hráče do pořadí), otevřete pohled Grimoáru, přečtěte si historii hry nebo změňte pozadí."
             },
             "town": {
                 "title": "Město",
@@ -1007,11 +1002,11 @@
                 "body": "Přehrávejte na pozadí vlastní hudební soubory. Přidejte také zvukové efekty a nastavte, aby se přehrály, když časovač dosáhne 1:00, 0:30 nebo 0:00."
             },
             "gr_type_icons": {
-                "body": "Podržením zobrazíte na každém žetonu písmeno označující jeho typ: Měšťan, Podivín, Přisluhovač nebo Démon."
+                "body": "Podržením zobrazíte na každém žetonu písmeno označující jeho typ: {townsfolk}, {outsider}, {minion} nebo {demon}."
             },
             "town_composition": {
                 "title": "Složení města",
-                "body": "Název skriptu, poté kolik Měšťanů, Podivínů, Přisluhovačů a Démonů by měl mít tento počet hráčů, každý svou barvou. Na menších obrazovkách je zobrazíte klepnutím na banner."
+                "body": "Název skriptu, poté kolik hráčů by mělo být v každé skupině při tomto počtu hráčů, každá svou barvou: {townsfolk}, {outsider}, {minion} a {demon}. Na menších obrazovkách je zobrazíte klepnutím na banner."
             },
             "town_state": {
                 "title": "Stav města",
@@ -1097,7 +1092,7 @@
         },
         "account": {
             "usr_stats": {
-                "body": "Váš přehled jako Vypravěče: odehrané hry, jak často který tým vyhrává a vaše nejhranější skripty a role. Hra se počítá, jakmile se dostane do Grimoáru, a vítěz se přidá, když hru ukončíte. Můžete také importovat hry, které jste vedli, z exportu z Clocktrackeru."
+                "body": "Váš přehled jako Herního mistra: odehrané hry, jak často který tým vyhrává a vaše nejhranější skripty a role. Hra se počítá, jakmile se dostane do Grimoáru, a vítěz se přidá, když hru ukončíte. Můžete také importovat hry, které jste vedli, z exportu z Clocktrackeru."
             },
             "usr_favourites": {
                 "body": "Skripty, které jste označili hvězdičkou na obrazovce nastavení. Klepnutím na skript ho načtete. Přidejte barevné štítky pro jejich třídění a klepnutím na štítek filtrujte seznam."
@@ -1139,14 +1134,14 @@
         "import_prompt": "Vedli jste hry dříve? Importujte CSV exportované z Clocktrackeru.",
         "import": "Importovat z Clocktrackeru",
         "imported": "Z Clocktrackeru bylo importováno her: {count}.",
-        "import_none": "Tento soubor neobsahuje žádné hry, které jste vedli jako Vypravěč.",
+        "import_none": "Tento soubor neobsahuje žádné hry, které jste vedli jako Herní mistr.",
         "import_failed": "Tento soubor se nepodařilo importovat. Použijte CSV přesně tak, jak ho Clocktracker exportoval."
     },
     "chat": {
         "title": "Chat",
         "placeholder": "Napište zprávu",
         "empty": "Zatím žádné zprávy",
-        "storyteller_named": "ST {name}",
+        "storyteller_named": "HM {name}",
         "global": "Společný",
         "whispers": "Šepoty",
         "whisper_read_only": "Šepoty můžete číst, ale nemůžete do nich psát."

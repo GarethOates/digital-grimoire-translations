@@ -520,17 +520,8 @@
     "setup": {
         "marionette_adjacency_warning": "Ungültiges Setup: Die Marionette muss neben dem Dämon sitzen. Der Dämon befindet sich derzeit zwischen den anderen beiden Schergen.",
         "layout_help": "Wählen Sie die Form der Sitzanordnung.\nDiese kann später manuell angepasst werden.",
-        "choose_script": "Wählen Sie Ihr Skript",
+        "choose_script": "Laden Sie Ihre Rollen",
         "players": "{count} Spieler",
-        "trouble_brewing": "Trouble Brewing",
-        "trouble_brewing_desc": "Das ursprüngliche Skript. Perfekt für Anfänger, die das Spiel lernen.",
-        "recommended": "Empfohlen",
-        "bad_moon_rising": "Bad Moon Rising",
-        "bad_moon_rising_desc": "Mit Tod- und Auferstehungsmechaniken.",
-        "sects_and_violets": "Sects and Violets",
-        "sects_and_violets_desc": "Fortgeschrittenes Skript mit Wahnsinn und Informationschaos.",
-        "custom_scripts": "Benutzerdefinierte Skripte",
-        "custom_scripts_desc": "Suchen Sie nach experimentellen Skripten aus der Community.",
         "select_random_roles": "Zufällige Rollen auswählen",
         "shuffle_roles": "Rollen mischen",
         "travellers_to_show": "Anzuzeigende Reisende",
@@ -593,7 +584,7 @@
         "add_all_reminders": "Alle Erinnerungen hinzufügen",
         "show_role_details": "Rollendetails anzeigen",
         "hide_role_details": "Rollendetails ausblenden",
-        "show_spy_view": "Spionansicht anzeigen",
+        "show_spy_view": "Grimoire-Ansicht anzeigen",
         "lock_tokens": "Token sperren",
         "unlock_tokens": "Token entsperren",
         "spy_put_seat_at_bottom": "Einen Platz nach unten setzen",
@@ -671,8 +662,8 @@
         "start_passing": "Weitergeben starten",
         "pass_to": "Gerät weitergeben an",
         "draw_my_character": "Meine Rolle ziehen",
-        "hand_back": "Gib das Gerät an den Geschichtenerzähler zurück",
-        "storyteller_unlock": "Ich bin der Geschichtenerzähler",
+        "hand_back": "Gib das Gerät an den Spielleiter zurück",
+        "storyteller_unlock": "Ich bin der Spielleiter",
         "public_offer": "Das {role}-Token ist im Beutel. Möchtest du es?",
         "take_it": "Behalten",
         "draw_another": "Anderes ziehen",
@@ -713,7 +704,7 @@
         "edit_night_icons": "Nachtordnung-Symbole bearbeiten...",
         "seat": "Platz",
         "no_timer": "Kein Timer aktiv",
-        "timer_hint": "Der Timer erscheint, sobald der Geschichtenerzähler einen startet",
+        "timer_hint": "Der Timer erscheint, sobald der Spielleiter einen startet",
         "timer_title": "Timer: {mode} - {time}",
         "countdown": "Countdown",
         "hours_short": "h",
@@ -804,7 +795,7 @@
         "skip_dead": "Tote überspringen"
     },
     "lock": {
-        "title": "Geschichtenerzähler-Sperre",
+        "title": "Spielleiter-Sperre",
         "description": "Ein 4-stelliger PIN-Code wird benötigt, bevor das Grimoire gezeigt werden kann. Dieser PIN-Code wird auch für den Pass & Play-Modus verwendet.",
         "arm": "Pass & Play starten",
         "exit": "Pass & Play beenden",
@@ -812,13 +803,13 @@
         "enrol_pin_confirm": "Bestätigen Sie Ihren PIN-Code",
         "enrol_pin_mismatch": "Die PIN-Codes stimmen nicht überein",
         "change_pin": "PIN-Code ändern",
-        "unlock_title": "Nur für den Geschichtenerzähler",
+        "unlock_title": "Nur für den Spielleiter",
         "unlock_pin_prompt": "Geben Sie Ihren 4-stelligen PIN-Code ein",
         "check_pin_prompt": "Geben Sie Ihren PIN-Code ein, um zu prüfen, ob Sie sich noch daran erinnern",
         "unlock_pin_wrong": "Falscher PIN-Code",
         "backspace": "Rücktaste",
         "unlock_throttled": "Zu viele Versuche. Versuchen Sie es in {seconds} s erneut.",
-        "reset_hint": "PIN-Code vergessen? Deaktivieren Sie die Geschichtenerzähler-Sperre in den Einstellungen."
+        "reset_hint": "PIN-Code vergessen? Deaktivieren Sie die Spielleiter-Sperre in den Einstellungen."
     },
     "notifications": {
         "nominated": "{player} der {role} wurde nominiert",
@@ -832,17 +823,21 @@
             "player_chosen": "{player} mit {reminder} von {role} wurde in der Nacht gewählt"
         }
     },
+    "teams": {
+        "townsfolk": "Dorfbewohner",
+        "outsider": "Ausgestoßene",
+        "minion": "Gefolgsleute",
+        "demon": "Bösewichte",
+        "traveller": "Besucher",
+        "fabled": "Helfer",
+        "loric": "Statisten"
+    },
     "splash": {
         "question": "Leiten Sie das Spiel, oder spielen Sie mit?",
-        "storyteller": "Geschichtenerzähler",
+        "storyteller": "Spielleiter",
         "storyteller_hint": "Spiel einrichten und leiten",
         "player_hint": "Einer Stadt beitreten, das Skript lesen und die Nachtreihenfolge sehen",
         "town_hint": "Die Stadt auf einem Fernseher für alle sichtbar anzeigen",
-        "youtube": "Auf YouTube ansehen",
-        "video_setup_title": "Schnelleinrichtung - Trouble Brewing",
-        "video_setup_description": "Starten Sie ein Spiel Trouble Brewing mit 7 Spielern, vom Benennen der Spieler bis zum Hinzufügen von Erinnerungen.",
-        "video_quick_actions_title": "Schnellaktionen",
-        "video_quick_actions_description": "Tippen Sie doppelt auf einen Spieler, um ihn als tot zu markieren, und erneut, um seine Geisterstimme zu nutzen.",
         "donation": "Wenn Sie die Arbeit schätzen, die ich in dieses Tool gesteckt habe,",
         "donation_link": "Spenden",
         "donation_thanks": "sind sehr willkommen. Vielen Dank."
@@ -880,8 +875,8 @@
                 "body": "Tippe auf Rollen, um sie in den Beutel zu legen. Die Zähler zeigen, was diese Spielerzahl braucht."
             },
             "npcs": {
-                "title": "Reisende, Legenden und Loric",
-                "body": "Füge Reisende für Spieler hinzu, die später kommen oder früher gehen, sowie alle Legenden oder Loric, die dieses Spiel verwendet."
+                "title": "{traveller}, {fabled} und {loric}",
+                "body": "Füge Spieler hinzu, die später kommen oder früher gehen (Gruppe: {traveller}), sowie alles, was dieses Spiel aus den Gruppen {fabled} oder {loric} verwendet."
             },
             "start_setup": {
                 "title": "Start",
@@ -956,11 +951,11 @@
         "grimoire": {
             "good_player": {
                 "title": "Ein guter Spieler",
-                "body": "Tippe auf einen Spieler, um sein Menü zu öffnen. Ziehe, um ihn zu bewegen. Das blaue Artwork zeigt, dass er zum guten Team gehört. Während des Spiels markiert ein türkiser Rand einen Außenseiter."
+                "body": "Tippe auf einen Spieler, um sein Menü zu öffnen. Ziehe, um ihn zu bewegen. Das blaue Artwork zeigt, dass er zum guten Team gehört. Während des Spiels markiert ein türkiser Rand eine Rolle aus der Gruppe: {outsider}."
             },
             "evil_player": {
                 "title": "Ein böser Spieler",
-                "body": "Das rote Artwork zeigt, dass er zum bösen Team gehört. Während des Spiels markiert ein dunkelroter Rand den Dämon."
+                "body": "Das rote Artwork zeigt, dass er zum bösen Team gehört. Während des Spiels markiert ein dunkelroter Rand eine Rolle aus der Gruppe: {demon}."
             },
             "seat_menu": {
                 "title": "Spielermenü",
@@ -979,7 +974,7 @@
             },
             "view": {
                 "title": "Ansicht",
-                "body": "Ordne die Spieler neu an (wähle ein Layout und ziehe die Spieler in die richtige Reihenfolge), öffne die Spionansicht, lies den Spielverlauf oder ändere den Hintergrund."
+                "body": "Ordne die Spieler neu an (wähle ein Layout und ziehe die Spieler in die richtige Reihenfolge), öffne die Grimoire-Ansicht, lies den Spielverlauf oder ändere den Hintergrund."
             },
             "town": {
                 "title": "Stadt",
@@ -1007,11 +1002,11 @@
                 "body": "Spiele deine eigenen Musikdateien im Hintergrund ab. Füge auch Soundeffekte hinzu und lasse sie abspielen, wenn der Timer 1:00, 0:30 oder 0:00 erreicht."
             },
             "gr_type_icons": {
-                "body": "Halte dies gedrückt, um auf jedem Token einen Buchstaben für seinen Typ anzuzeigen: Bürger, Außenseiter, Scherge oder Dämon."
+                "body": "Halte dies gedrückt, um auf jedem Token einen Buchstaben für seinen Typ anzuzeigen: {townsfolk}, {outsider}, {minion} oder {demon}."
             },
             "town_composition": {
                 "title": "Stadtzusammensetzung",
-                "body": "Der Name des Skripts, dann wie viele Bürger, Außenseiter, Schergen und Dämonen diese Spielerzahl haben sollte, jeweils in eigener Farbe. Auf kleineren Bildschirmen tippe auf das Banner, um sie zu sehen."
+                "body": "Der Name des Skripts, dann, wie viele Rollen jeder Gruppe diese Spielerzahl haben sollte, jeweils in eigener Farbe: {townsfolk}, {outsider}, {minion} und {demon}. Auf kleineren Bildschirmen tippe auf das Banner, um sie zu sehen."
             },
             "town_state": {
                 "title": "Stadtstatus",
@@ -1097,7 +1092,7 @@
         },
         "account": {
             "usr_stats": {
-                "body": "Deine Bilanz als Geschichtenerzähler: geleitete Spiele, wie oft jedes Team gewinnt und deine meistgespielten Skripte und Rollen. Spiele zählen, sobald sie dein Grimoire erreichen, und der Gewinner wird hinzugefügt, wenn du das Spiel beendest. Du kannst auch die Spiele importieren, die du geleitet hast, aus einem Clocktracker-Export."
+                "body": "Deine Bilanz als Spielleiter: geleitete Spiele, wie oft jedes Team gewinnt und deine meistgespielten Skripte und Rollen. Spiele zählen, sobald sie dein Grimoire erreichen, und der Gewinner wird hinzugefügt, wenn du das Spiel beendest. Du kannst auch die Spiele importieren, die du geleitet hast, aus einem Clocktracker-Export."
             },
             "usr_favourites": {
                 "body": "Skripte, die du auf dem Setup-Bildschirm mit einem Stern markiert hast. Tippe auf eines, um es zu laden. Füge farbige Tags hinzu, um sie zu sortieren, und tippe dann auf einen Tag, um die Liste zu filtern."
@@ -1139,14 +1134,14 @@
         "import_prompt": "Schon früher Spiele geleitet? Importiere die CSV-Datei, die du aus Clocktracker exportiert hast.",
         "import": "Aus Clocktracker importieren",
         "imported": "{count} Spiele aus Clocktracker importiert.",
-        "import_none": "Diese Datei enthält keine Spiele, die du als Geschichtenerzähler geleitet hast.",
+        "import_none": "Diese Datei enthält keine Spiele, die du als Spielleiter geleitet hast.",
         "import_failed": "Diese Datei konnte nicht importiert werden. Verwende die CSV-Datei genau so, wie Clocktracker sie exportiert hat."
     },
     "chat": {
         "title": "Chat",
         "placeholder": "Nachricht schreiben",
         "empty": "Noch keine Nachrichten",
-        "storyteller_named": "ST {name}",
+        "storyteller_named": "SL {name}",
         "global": "Global",
         "whispers": "Geflüster",
         "whisper_read_only": "Du kannst Geflüster lesen, aber nicht darin schreiben."

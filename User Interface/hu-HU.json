@@ -520,17 +520,8 @@
     "setup": {
         "marionette_adjacency_warning": "Érvénytelen előkészítés: a Marionettnek a Démon mellett kell ülnie. A Démon jelenleg a másik két Csatlós között van.",
         "layout_help": "Válaszd ki az ülésrend formáját.\nEz később manuálisan állítható.",
-        "choose_script": "Válassz szkriptet",
+        "choose_script": "Töltsd be a karaktereidet",
         "players": "{count} játékos",
-        "trouble_brewing": "Gyülekező fellegek",
-        "trouble_brewing_desc": "Az eredeti szkript. Tökéletes kezdőknek, akik most tanulják a játékot.",
-        "recommended": "Ajánlott",
-        "bad_moon_rising": "Rossz hold kelt föl",
-        "bad_moon_rising_desc": "Sok halál és feltámadás van benne.",
-        "sects_and_violets": "Bűbáj és téboly",
-        "sects_and_violets_desc": "Összetett szkript Rögeszmével és információs káosszal.",
-        "custom_scripts": "Egyedi szkriptek",
-        "custom_scripts_desc": "Keress a közösség által készített szkriptek között.",
         "select_random_roles": "Sorsolj karaktereket",
         "shuffle_roles": "Karakterek összekeverése",
         "travellers_to_show": "Utazók megjelenítése",
@@ -593,7 +584,7 @@
         "add_all_reminders": "Add hozzá az összes emlékeztetőt",
         "show_role_details": "Mutasd a karaktereket",
         "hide_role_details": "Rejtsd el a karaktereket",
-        "show_spy_view": "Mutasd a Kém nézetet",
+        "show_spy_view": "Grimoár nézet megjelenítése",
         "lock_tokens": "Tokenek zárolása",
         "unlock_tokens": "Tokenek feloldása",
         "spy_put_seat_at_bottom": "Egy hely legyen alul",
@@ -671,8 +662,8 @@
         "start_passing": "Továbbadás indítása",
         "pass_to": "Az eszköz továbbadása:",
         "draw_my_character": "Karakterem kihúzása",
-        "hand_back": "Add vissza az eszközt a mesélőnek",
-        "storyteller_unlock": "Én vagyok a mesélő",
+        "hand_back": "Add vissza az eszközt a játékmesternek",
+        "storyteller_unlock": "Én vagyok a játékmester",
         "public_offer": "A(z) {role} token a zsákban van. Kéred?",
         "take_it": "Elfogadom",
         "draw_another": "Húzok másikat",
@@ -713,7 +704,7 @@
         "edit_night_icons": "Éjszakai ikonok testreszabása...",
         "seat": "Szék",
         "no_timer": "Nincs aktív időzítő",
-        "timer_hint": "Az időzítő akkor jelenik meg, amikor a mesélő elindít egyet",
+        "timer_hint": "Az időzítő akkor jelenik meg, amikor a játékmester elindít egyet",
         "timer_title": "Időzítő: {mode} - {time}",
         "countdown": "Visszaszámlálás",
         "hours_short": "ó",
@@ -804,7 +795,7 @@
         "skip_dead": "Halottak kihagyása"
     },
     "lock": {
-        "title": "Mesélői zárolás",
+        "title": "Játékmesteri zárolás",
         "description": "Egy 4 jegyű PIN-kód szükséges ahhoz, hogy a Grimoár felfedhető legyen. Ez a PIN-kód a Pass & Play módhoz is használatos.",
         "arm": "Pass & Play indítása",
         "exit": "Kilépés a Pass & Play módból",
@@ -812,13 +803,13 @@
         "enrol_pin_confirm": "Erősítsd meg a PIN-kódodat",
         "enrol_pin_mismatch": "A PIN-kódok nem egyeznek",
         "change_pin": "PIN-kód módosítása",
-        "unlock_title": "Csak a mesélőnek",
+        "unlock_title": "Csak a játékmesternek",
         "unlock_pin_prompt": "Add meg a 4 jegyű PIN-kódodat",
         "check_pin_prompt": "Add meg a PIN-kódodat, hogy ellenőrizd, emlékszel-e rá",
         "unlock_pin_wrong": "Hibás PIN-kód",
         "backspace": "Visszatörlés",
         "unlock_throttled": "Túl sok próbálkozás. Próbáld újra {seconds} másodperc múlva.",
-        "reset_hint": "Elfelejtetted a PIN-kódodat? Kapcsold ki a Mesélői zárolást a Beállításokban."
+        "reset_hint": "Elfelejtetted a PIN-kódodat? Kapcsold ki a Játékmesteri zárolást a Beállításokban."
     },
     "notifications": {
         "nominated": "{player} ({role}) meg lett gyanúsítva",
@@ -832,17 +823,21 @@
             "player_chosen": "{player}, akinél a(z) {role} \"{reminder}\" emlékeztetője van, ki lett választva éjszaka"
         }
     },
+    "teams": {
+        "townsfolk": "Lakosok",
+        "outsider": "Számkivetettek",
+        "minion": "Cinkosok",
+        "demon": "Gonoszok",
+        "traveller": "Látogatók",
+        "fabled": "Segítők",
+        "loric": "Statiszták"
+    },
     "splash": {
         "question": "Te vezeted a játékot, vagy játszol benne?",
-        "storyteller": "Mesélő",
+        "storyteller": "Játékmester",
         "storyteller_hint": "Állítsd be és vezesd a játékot",
         "player_hint": "Csatlakozz egy városhoz, nézd meg a szkriptet és az éjszakai sorrendet",
         "town_hint": "Jelenítsd meg a Várost egy TV-n, hogy mindenki lássa",
-        "youtube": "Nézd meg a YouTube-on",
-        "video_setup_title": "Gyors beállítás - Trouble Brewing",
-        "video_setup_description": "Indíts el egy 7 fős Trouble Brewing játékot, a játékosok elnevezésétől az emlékeztetők hozzáadásáig.",
-        "video_quick_actions_title": "Gyorsműveletek",
-        "video_quick_actions_description": "Koppints duplán egy játékosra, hogy halottnak jelöld, majd még egyszer, hogy felhasználja a szellemszavazatát.",
         "donation": "Ha értékeled a munkát, amit ebbe az eszközbe fektettem, az",
         "donation_link": "adományokat",
         "donation_thanks": "szívesen fogadom. Köszönöm."
@@ -880,8 +875,8 @@
                 "body": "Koppints a karakterekre, hogy a zsákba tedd őket. A számlálók mutatják, mire van szüksége ennek a játékosszámnak."
             },
             "npcs": {
-                "title": "Utazók, Meseszövők és Loric",
-                "body": "Adj hozzá Utazókat a későn érkező vagy korán távozó játékosoknak, valamint a játékban használt Meseszövőket vagy Loricot."
+                "title": "{traveller}, {fabled} és {loric}",
+                "body": "Add hozzá őket a későn érkező vagy korán távozó játékosoknak: {traveller}. Add hozzá azt is, amit a játék használ: {fabled}, {loric}."
             },
             "start_setup": {
                 "title": "Indítás",
@@ -956,11 +951,11 @@
         "grimoire": {
             "good_player": {
                 "title": "Egy jó játékos",
-                "body": "Koppints egy játékosra a menüjének megnyitásához. Húzással mozgathatod. Ennek a kék grafikája mutatja, hogy a jó csapatban van. A játék során türkizkék szegély jelöli a Kívülállót."
+                "body": "Koppints egy játékosra a menüjének megnyitásához. Húzással mozgathatod. Ennek a kék grafikája mutatja, hogy a jó csapatban van. A játék során türkizkék szegély jelöli ennek a csoportnak egy tagját: {outsider}."
             },
             "evil_player": {
                 "title": "Egy gonosz játékos",
-                "body": "Ennek a piros grafikája mutatja, hogy a gonosz csapatban van. A játék során sötétvörös szegély jelöli a Démont."
+                "body": "Ennek a piros grafikája mutatja, hogy a gonosz csapatban van. A játék során sötétvörös szegély jelöli ennek a csoportnak egy tagját: {demon}."
             },
             "seat_menu": {
                 "title": "Játékosmenü",
@@ -979,7 +974,7 @@
             },
             "view": {
                 "title": "Nézet",
-                "body": "Rendezd át a játékosokat (válassz elrendezést, és húzd sorrendbe a játékosokat), nyisd meg a Kém nézetet, olvasd el a játéktörténetet, vagy változtasd meg a hátteret."
+                "body": "Rendezd át a játékosokat (válassz elrendezést, és húzd sorrendbe a játékosokat), nyisd meg a Grimoár nézetet, olvasd el a játéktörténetet, vagy változtasd meg a hátteret."
             },
             "town": {
                 "title": "Város",
@@ -1007,11 +1002,11 @@
                 "body": "Játszd le saját zenefájljaidat a háttérben. Adj hozzá hangeffekteket is, és állítsd be, hogy az időzítő 1:00, 0:30 vagy 0:00 elérésekor szólaljanak meg."
             },
             "gr_type_icons": {
-                "body": "Tartsd nyomva, hogy minden jelölőn megjelenjen a típusát jelölő betű: Városlakó, Kívülálló, Csatlós vagy Démon."
+                "body": "Tartsd nyomva, hogy minden jelölőn megjelenjen a típusát jelölő betű: {townsfolk}, {outsider}, {minion} vagy {demon}."
             },
             "town_composition": {
                 "title": "A város összetétele",
-                "body": "A szkript neve, majd hogy ennyi játékosnál hány Városlakó, Kívülálló, Csatlós és Démon legyen, mindegyik a saját színében. Kisebb képernyőkön koppints a szalagra a megtekintésükhöz."
+                "body": "A szkript neve, majd hogy ennyi játékosnál hány játékos legyen az egyes csoportokban, mindegyik a saját színében: {townsfolk}, {outsider}, {minion}, {demon}. Kisebb képernyőkön koppints a szalagra a megtekintésükhöz."
             },
             "town_state": {
                 "title": "A város állapota",
@@ -1097,7 +1092,7 @@
         },
         "account": {
             "usr_stats": {
-                "body": "A mesélői eredményeid: lejátszott játékok, hogy az egyes csapatok milyen gyakran nyernek, valamint a legtöbbet játszott szkriptjeid és karaktereid. A játék akkor számít, ha eléri a Grimoárt, a győztes pedig a játék befejezésekor kerül hozzá. A korábban vezetett játékaidat egy Clocktracker-exportból is importálhatod."
+                "body": "A játékmesteri eredményeid: lejátszott játékok, hogy az egyes csapatok milyen gyakran nyernek, valamint a legtöbbet játszott szkriptjeid és karaktereid. A játék akkor számít, ha eléri a Grimoárt, a győztes pedig a játék befejezésekor kerül hozzá. A korábban vezetett játékaidat egy Clocktracker-exportból is importálhatod."
             },
             "usr_favourites": {
                 "body": "A beállítási képernyőn csillagozott szkriptek. Koppints egyre a betöltéséhez. Adj hozzá színes címkéket a rendezésükhöz, majd koppints egy címkére a lista szűréséhez."
@@ -1139,14 +1134,14 @@
         "import_prompt": "Vezettél már játékokat? Importáld a Clocktrackerből exportált CSV-t.",
         "import": "Importálás a Clocktrackerből",
         "imported": "{count} játék importálva a Clocktrackerből.",
-        "import_none": "Ebben a fájlban nincs olyan játék, amelyet mesélőként vezettél.",
+        "import_none": "Ebben a fájlban nincs olyan játék, amelyet játékmesterként vezettél.",
         "import_failed": "Nem sikerült importálni a fájlt. A CSV-t pontosan úgy használd, ahogy a Clocktracker exportálta."
     },
     "chat": {
         "title": "Csevegés",
         "placeholder": "Írj egy üzenetet",
         "empty": "Még nincsenek üzenetek",
-        "storyteller_named": "ST {name}",
+        "storyteller_named": "JM {name}",
         "global": "Közös",
         "whispers": "Súgások",
         "whisper_read_only": "Elolvashatod a súgásokat, de nem írhatsz beléjük."

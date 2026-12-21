@@ -9,8 +9,7 @@
             "Know"
         ],
         "setup": false,
-        "ability": "You start knowing 1 good player.",
-        "flavor": "How DARE you accuse Her Ladyship of wrongdoing? I’ve known her my entire life! All nine years!"
+        "ability": "You start knowing 1 good player."
     },
     {
         "id": "knight",
@@ -23,8 +22,7 @@
             "Know"
         ],
         "setup": false,
-        "ability": "You start knowing 2 players that are not the Demon.",
-        "flavor": "When a man lies, he murders some part of the world."
+        "ability": "You start knowing 2 players that are not the Demon."
     },
     {
         "id": "chef",
@@ -34,8 +32,7 @@
         "firstNightReminder": "Give a finger signal.",
         "reminders": [],
         "setup": false,
-        "ability": "You start knowing how many pairs of evil players there are.",
-        "flavor": "This evening's reservations seem odd. Never before has Mrs. Mayweather kept company with that scamp from Hudson Lane. Yet, tonight, they have a table for two. Strange."
+        "ability": "You start knowing how many pairs of evil players there are."
     },
     {
         "id": "noble",
@@ -49,8 +46,7 @@
             "Know"
         ],
         "setup": false,
-        "ability": "You start knowing 3 players, 1 and only 1 of which is evil.",
-        "flavor": "Sarcasm is indeed the lowest form of wit. But speaking in response to your criticism, Sir, it is, nevertheless, a form of wit."
+        "ability": "You start knowing 3 players, 1 and only 1 of which is evil."
     },
     {
         "id": "investigator",
@@ -63,8 +59,7 @@
             "Wrong"
         ],
         "setup": false,
-        "ability": "You start knowing that 1 of 2 players is a particular Minion.",
-        "flavor": "It is a fine night for a stroll, wouldn't you say, Mister Morozov? Or should I say... BARON Morozov?"
+        "ability": "You start knowing that 1 of 2 players is a particular Minion."
     },
     {
         "id": "washerwoman",
@@ -77,8 +72,7 @@
             "Wrong"
         ],
         "setup": false,
-        "ability": "You start knowing that 1 of 2 players is a particular Townsfolk.",
-        "flavor": "Bloodstains on a dinner jacket? No, this is cooking sherry. How careless."
+        "ability": "You start knowing that 1 of 2 players is a particular Townsfolk."
     },
     {
         "id": "clockmaker",
@@ -88,8 +82,7 @@
         "firstNightReminder": "Give a finger signal.",
         "reminders": [],
         "setup": false,
-        "ability": "You start knowing how many steps from the Demon to its nearest Minion.",
-        "flavor": "Do not disturb me. The tick must continue, for the circle is a symbol of life and contains all things - all answers - in its divine machinery. I must work."
+        "ability": "You start knowing how many steps from the Demon to its nearest Minion."
     },
     {
         "id": "grandmother",
@@ -103,8 +96,7 @@
             "Dead"
         ],
         "setup": false,
-        "ability": "You start knowing a good player & their character. If the Demon kills them, you die too.",
-        "flavor": "Take a jacket if you go outside, dearie. And your thermos. And your scarf. I have a weak heart, you know. Whatever would I do if you caught cold...or worse?"
+        "ability": "You start knowing a good player & their character. If the Demon kills them, you die too."
     },
     {
         "id": "librarian",
@@ -117,8 +109,7 @@
             "Wrong"
         ],
         "setup": false,
-        "ability": "You start knowing that 1 of 2 players is a particular Outsider. (Or that zero are in play.)",
-        "flavor": "Certainly madam, under normal circumstances, you may borrow the Codex Malificarium from the library vaults. However, you do not seem to be a member."
+        "ability": "You start knowing that 1 of 2 players is a particular Outsider. (Or that zero are in play.)"
     },
     {
         "id": "shugenja",
@@ -128,8 +119,7 @@
         "firstNightReminder": "Point clockwise or anticlockwise.",
         "reminders": [],
         "setup": false,
-        "ability": "You start knowing if your closest evil player is clockwise or anti-clockwise. If equidistant, this info is arbitrary.",
-        "flavor": "これは夢。それも夢。すべ て夢です。"
+        "ability": "You start knowing if your closest evil player is clockwise or anti-clockwise. If equidistant, this info is arbitrary."
     },
     {
         "id": "pixie",
@@ -142,8 +132,7 @@
             "Has Ability"
         ],
         "setup": false,
-        "ability": "You start knowing 1 in-play Townsfolk. If you were mad that you were this character, you gain their ability when they die.",
-        "flavor": "Round and round the garden, go. Little girls run to and fro. Little boys climb up the tree. Which of these should Pixie be? Ladies smile and go to town.  Lords with axe chop forest down. What’s yours is mine. What’s mine, divine. Silly little Pixie, me."
+        "ability": "You start knowing 1 in-play Townsfolk. If you were mad that you were this character, you gain their ability when they die."
     },
     {
         "id": "bountyhunter",
@@ -156,8 +145,7 @@
             "Know"
         ],
         "setup": true,
-        "ability": "You start knowing 1 evil player. If the player you know dies, you learn another evil player tonight. [1 Townsfolk is evil]",
-        "flavor": "Alone, I walk these streets, paved with the sick stench of corruption. Its thickness worms its way into my nostrils, unbidden, burning with revulsion. And anticipation. The illness of this wretched place grows each night. And I... I am the cure."
+        "ability": "You start knowing 1 evil player. If the player you know dies, you learn another evil player tonight. [1 Townsfolk is evil]"
     },
     {
         "id": "empath",
@@ -168,8 +156,7 @@
         "otherNightReminder": "Give a finger signal.",
         "reminders": [],
         "setup": false,
-        "ability": "Each night, you learn how many of your 2 alive neighbors are evil.",
-        "flavor": "My skin prickles. Something is not right here. I can feel it."
+        "ability": "Each night, you learn how many of your 2 alive neighbors are evil."
     },
     {
         "id": "highpriestess",
@@ -180,8 +167,7 @@
         "otherNightReminder": "Point to a player.",
         "reminders": [],
         "setup": false,
-        "ability": "Each night, learn which player the Storyteller believes you should talk to most.",
-        "flavor": "There is life behind the personality that uses personalities as masks. There are times when life puts off the mask and deep answers to deep."
+        "ability": "Each night, learn which player the Storyteller believes you should talk to most."
     },
     {
         "id": "sailor",
@@ -194,8 +180,7 @@
             "Drunk"
         ],
         "setup": false,
-        "ability": "Each night, choose an alive player: either you or they are drunk until dusk. You can't die.",
-        "flavor": "I'll drink any one of yer under the table! You! The chatterbox! Reckon you can take me? No? Howza 'bout you, Grandma? You ever tried Old McKillys Extra Spiced Rum before? Guaranteed to put hairs on yer chest! Step aboard, aye!"
+        "ability": "Each night, choose an alive player: either you or they are drunk until dusk. You can't die."
     },
     {
         "id": "balloonist",
@@ -208,8 +193,7 @@
             "Know"
         ],
         "setup": true,
-        "ability": "Each night, you learn a player of a different character type than last night. [+0 or +1 Outsider]",
-        "flavor": "More heat! Higher! Higher! Più alto! Ahhh... it is so beautiful from up here, don't you agree? Can you see the children fishing by the river, under the willow? Can you see the  glint of the sun on the circus tent-poles? What's this? An old man, alone, passed out in the vineyard? Less heat! Lower! Lower! Vai più in basso!"
+        "ability": "Each night, you learn a player of a different character type than last night. [+0 or +1 Outsider]"
     },
     {
         "id": "general",
@@ -220,8 +204,7 @@
         "otherNightReminder": "Give a thumb signal.",
         "reminders": [],
         "setup": false,
-        "ability": "Each night, you learn which alignment the Storyteller believes is winning: good, evil, or neither.",
-        "flavor": "I don’t have time for quotes."
+        "ability": "Each night, you learn which alignment the Storyteller believes is winning: good, evil, or neither."
     },
     {
         "id": "preacher",
@@ -236,8 +219,7 @@
             "No Ability"
         ],
         "setup": false,
-        "ability": "Each night, choose a player: a Minion, if chosen, learns this. All chosen Minions have no ability.",
-        "flavor": "It is better to be rich and healthy than poor and sick."
+        "ability": "Each night, choose a player: a Minion, if chosen, learns this. All chosen Minions have no ability."
     },
     {
         "id": "chambermaid",
@@ -248,8 +230,7 @@
         "otherNightReminder": "The Chambermaid chooses 2 living players. Give a finger signal.",
         "reminders": [],
         "setup": false,
-        "ability": "Each night, choose 2 alive players (not yourself): you learn how many woke tonight due to their ability.",
-        "flavor": "I aint seen nothin' untoward, Milady. Begging your pardon, but if I did see somethin', it certainly weren't the master o' the house sneaking into the professor's laboratory 'round eleven o'clock and mixing up fancy potions, just like you said, Miss."
+        "ability": "Each night, choose 2 alive players (not yourself): you learn how many woke tonight due to their ability."
     },
     {
         "id": "villageidiot",
@@ -268,8 +249,7 @@
                 "type": "selection",
                 "name": "bag-duplicate"
             }
-        ],
-        "flavor": "Roses are blue, and violets are red, Please reverse what I just said."
+        ]
     },
     {
         "id": "snakecharmer",
@@ -282,8 +262,7 @@
             "Poisoned"
         ],
         "setup": false,
-        "ability": "Each night, choose an alive player: a chosen Demon swaps characters & alignments with you & is then poisoned.",
-        "flavor": "Effendi... I am but a humble man, but my pipe is golden and a single tune will tame the wildest djinn, Inshallah. They say that greed hangs more men than rope. But not I, Effendi... not I."
+        "ability": "Each night, choose an alive player: a chosen Demon swaps characters & alignments with you & is then poisoned."
     },
     {
         "id": "mathematician",
@@ -300,8 +279,7 @@
             "Abnormal"
         ],
         "setup": false,
-        "ability": "Each night, you learn how many players’ abilities worked abnormally (since dawn) due to another character's ability.",
-        "flavor": "Any consistent formal system x, within which a certain amount of elementary arithmetic can be carried out is incomplete; that is, there are statements of the language of x which can neither be proved nor disproved in x. Ergo, you are drunk."
+        "ability": "Each night, you learn how many players’ abilities worked abnormally (since dawn) due to another character's ability."
     },
     {
         "id": "king",
@@ -312,8 +290,7 @@
         "otherNightReminder": "If the dead equal or outnumber the living, show the character token of a living player.",
         "reminders": [],
         "setup": false,
-        "ability": "Each night, if the dead equal or outnumber the living, you learn 1 alive character. The Demon knows you are the King.",
-        "flavor": "Betwixt the unknown strains of mortal strife / And morbid night, sweet with mystery and woe / Lies unfettered joys of fate’s long and colored life / Who’s garden blooms with each painted Face to Show."
+        "ability": "Each night, if the dead equal or outnumber the living, you learn 1 alive character. The Demon knows you are the King."
     },
     {
         "id": "dreamer",
@@ -324,8 +301,7 @@
         "otherNightReminder": "The Dreamer points to a player. Show 1 good & 1 evil character token, 1 of which is their character.",
         "reminders": [],
         "setup": false,
-        "ability": "Each night, choose a player (not yourself or Travellers): you learn 1 good & 1 evil character, 1 of which is correct.",
-        "flavor": "I remember the Clockmaker. The sky was red and it was raining fractal triangles. There was a smell of violets and a bubbling sound. A woman with glowing eyes and a scraggly beard was hissing at the sky. Then, I awoke."
+        "ability": "Each night, choose a player (not yourself or Travellers): you learn 1 good & 1 evil character, 1 of which is correct."
     },
     {
         "id": "fortuneteller",
@@ -338,8 +314,7 @@
             "Red Herring"
         ],
         "setup": false,
-        "ability": "Each night, choose 2 players: you learn if either is a Demon. There is a good player that registers as a Demon to you.",
-        "flavor": "I sense great evil in your soul! But... that could just be your perfume. I am allergic to Elderberry."
+        "ability": "Each night, choose 2 players: you learn if either is a Demon. There is a good player that registers as a Demon to you."
     },
     {
         "id": "cultleader",
@@ -350,8 +325,7 @@
         "otherNightReminder": "The Cult Leader might change alignment. If so, show the *YOU ARE* info token & give a thumb signal.",
         "reminders": [],
         "setup": false,
-        "ability": "Each night, you become the alignment of an alive neighbor. If all good players choose to join your cult, your team wins.",
-        "flavor": "Thinking themselves wise, they became fools."
+        "ability": "Each night, you become the alignment of an alive neighbor. If all good players choose to join your cult, your team wins."
     },
     {
         "id": "flowergirl",
@@ -364,8 +338,7 @@
             "Demon Not Voted"
         ],
         "setup": false,
-        "ability": "Each night*, you learn if a Demon voted today.",
-        "flavor": "Yesterday's violets have withered and died, but today my poppies bloom."
+        "ability": "Each night*, you learn if a Demon voted today."
     },
     {
         "id": "towncrier",
@@ -378,8 +351,7 @@
             "Minion Nominated"
         ],
         "setup": false,
-        "ability": "Each night*, you learn if a Minion nominated today.",
-        "flavor": "Hear ye! Hear ye! Witchcraft in the labyrinth! Genius savant reveals all! Town in danger! Hear Ye!"
+        "ability": "Each night*, you learn if a Minion nominated today."
     },
     {
         "id": "oracle",
@@ -389,8 +361,7 @@
         "otherNightReminder": "Give a finger signal.",
         "reminders": [],
         "setup": false,
-        "ability": "Each night*, you learn how many dead players are evil.",
-        "flavor": "Only the chosen may gaze beyond the veil. The dead are restless, and they point in silence toward the icy north."
+        "ability": "Each night*, you learn how many dead players are evil."
     },
     {
         "id": "undertaker",
@@ -402,8 +373,7 @@
             "Died Today"
         ],
         "setup": false,
-        "ability": "Each night*, you learn which character died by execution today.",
-        "flavor": "Hmmm....what have we here? The left boot is worn down to the heel, with flint shavings under the tongue. This is the garb of a Military man."
+        "ability": "Each night*, you learn which character died by execution today."
     },
     {
         "id": "innkeeper",
@@ -417,8 +387,7 @@
             "Drunk"
         ],
         "setup": false,
-        "ability": "Each night*, choose 2 players: they can't die tonight, but 1 is drunk until dusk.",
-        "flavor": "Come inside, fair traveller, and rest your weary bones. Drink and be merry, for the legions of the Dark One shall not harass thee tonight."
+        "ability": "Each night*, choose 2 players: they can't die tonight, but 1 is drunk until dusk."
     },
     {
         "id": "monk",
@@ -430,8 +399,7 @@
             "Safe"
         ],
         "setup": false,
-        "ability": "Each night*, choose a player (not yourself): they are safe from the Demon tonight.",
-        "flavor": "'Tis an ill and deathly wind that blows tonight. Come, my brother, take shelter in the abbey while the storm rages. By my word, or by my life, you will be safe."
+        "ability": "Each night*, choose a player (not yourself): they are safe from the Demon tonight."
     },
     {
         "id": "gambler",
@@ -443,8 +411,7 @@
             "Dead"
         ],
         "setup": false,
-        "ability": "Each night*, choose a player & guess their character: if you guess wrong, you die.",
-        "flavor": "Heads, I win. Tails, you lose."
+        "ability": "Each night*, choose a player & guess their character: if you guess wrong, you die."
     },
     {
         "id": "acrobat",
@@ -457,8 +424,7 @@
             "Chosen"
         ],
         "setup": false,
-        "ability": "Each night*, choose a player: if they are or become drunk or poisoned tonight, you die.",
-        "flavor": "Ladies and gentlemen, hold fast to your hats, for I shall defy the very laws of gravity and dance upon the air, a marvel of agility and daring, all for your delight and wonder!"
+        "ability": "Each night*, choose a player: if they are or become drunk or poisoned tonight, you die."
     },
     {
         "id": "exorcist",
@@ -470,8 +436,7 @@
             "Chosen"
         ],
         "setup": false,
-        "ability": "Each night*, choose a player (different to last night): the Demon, if chosen, learns who you are then doesn't wake tonight.",
-        "flavor": "We cast you out, every unclean spirit, every satanic power, every onslaught of the infernal adversary, every legion, every diabolical group and sect, in the name and by the power of Our Lord Jesus Christ. We command you, begone and fly far from the Church of God, from the souls made by God in His image and redeemed by the precious blood of the divine Lamb."
+        "ability": "Each night*, choose a player (different to last night): the Demon, if chosen, learns who you are then doesn't wake tonight."
     },
     {
         "id": "lycanthrope",
@@ -484,8 +449,7 @@
             "Dead"
         ],
         "setup": false,
-        "ability": "Each night*, choose an alive player. If good, they die & the Demon doesn’t kill tonight. One good player registers as evil.",
-        "flavor": "Beneath the thin veneer of civilisation lies a howling madness."
+        "ability": "Each night*, choose an alive player. If good, they die & the Demon doesn’t kill tonight. One good player registers as evil."
     },
     {
         "id": "gossip",
@@ -497,8 +461,7 @@
             "Dead"
         ],
         "setup": false,
-        "ability": "Each day, you may make a public statement. Tonight, if it was true, a player dies.",
-        "flavor": "Blah blah blah blah blah blah blah blah blah blah blah blah blah blah blah blah blah blah blah blah blah blah blah blah blah. Blah."
+        "ability": "Each day, you may make a public statement. Tonight, if it was true, a player dies."
     },
     {
         "id": "savant",
@@ -507,8 +470,7 @@
         "team": "townsfolk",
         "reminders": [],
         "setup": false,
-        "ability": "Each day, you may visit the Storyteller to learn 2 things in private: 1 is true & 1 is false.",
-        "flavor": "Seventy-two matchsticks on the floor... the sun sets early but the moon is unchanged... a torn piece of cloth... evil in the manor house... three by three... the one we trusted is not what he seems... green light means magnesium... residue, but the pattern is wrong... Seventy-two matchsticks on the floor..."
+        "ability": "Each day, you may visit the Storyteller to learn 2 things in private: 1 is true & 1 is false."
     },
     {
         "id": "alsaahir",
@@ -517,8 +479,7 @@
         "edition": "carousel",
         "reminders": [],
         "setup": false,
-        "ability": "Each day, if you publicly guess which players are Minion(s) and which are Demon(s), good wins.",
-        "flavor": "I am here because of you, and you are here because of me."
+        "ability": "Each day, if you publicly guess which players are Minion(s) and which are Demon(s), good wins."
     },
     {
         "id": "engineer",
@@ -531,8 +492,7 @@
             "No Ability"
         ],
         "setup": false,
-        "ability": "Once per game, at night, choose which Minions or which Demon is in play.",
-        "flavor": "If it bends, great. If it breaks, well, it probably needed fixing anyway."
+        "ability": "Once per game, at night, choose which Minions or which Demon is in play."
     },
     {
         "id": "nightwatchman",
@@ -545,8 +505,7 @@
             "No Ability"
         ],
         "setup": false,
-        "ability": "Once per game, at night, choose a player: they learn you are the Nightwatchman.",
-        "flavor": "The night is cold and lonely, but I have the moon, the stars, the crisp wind and the soft thud of leather boots on cobbled stone for company. Yonder, candlelight flickers behind a murky window..."
+        "ability": "Once per game, at night, choose a player: they learn you are the Nightwatchman."
     },
     {
         "id": "courtier",
@@ -562,8 +521,7 @@
             "No Ability"
         ],
         "setup": false,
-        "ability": "Once per game, at night, choose a character: they are drunk for 3 nights & 3 days.",
-        "flavor": "I am more afraid of an army of one hundred sheep led by a lion than an army of one hundred lions led by a sheep."
+        "ability": "Once per game, at night, choose a character: they are drunk for 3 nights & 3 days."
     },
     {
         "id": "seamstress",
@@ -576,8 +534,7 @@
             "No Ability"
         ],
         "setup": false,
-        "ability": "Once per game, at night, choose 2 players (not yourself): you learn if they are the same alignment.",
-        "flavor": "Did you hear that stranger in the cashmere coat put the word on our young Belle? And she said yes? Well, that's nothing compared to what Harry and that juggler got up to at the fair! The things I could say if I was a tattletale... my, yes."
+        "ability": "Once per game, at night, choose 2 players (not yourself): you learn if they are the same alignment."
     },
     {
         "id": "philosopher",
@@ -599,8 +556,7 @@
                 "type": "reveal",
                 "name": "replace-character"
             }
-        ],
-        "flavor": "If anything is real, beer is real. Drink, for tomorrow we may die."
+        ]
     },
     {
         "id": "huntsman",
@@ -613,8 +569,7 @@
             "No Ability"
         ],
         "setup": true,
-        "ability": "Once per game, at night, choose a living player: the Damsel, if chosen, becomes a not-in-play Townsfolk. [+the Damsel]",
-        "flavor": "My cabin is warm and sturdy. My axe by the door, my boots drying by the fire, and elk stew a-simmering… Hark! A scream echoes through the valley! The rain and the mud and the cold, cold wind mask the scent of the wolves, but I know the path and my pace is steady. I am coming."
+        "ability": "Once per game, at night, choose a living player: the Damsel, if chosen, becomes a not-in-play Townsfolk. [+the Damsel]"
     },
     {
         "id": "professor",
@@ -627,8 +582,7 @@
             "No Ability"
         ],
         "setup": false,
-        "ability": "Once per game, at night*, choose a dead player: if they are a Townsfolk, they are resurrected.",
-        "flavor": "The process is simple. Attach the hydraulic confabulator to the modified chi matrix amplifier, add 20 CCs of pseudodorafine, keep his Z levels above 20%, and your husband will be fine. Now, all we need is a lightning strike."
+        "ability": "Once per game, at night*, choose a dead player: if they are a Townsfolk, they are resurrected."
     },
     {
         "id": "artist",
@@ -639,8 +593,7 @@
             "No Ability"
         ],
         "setup": false,
-        "ability": "Once per game, during the day, privately ask the Storyteller any yes/no question.",
-        "flavor": "Mon Dieu! C'est lumineux! My work, she is... how you say... Magnifique! Dieu est révélé! Oui."
+        "ability": "Once per game, during the day, privately ask the Storyteller any yes/no question."
     },
     {
         "id": "slayer",
@@ -651,8 +604,7 @@
             "No Ability"
         ],
         "setup": false,
-        "ability": "Once per game, during the day, publicly choose a player: if they are the Demon, they die.",
-        "flavor": "Die."
+        "ability": "Once per game, during the day, publicly choose a player: if they are the Demon, they die."
     },
     {
         "id": "fisherman",
@@ -663,8 +615,7 @@
             "No Ability"
         ],
         "setup": false,
-        "ability": "Once per game, during the day, visit the Storyteller for some advice to help your team win.",
-        "flavor": "This was my favourite part of the river... see how the sunlight makes a rainbow from the monastery to the market? This was the best place for big fish. And the older I get, the bigger they were."
+        "ability": "Once per game, during the day, visit the Storyteller for some advice to help your team win."
     },
     {
         "id": "princess",
@@ -676,8 +627,7 @@
             "Doesn't Kill"
         ],
         "setup": false,
-        "ability": "On your 1st day, if you nominated & executed a player, the Demon doesn't kill tonight.",
-        "flavor": "Our words are hounds, bound by silken threads, dear lords. Let kindness weave them true, lest the reigns unravel and rend our court."
+        "ability": "On your 1st day, if you nominated & executed a player, the Demon doesn't kill tonight."
     },
     {
         "id": "juggler",
@@ -693,8 +643,7 @@
             "Correct"
         ],
         "setup": false,
-        "ability": "On your 1st day, publicly guess up to 5 players' characters. That night, you learn how many you got correct.",
-        "flavor": "For my next trick, as per request, I will need a flower, a bag of beans, a toy snake, a paintbrush, and a motorized gasoline-powered hedge trimming device. I warn you, this trick may be my last. Oh dear."
+        "ability": "On your 1st day, publicly guess up to 5 players' characters. That night, you learn how many you got correct."
     },
     {
         "id": "soldier",
@@ -703,8 +652,7 @@
         "team": "townsfolk",
         "reminders": [],
         "setup": false,
-        "ability": "You are safe from the Demon.",
-        "flavor": "As David said to Goliath, as Theseus said to the Minotaur, as Arjuna said to Bhagadatta... No."
+        "ability": "You are safe from the Demon."
     },
     {
         "id": "alchemist",
@@ -723,8 +671,7 @@
                 "type": "reveal",
                 "name": "replace-character"
             }
-        ],
-        "flavor": "Visit the interior of the Earth. By rectification thou shalt find the hidden stone. Above the gold, lieth the red. Kether in Malkuth."
+        ]
     },
     {
         "id": "cannibal",
@@ -736,8 +683,7 @@
             "Lunch"
         ],
         "setup": false,
-        "ability": "You have the ability of the recently killed executee. If they are evil, you are poisoned until a good player dies by execution.",
-        "flavor": "I don’t like clowns. They taste funny."
+        "ability": "You have the ability of the recently killed executee. If they are evil, you are poisoned until a good player dies by execution."
     },
     {
         "id": "amnesiac",
@@ -752,8 +698,7 @@
             "?"
         ],
         "setup": false,
-        "ability": "You do not know what your ability is. Each day, privately guess what it is: you learn how accurate you are.",
-        "flavor": "Wait. What. Who? Oh, ok. Wait. What?"
+        "ability": "You do not know what your ability is. Each day, privately guess what it is: you learn how accurate you are."
     },
     {
         "id": "farmer",
@@ -763,8 +708,7 @@
         "otherNightReminder": "If the Farmer died tonight, wake a living good player. Show the *YOU ARE* info token and a Farmer token.",
         "reminders": [],
         "setup": false,
-        "ability": "When you die at night, an alive good player becomes a Farmer.",
-        "flavor": "Even the high and mighty need food on the table. Without us, the city starves."
+        "ability": "When you die at night, an alive good player becomes a Farmer."
     },
     {
         "id": "minstrel",
@@ -775,8 +719,7 @@
             "Everyone Is Drunk"
         ],
         "setup": false,
-        "ability": "When a Minion dies by execution, all other players (except Travellers) are drunk until dusk tomorrow.",
-        "flavor": "And I shall hear, tho' soft you tread above me... And all my dreams will warm and sweeter be... If you'll not fail to tell me that you love me... I simply sleep in peace until you come to me."
+        "ability": "When a Minion dies by execution, all other players (except Travellers) are drunk until dusk tomorrow."
     },
     {
         "id": "ravenkeeper",
@@ -786,8 +729,7 @@
         "otherNightReminder": "If the Ravenkeeper died tonight, the Ravenkeeper chooses a player. Show that player's character token.",
         "reminders": [],
         "setup": false,
-        "ability": "If you die at night, you are woken to choose a player: you learn their character.",
-        "flavor": "My birds will avenge me! Fly! Fly, my sweet and dutiful pets! To the manor and to the river! To the alleys and to the salons! Fly!"
+        "ability": "If you die at night, you are woken to choose a player: you learn their character."
     },
     {
         "id": "sage",
@@ -797,8 +739,7 @@
         "otherNightReminder": "If the Demon killed the Sage, wake the Sage and point to 2 players, 1 of which is the Demon.",
         "reminders": [],
         "setup": false,
-        "ability": "If the Demon kills you, you learn that it is 1 of 2 players.",
-        "flavor": "These mountainous tomes guard the secret, I am sure of it! Twixt word and word, it lies in wait. More candles, boy! More ink! These notes may look arcane, but the infernal puzzle is revealing itself."
+        "ability": "If the Demon kills you, you learn that it is 1 of 2 players."
     },
     {
         "id": "choirboy",
@@ -808,8 +749,7 @@
         "otherNightReminder": "If the Demon killed the King, point to the Demon player.",
         "reminders": [],
         "setup": true,
-        "ability": "If the Demon kills the King, you learn which player is the Demon. [+the King]",
-        "flavor": "I saw it, I did. I was in the pews, tidying the hymn books, when a dreadful tune started from the pipe organ. The organist had a long cloak, and long fingers on the keys. And a hat that looked… just like… yours."
+        "ability": "If the Demon kills the King, you learn which player is the Demon. [+the King]"
     },
     {
         "id": "banshee",
@@ -821,8 +761,7 @@
             "Has Ability"
         ],
         "setup": false,
-        "ability": "If the Demon kills you, all players learn this. From now on, you may nominate twice per day and vote twice per nomination.",
-        "flavor": "Gorm do shúile, dearg do ghruaig, ní bheidh sé i bhfad, is a mbeidh tú san uaigh."
+        "ability": "If the Demon kills you, all players learn this. From now on, you may nominate twice per day and vote twice per nomination."
     },
     {
         "id": "tealady",
@@ -834,8 +773,7 @@
             "Cannot Die"
         ],
         "setup": false,
-        "ability": "If both your alive neighbors are good, they can't die.",
-        "flavor": "If you are cold, tea will warm you. If you are too heated, tea will cool you. If you are depressed, tea will cheer you. If you are excited, tea will calm you."
+        "ability": "If both your alive neighbors are good, they can't die."
     },
     {
         "id": "mayor",
@@ -844,8 +782,7 @@
         "team": "townsfolk",
         "reminders": [],
         "setup": false,
-        "ability": "If only 3 players live & no execution occurs, your team wins. If you die at night, another player might die instead.",
-        "flavor": "We must put our differences aside, and cease this senseless killing. We are all taxpayers after all. Well, most of us."
+        "ability": "If only 3 players live & no execution occurs, your team wins. If you die at night, another player might die instead."
     },
     {
         "id": "fool",
@@ -856,8 +793,7 @@
             "No Ability"
         ],
         "setup": false,
-        "ability": "The 1st time you die, you don't.",
-        "flavor": "...and the King said 'What?! I've never even owned a pair of rubber pantaloons, let alone a custard cannon!' Ho-ho! Jolly day!"
+        "ability": "The 1st time you die, you don't."
     },
     {
         "id": "virgin",
@@ -868,8 +804,7 @@
             "No Ability"
         ],
         "setup": false,
-        "ability": "The 1st time you are nominated, if the nominator is a Townsfolk, they are executed immediately.",
-        "flavor": "I am pure. Let those who are without sin cast themselves down and suffer in my stead. My reputation shall not be stained with your venomous accusations."
+        "ability": "The 1st time you are nominated, if the nominator is a Townsfolk, they are executed immediately."
     },
     {
         "id": "magician",
@@ -879,8 +814,7 @@
         "firstNightReminder": "During Minion Info, point to the Magician and the Demon. During Demon Info, point to the Magician and the Minions.",
         "reminders": [],
         "setup": false,
-        "ability": "The Demon thinks you are a Minion. Minions think you are a Demon.",
-        "flavor": "1... 2... Abra... 3... 4... Cadabra... *poof!* And, as you can see, ladies and gentlemen, Captain Farnsworth’s bag of gold has disappeared! Gone! Without a trace! Thank you, and goodnight!"
+        "ability": "The Demon thinks you are a Minion. Minions think you are a Demon."
     },
     {
         "id": "poppygrower",
@@ -893,8 +827,7 @@
             "Evil Wakes"
         ],
         "setup": false,
-        "ability": "Minions & Demons do not know each other. If you die, they learn who each other are that night.",
-        "flavor": "In the hidden groves of the deep forest, the black poppy dwells. To see its revelry is to be enchanted. To smell its thick aroma is to be lost forever, a slave to the gods of light and dark."
+        "ability": "Minions & Demons do not know each other. If you die, they learn who each other are that night."
     },
     {
         "id": "pacifist",
@@ -903,8 +836,7 @@
         "team": "townsfolk",
         "reminders": [],
         "setup": false,
-        "ability": "Executed good players might not die.",
-        "flavor": "Distrust all in whom the impulse to punish is powerful."
+        "ability": "Executed good players might not die."
     },
     {
         "id": "atheist",
@@ -923,8 +855,7 @@
                 "type": "selection",
                 "name": "evil-duplicate"
             }
-        ],
-        "flavor": "Let us disperse with unnecessary conjecture and silly paranoia. There is a perfectly rational explanation for everything. Yes, a teacup may indeed be orbiting the planet, too small to see, but I shall drink my tea from the very real china in my very real hands."
+        ]
     },
     {
         "id": "hermit",
@@ -937,8 +868,7 @@
             "3"
         ],
         "setup": true,
-        "ability": "You have all Outsider abilities. [-0 or -1 Outsider]",
-        "flavor": "In the lost and forgotten places of the earth, the soul’s light beckons."
+        "ability": "You have all Outsider abilities. [-0 or -1 Outsider]"
     },
     {
         "id": "butler",
@@ -951,8 +881,7 @@
             "Master"
         ],
         "setup": false,
-        "ability": "Each night, choose a player (not yourself): tomorrow, you may only vote if they are voting too.",
-        "flavor": "Yes, sir... No, sir... Certainly, sir."
+        "ability": "Each night, choose a player (not yourself): tomorrow, you may only vote if they are voting too."
     },
     {
         "id": "goon",
@@ -963,8 +892,7 @@
             "Drunk"
         ],
         "setup": false,
-        "ability": "Each night, the 1st player to choose you with their ability is drunk until dusk. You become their alignment.",
-        "flavor": "Yes boss. I explained fings real good to dat geezer. He don't want me explain it again. Nah boss, I don't need no doctor - it's only a knife wound. Be right come mornin'"
+        "ability": "Each night, the 1st player to choose you with their ability is drunk until dusk. You become their alignment."
     },
     {
         "id": "ogre",
@@ -976,8 +904,7 @@
             "Friend"
         ],
         "setup": false,
-        "ability": "On your 1st night, choose a player (not yourself): you become their alignment (you don't know which) even if drunk or poisoned.",
-        "flavor": "<grunt><grin></grunt>"
+        "ability": "On your 1st night, choose a player (not yourself): you become their alignment (you don't know which) even if drunk or poisoned."
     },
     {
         "id": "lunatic",
@@ -992,8 +919,7 @@
             "Chosen"
         ],
         "setup": false,
-        "ability": "You think you are a Demon, but you are not. The Demon knows who you are & who you choose at night.",
-        "flavor": "I am the night... I think."
+        "ability": "You think you are a Demon, but you are not. The Demon knows who you are & who you choose at night."
     },
     {
         "id": "drunk",
@@ -1015,8 +941,7 @@
                 "type": "reveal",
                 "name": "replace-character"
             }
-        ],
-        "flavor": "I’m only a *hic* social drinker, my dear. Admittedly, I am a heavy *burp* socializer."
+        ]
     },
     {
         "id": "tinker",
@@ -1028,8 +953,7 @@
             "Dead"
         ],
         "setup": false,
-        "ability": "You might die at any time.",
-        "flavor": "I think I see the problem. Luckily, I have an idea! This catapult will shoot twice as far with just a minor adjustment..."
+        "ability": "You might die at any time."
     },
     {
         "id": "recluse",
@@ -1038,8 +962,7 @@
         "team": "outsider",
         "reminders": [],
         "setup": false,
-        "ability": "You might register as evil & as a Minion or Demon, even if dead.",
-        "flavor": "Garn git ya darn grub ya mitts ofma lorn yasee. Grr. Natsy pikkins yonder southwise ye begittin afta ya! Git! Me harvy no so widda licks and demmons no be fightin' hadsup ne'er ma kin. Git, assay!"
+        "ability": "You might register as evil & as a Minion or Demon, even if dead."
     },
     {
         "id": "golem",
@@ -1050,8 +973,7 @@
             "May Not Nominate"
         ],
         "setup": false,
-        "ability": "You may only nominate once per game. When you do, if the nominee is not the Demon, they die.",
-        "flavor": "Golem help? Golem smash! Golem help."
+        "ability": "You may only nominate once per game. When you do, if the nominee is not the Demon, they die."
     },
     {
         "id": "sweetheart",
@@ -1063,8 +985,7 @@
             "Drunk"
         ],
         "setup": false,
-        "ability": "When you die, 1 player is drunk from now on.",
-        "flavor": "I will never forget her. Never."
+        "ability": "When you die, 1 player is drunk from now on."
     },
     {
         "id": "plaguedoctor",
@@ -1076,8 +997,7 @@
             "Storyteller Ability"
         ],
         "setup": false,
-        "ability": "When you die, the Storyteller gains a Minion ability.",
-        "flavor": "Pleauze shtay shtill. Thinks nid tiime for hillink. Myrhh-myrhh."
+        "ability": "When you die, the Storyteller gains a Minion ability."
     },
     {
         "id": "klutz",
@@ -1086,8 +1006,7 @@
         "team": "outsider",
         "reminders": [],
         "setup": false,
-        "ability": "When you learn that you died, publicly choose 1 alive player: if they are evil, your team loses.",
-        "flavor": "Oops."
+        "ability": "When you learn that you died, publicly choose 1 alive player: if they are evil, your team loses."
     },
     {
         "id": "moonchild",
@@ -1099,8 +1018,7 @@
             "Dead"
         ],
         "setup": false,
-        "ability": "When you learn that you died, publicly choose 1 alive player. Tonight, if it was a good player, they die.",
-        "flavor": "Scorpio looks sideways at the lovers, and you have a choice to make. With silver cross my palm, and your fate shall be revealed. With steel cross my throat, and by the stars you shall regret it."
+        "ability": "When you learn that you died, publicly choose 1 alive player. Tonight, if it was a good player, they die."
     },
     {
         "id": "saint",
@@ -1109,8 +1027,7 @@
         "team": "outsider",
         "reminders": [],
         "setup": false,
-        "ability": "If you die by execution, your team loses.",
-        "flavor": "Wisdom begets peace. Patience begets wisdom. Fear not, for the time shall come when fear too shall pass. Let us pray, and may the unity of our vision make saints of us all."
+        "ability": "If you die by execution, your team loses."
     },
     {
         "id": "barber",
@@ -1122,8 +1039,7 @@
             "Haircuts Tonight"
         ],
         "setup": false,
-        "ability": "If you died today or tonight, the Demon may choose 2 players (not another Demon) to swap characters.",
-        "flavor": "Did you know that barbery and surgery were once the same profession? No? Well, now you do."
+        "ability": "If you died today or tonight, the Demon may choose 2 players (not another Demon) to swap characters."
     },
     {
         "id": "hatter",
@@ -1135,8 +1051,7 @@
             "Tea Party Tonight"
         ],
         "setup": false,
-        "ability": "If you died today or tonight, the Minion & Demon players may choose new Minion & Demon characters to be.",
-        "flavor": "One Hat. Too Hat. Three Hat. Tea Hat. Fore Hat. Thrive Hat. Six Hat. Sticks Hat."
+        "ability": "If you died today or tonight, the Minion & Demon players may choose new Minion & Demon characters to be."
     },
     {
         "id": "mutant",
@@ -1145,8 +1060,7 @@
         "team": "outsider",
         "reminders": [],
         "setup": false,
-        "ability": "If you are “mad” about being an Outsider, you might be executed.",
-        "flavor": "I am not a freak! I am a human being! Have mercy!"
+        "ability": "If you are “mad” about being an Outsider, you might be executed."
     },
     {
         "id": "politician",
@@ -1155,8 +1069,7 @@
         "team": "outsider",
         "reminders": [],
         "setup": false,
-        "ability": "If you were the player most responsible for your team losing, you change alignment & win, even if dead.",
-        "flavor": "I'm glad you asked that question. Truly, I am. But I think the REAL question here is..."
+        "ability": "If you were the player most responsible for your team losing, you change alignment & win, even if dead."
     },
     {
         "id": "zealot",
@@ -1165,8 +1078,7 @@
         "edition": "carousel",
         "reminders": [],
         "setup": false,
-        "ability": "If there are 5 or more players alive, you must vote for every nomination.",
-        "flavor": "I enjoy talking to you. Your mind appeals to me. It resembles my own mind except that you happen to be insane."
+        "ability": "If there are 5 or more players alive, you must vote for every nomination."
     },
     {
         "id": "damsel",
@@ -1179,8 +1091,7 @@
             "Guess Used"
         ],
         "setup": false,
-        "ability": "All Minions know a Damsel is in play. If a Minion publicly guesses you (once), your team loses.",
-        "flavor": "Don't touch the hair, honey."
+        "ability": "All Minions know a Damsel is in play. If a Minion publicly guesses you (once), your team loses."
     },
     {
         "id": "snitch",
@@ -1190,8 +1101,7 @@
         "firstNightReminder": "Wake each Minion. Show the *THESE CHARACTERS ARE NOT IN PLAY* token. Show 3 not-in-play character tokens.",
         "reminders": [],
         "setup": false,
-        "ability": "Each Minion gets 3 bluffs.",
-        "flavor": "It was John."
+        "ability": "Each Minion gets 3 bluffs."
     },
     {
         "id": "heretic",
@@ -1200,8 +1110,7 @@
         "team": "outsider",
         "reminders": [],
         "setup": false,
-        "ability": "Whoever wins, loses & whoever loses, wins, even if you are dead.",
-        "flavor": "After the hail has smashed the roof and splintered the glass of the Cathedral windows, it melts again into the earth, like a dying lamb in the desert sun. Such is the parable of the madman."
+        "ability": "Whoever wins, loses & whoever loses, wins, even if you are dead."
     },
     {
         "id": "puzzlemaster",
@@ -1213,8 +1122,7 @@
             "Guess Used"
         ],
         "setup": false,
-        "ability": "1 player is drunk, even if you die. If you guess (once) who it is, learn the Demon player, but guess wrong & get false info.",
-        "flavor": "When one begins to think that some thing is merely some other thing, one is usually on the brink of an error. Patience, patience. Don’t confuse just and should with is and isn’t."
+        "ability": "1 player is drunk, even if you die. If you guess (once) who it is, learn the Demon player, but guess wrong & get false info."
     },
     {
         "id": "mezepheles",
@@ -1228,8 +1136,7 @@
             "No Ability"
         ],
         "setup": false,
-        "ability": "You start knowing a secret word. The 1st good player to say this word becomes evil that night.",
-        "flavor": "That which issues from the heart alone, will bend the hearts of others to your own."
+        "ability": "You start knowing a secret word. The 1st good player to say this word becomes evil that night."
     },
     {
         "id": "godfather",
@@ -1243,8 +1150,7 @@
             "Dead"
         ],
         "setup": true,
-        "ability": "You start knowing which Outsiders are in play. If 1 died today, choose a player tonight: they die. [-1 or +1 Outsider]",
-        "flavor": "Normally, it's just business. But when you insult my daughter, you insult me. And when you insult me, you insult my family. You really should be more careful - it would be a shame if you had an unfortunate accident."
+        "ability": "You start knowing which Outsiders are in play. If 1 died today, choose a player tonight: they die. [-1 or +1 Outsider]"
     },
     {
         "id": "poisoner",
@@ -1257,8 +1163,7 @@
             "Poisoned"
         ],
         "setup": false,
-        "ability": "Each night, choose a player: they are poisoned tonight and tomorrow day.",
-        "flavor": "Add compound Alpha to compound Beta... NOT TOO MUCH!"
+        "ability": "Each night, choose a player: they are poisoned tonight and tomorrow day."
     },
     {
         "id": "devilsadvocate",
@@ -1271,8 +1176,7 @@
             "Survives Execution"
         ],
         "setup": false,
-        "ability": "Each night, choose a living player (different to last night): if executed tomorrow, they don't die.",
-        "flavor": "My client, should the objection be overruled, pleads innocent by virtue of the prosecution's non-observance of statute 27.B - incorrect or misleading conjugation of a verb. The fact that nine of the jury died last night is simply prima facie, which is, as Wills vs Thule set precedent for, further reason to acquit."
+        "ability": "Each night, choose a living player (different to last night): if executed tomorrow, they don't die."
     },
     {
         "id": "spy",
@@ -1290,8 +1194,7 @@
                 "time": "night"
             }
         ],
-        "ability": "Each night, you see the Grimoire. You might register as good & as a Townsfolk or Outsider, even if dead.",
-        "flavor": "Any brewmaster worth their liquor, knows no concoction pours trouble quicker, than one where spies seem double."
+        "ability": "Each night, you see the Grimoire. You might register as good & as a Townsfolk or Outsider, even if dead."
     },
     {
         "id": "harpy",
@@ -1305,8 +1208,7 @@
             "2nd"
         ],
         "setup": false,
-        "ability": "Each night, choose 2 players: tomorrow, the 1st player is mad that the 2nd is evil, or one or both might die.",
-        "flavor": "So fair a day I never did see, nor so fowl a presence hanging over me."
+        "ability": "Each night, choose 2 players: tomorrow, the 1st player is mad that the 2nd is evil, or one or both might die."
     },
     {
         "id": "witch",
@@ -1319,8 +1221,7 @@
             "Cursed"
         ],
         "setup": false,
-        "ability": "Each night, choose a player: if they nominate tomorrow, they die. If just 3 players live, you lose this ability.",
-        "flavor": "Three drops of goat's blood. A lock of hair, torn in anger. The name is spoken, the shadow cast. Walk left foot first down that brambled path, and don't look back."
+        "ability": "Each night, choose a player: if they nominate tomorrow, they die. If just 3 players live, you lose this ability."
     },
     {
         "id": "cerenovus",
@@ -1333,8 +1234,7 @@
             "Mad"
         ],
         "setup": false,
-        "ability": "Each night, choose a player & a good character: they are “mad” they are this character tomorrow, or might be executed.",
-        "flavor": "Reality is merely an opinion. Specifically, my opinion."
+        "ability": "Each night, choose a player & a good character: they are “mad” they are this character tomorrow, or might be executed."
     },
     {
         "id": "fearmonger",
@@ -1347,8 +1247,7 @@
             "Fear"
         ],
         "setup": false,
-        "ability": "Each night, choose a player: if you nominate & execute them, their team loses. All players know if you choose a new player.",
-        "flavor": "Beware of gazing long into the Abyss, lest the Abyss also gaze into you."
+        "ability": "Each night, choose a player: if you nominate & execute them, their team loses. All players know if you choose a new player."
     },
     {
         "id": "pithag",
@@ -1358,8 +1257,7 @@
         "otherNightReminder": "The Pit-Hag chooses a player & a character. If they chose a character that is not in play: Put the Pit-Hag to sleep. Wake the target. Show the *YOU ARE* token & their new character token.",
         "reminders": [],
         "setup": false,
-        "ability": "Each night*, choose a player & a character they become (if not in play). If a Demon is made, deaths tonight are arbitrary.",
-        "flavor": "Round about the cauldron go; In the poison'd entrails throw; Toad, that under cold stone; Days and nights has thirty-one; Sweated venom sleeping got; Boil thou first in the charmed pot."
+        "ability": "Each night*, choose a player & a character they become (if not in play). If a Demon is made, deaths tonight are arbitrary."
     },
     {
         "id": "psychopath",
@@ -1368,8 +1266,7 @@
         "team": "minion",
         "reminders": [],
         "setup": false,
-        "ability": "Each day, before nominations, you may publicly choose a player: they die. If executed, you only die if you lose roshambo.",
-        "flavor": "Surprise!"
+        "ability": "Each day, before nominations, you may publicly choose a player: they die. If executed, you only die if you lose roshambo."
     },
     {
         "id": "assassin",
@@ -1382,8 +1279,7 @@
             "No Ability"
         ],
         "setup": false,
-        "ability": "Once per game, at night*, choose a player: they die, even if for some reason they could not.",
-        "flavor": "..."
+        "ability": "Once per game, at night*, choose a player: they die, even if for some reason they could not."
     },
     {
         "id": "wizard",
@@ -1397,8 +1293,7 @@
             "?"
         ],
         "setup": false,
-        "ability": "Once per game, choose to make a wish. If granted, it might have a price & leave a clue as to its nature.",
-        "flavor": "Every man and every woman is a star. Love is the law, love under will."
+        "ability": "Once per game, choose to make a wish. If granted, it might have a price & leave a clue as to its nature."
     },
     {
         "id": "widow",
@@ -1419,8 +1314,7 @@
                 "time": "night"
             }
         ],
-        "ability": "On your 1st night, look at the Grimoire & choose a player: they are poisoned. 1 good player knows a Widow is in play.",
-        "flavor": "More wine? Château d’Ergot ’07 is a very special vintage. My yes, very special indeed."
+        "ability": "On your 1st night, look at the Grimoire & choose a player: they are poisoned. 1 good player knows a Widow is in play."
     },
     {
         "id": "xaan",
@@ -1436,8 +1330,7 @@
             "X"
         ],
         "setup": true,
-        "ability": "On night X, all Townsfolk are poisoned until dusk. [X Outsiders]",
-        "flavor": "Down they fall. One by one. By two, by three, by five."
+        "ability": "On night X, all Townsfolk are poisoned until dusk. [X Outsiders]"
     },
     {
         "id": "marionette",
@@ -1460,8 +1353,7 @@
                 "type": "reveal",
                 "name": "replace-character"
             }
-        ],
-        "flavor": "Words, words. They're all we have to go on."
+        ]
     },
     {
         "id": "wraith",
@@ -1473,7 +1365,6 @@
         "reminders": [],
         "setup": false,
         "ability": "You may choose to open your eyes at night. You wake when other evil players do.",
-        "flavor": "Ra'āb ina pān ṣilli ša dāri. Rigim qallu ina šūri, šītu ša šunātīka iredde, u napšutka idlul ina pān maṣṣartī dāriti.",
         "special": [
             {
                 "type": "player",
@@ -1495,8 +1386,7 @@
             "Night 3"
         ],
         "setup": true,
-        "ability": "You get 3 bluffs. On the 3rd night, choose a player: they become an evil Demon of your choice. [No Demon]",
-        "flavor": "Hail the guardians of the north; by my intellect, thou art cut. Hail the guardians of the east; by my will, thou art dominated. Hail the guardians of the south; by that which lies beyond, the mystery is revealed. Hail the guardians of the west; a shield in the darkness."
+        "ability": "You get 3 bluffs. On the 3rd night, choose a player: they become an evil Demon of your choice. [No Demon]"
     },
     {
         "id": "eviltwin",
@@ -1508,8 +1398,7 @@
             "Twin"
         ],
         "setup": false,
-        "ability": "You & an opposing player know each other. If the good player is executed, evil wins. Good can't win if you both live.",
-        "flavor": "I'm not Sara! I'm Clara! SHE is Sara! Sara is the evil one! Not me!"
+        "ability": "You & an opposing player know each other. If the good player is executed, evil wins. Good can't win if you both live."
     },
     {
         "id": "goblin",
@@ -1520,8 +1409,7 @@
             "Claimed"
         ],
         "setup": false,
-        "ability": "If you publicly claim to be the Goblin when nominated & are executed that day, your team wins.",
-        "flavor": "You don’t want to insult the goblins. You really, really don’t. On a completely different note… can I have another piece of cake?"
+        "ability": "If you publicly claim to be the Goblin when nominated & are executed that day, your team wins."
     },
     {
         "id": "boomdandy",
@@ -1537,8 +1425,7 @@
                 "name": "pointing",
                 "time": "day"
             }
-        ],
-        "flavor": "Tick... Tick... Tick... TOCK."
+        ]
     },
     {
         "id": "mastermind",
@@ -1547,8 +1434,7 @@
         "team": "minion",
         "reminders": [],
         "setup": false,
-        "ability": "If the Demon dies by execution (ending the game), play for 1 more day. If a player is then executed, their team loses.",
-        "flavor": "The tentacles of that monster are nailed to the doors of the church. Mothers and children are dancing in the street. Excellent. Everything is proceeding exactly as I have planned."
+        "ability": "If the Demon dies by execution (ending the game), play for 1 more day. If a player is then executed, their team loses."
     },
     {
         "id": "scarletwoman",
@@ -1560,8 +1446,7 @@
             "Is The Demon"
         ],
         "setup": false,
-        "ability": "If there are 5 or more players alive & the Demon dies, you become the Demon. (Travellers don't count.)",
-        "flavor": "You have shown me the secrets of the Council of the Purple Flame. We have lain together in fire and in lust and in beastly commune, and I am forever your servant. But tonight, my dear, I am your master."
+        "ability": "If there are 5 or more players alive & the Demon dies, you become the Demon. (Travellers don't count.)"
     },
     {
         "id": "vizier",
@@ -1571,8 +1456,7 @@
         "firstNightReminder": "Announce which player is the Vizier.",
         "reminders": [],
         "setup": false,
-        "ability": "All players know you are the Vizier. You cannot die during the day. If good voted, you may choose to execute immediately.",
-        "flavor": "An excellent decision, as always, sire. Such a petty crime as bumping into the Bishop indeed deserves your ‘justice’ and ‘mercy’. Take a stroll in the gardens. Visit the gallery and peruse the sculptures of Von Strauf. Relax, sire. Leave everything… to me."
+        "ability": "All players know you are the Vizier. You cannot die during the day. If good voted, you may choose to execute immediately."
     },
     {
         "id": "organgrinder",
@@ -1592,8 +1476,7 @@
                 "type": "vote",
                 "name": "hidden"
             }
-        ],
-        "flavor": "Round and round the handles go. The more you dance the less you know."
+        ]
     },
     {
         "id": "boffin",
@@ -1603,8 +1486,7 @@
         "firstNightReminder": "Wake the Boffin and the Demon. Show the *THIS CHARACTER SELECTED YOU* & Boffin tokens, then the not-in-play good character token.",
         "reminders": [],
         "setup": false,
-        "ability": "The Demon (even if drunk or poisoned) has a not-in-play good character’s ability. You both know which.",
-        "flavor": "Stellar hydrogen, vast, inert; carbon, oxygen, neon gases, all ruined. Molecular chaos, entropy, yields new cosmic phenomena, rebirth from atomic chaos, dense matter collapsing. All in a teeny little bottle."
+        "ability": "The Demon (even if drunk or poisoned) has a not-in-play good character’s ability. You both know which."
     },
     {
         "id": "baron",
@@ -1613,8 +1495,7 @@
         "team": "minion",
         "reminders": [],
         "setup": true,
-        "ability": "There are extra Outsiders in play. [+2 Outsiders]",
-        "flavor": "This town has gone to the dogs, what? Cheap foreign labor... that's the ticket. Stuff them in the mine, I say. A bit of hard work never hurt anyone, and a clip'o'the ears to any brigand who says otherwise. It's all about the bottom line, what?"
+        "ability": "There are extra Outsiders in play. [+2 Outsiders]"
     },
     {
         "id": "yaggababble",
@@ -1629,8 +1510,7 @@
             "Dead"
         ],
         "setup": false,
-        "ability": "You start knowing a secret phrase. For each time you said it publicly today, a player might die.",
-        "flavor": "Murders inside the Rue Morgue? Фальшивые новости! Hounds on the Baskerville moor? Фальшивые новости! Death while sailing the Nile? Фальшивые новости!"
+        "ability": "You start knowing a secret phrase. For each time you said it publicly today, a player might die."
     },
     {
         "id": "pukka",
@@ -1645,8 +1525,7 @@
             "Dead"
         ],
         "setup": false,
-        "ability": "Each night, choose a player: they are poisoned. The previously poisoned player dies then becomes healthy.",
-        "flavor": "You truly have been kind welcoming me into your beautiful home. I am so sorry I accidentally scratched you. A little thing. No matter. But please, take this golden toothpick as a humble token of my regret."
+        "ability": "Each night, choose a player: they are poisoned. The previously poisoned player dies then becomes healthy."
     },
     {
         "id": "lilmonsta",
@@ -1677,8 +1556,7 @@
                 "type": "reveal",
                 "name": "replace-character"
             }
-        ],
-        "flavor": "Step 1: Be cute. Step 2: World domination. Step 3: Bweakfast."
+        ]
     },
     {
         "id": "nodashii",
@@ -1692,8 +1570,7 @@
             "Poisoned"
         ],
         "setup": false,
-        "ability": "Each night*, choose a player: they die. Your 2 Townsfolk neighbors are poisoned.",
-        "flavor": "By the sins of Arnoch, I feel thy laden stench. By the curs-ed sun and her foul legion of tiny grinning gods, I corrupt thee. By the blessed night and the hidden depths of the horrid and unholy sea, I end thy squalid life upon this plane."
+        "ability": "Each night*, choose a player: they die. Your 2 Townsfolk neighbors are poisoned."
     },
     {
         "id": "imp",
@@ -1705,8 +1582,7 @@
             "Dead"
         ],
         "setup": false,
-        "ability": "Each night*, choose a player: they die. If you kill yourself this way, a Minion becomes the Imp.",
-        "flavor": "We must keep our wits sharp and our sword sharper. Evil walks among us, and will stop at nothing to destroy us good, simple folk, bringing our fine town to ruin. Trust no-one. But, if you must trust someone, trust me."
+        "ability": "Each night*, choose a player: they die. If you kill yourself this way, a Minion becomes the Imp."
     },
     {
         "id": "shabaloth",
@@ -1720,8 +1596,7 @@
             "Alive"
         ],
         "setup": false,
-        "ability": "Each night*, choose 2 players: they die. A dead player you chose last night might be regurgitated.",
-        "flavor": "Blarg f'taag nm mataan! No sho gumtha m'sik na yuuu. Fluuuuuuuuurg h-sikkkh."
+        "ability": "Each night*, choose 2 players: they die. A dead player you chose last night might be regurgitated."
     },
     {
         "id": "ojo",
@@ -1733,8 +1608,7 @@
             "Dead"
         ],
         "setup": false,
-        "ability": "Each night*, choose a character: they die. If they are not in play, the Storyteller chooses who dies.",
-        "flavor": "Like a bonfire on a moonless night… I see you, mortal."
+        "ability": "Each night*, choose a character: they die. If they are not in play, the Storyteller chooses who dies."
     },
     {
         "id": "kazali",
@@ -1747,8 +1621,7 @@
             "Dead"
         ],
         "setup": true,
-        "ability": "Each night*, choose a player: they die. [You choose which players are which Minions. -? to +? Outsiders]",
-        "flavor": "Gon(z)a7les6. Take cau8tun. The mech4an4ion is iNvert10d. E99ors insy6tum. Reco{7}fig."
+        "ability": "Each night*, choose a player: they die. [You choose which players are which Minions. -? to +? Outsiders]"
     },
     {
         "id": "po",
@@ -1763,8 +1636,7 @@
             "3 Attacks"
         ],
         "setup": false,
-        "ability": "Each night*, you may choose a player: they die. If your last choice was no-one, choose 3 players tonight.",
-        "flavor": "Would you like a flower? I'm so lonely."
+        "ability": "Each night*, you may choose a player: they die. If your last choice was no-one, choose 3 players tonight."
     },
     {
         "id": "zombuul",
@@ -1777,8 +1649,7 @@
             "Dead"
         ],
         "setup": false,
-        "ability": "Each night*, if no-one died today, choose a player: they die. The 1st time you die, you live but register as dead.",
-        "flavor": "I do not. Understand. Your ways. Fellow human. Show me. The dirt. Where the holy. Lay. Sleeping. I too. Must sleep. Soon."
+        "ability": "Each night*, if no-one died today, choose a player: they die. The 1st time you die, you live but register as dead."
     },
     {
         "id": "vigormortis",
@@ -1796,8 +1667,7 @@
             "Poisoned"
         ],
         "setup": true,
-        "ability": "Each night*, choose a player: they die. Minions you kill keep their ability & poison 1 Townsfolk neighbor. [-1 Outsider]",
-        "flavor": "All doors are one door. All keys are one key. All cups are one cup, but whosoever drinketh of the water that I give shall never thirst, but the water shall be in him a well springing up into everlasting life."
+        "ability": "Each night*, choose a player: they die. Minions you kill keep their ability & poison 1 Townsfolk neighbor. [-1 Outsider]"
     },
     {
         "id": "vortox",
@@ -1809,8 +1679,7 @@
             "Dead"
         ],
         "setup": false,
-        "ability": "Each night*, choose a player: they die. Townsfolk abilities yield false info. Each day, if no-one is executed, evil wins.",
-        "flavor": "Black is White. Right is Wrong. Left is Right. Up is Long. Down is Sight. Short is Blind. Follow me. Answers find."
+        "ability": "Each night*, choose a player: they die. Townsfolk abilities yield false info. Each day, if no-one is executed, evil wins."
     },
     {
         "id": "legion",
@@ -1829,8 +1698,7 @@
                 "type": "selection",
                 "name": "bag-duplicate"
             }
-        ],
-        "flavor": "We are the chill wind on a winter’s day. We are the shadow in the moonless night. We are the poison in your tea and the whisper in your ear. We are everywhere."
+        ]
     },
     {
         "id": "fanggu",
@@ -1843,8 +1711,7 @@
             "Once"
         ],
         "setup": true,
-        "ability": "Each night*, choose a player: they die. The 1st Outsider this kills becomes an evil Fang Gu & you die instead. [+1 Outsider]",
-        "flavor": "Your walls and your weapons are but smoke in dreams."
+        "ability": "Each night*, choose a player: they die. The 1st Outsider this kills becomes an evil Fang Gu & you die instead. [+1 Outsider]"
     },
     {
         "id": "lordoftyphon",
@@ -1857,8 +1724,7 @@
             "Dead"
         ],
         "setup": true,
-        "ability": "Each night*, choose a player: they die. [Evil characters are in a line. You are in the middle. +1 Minion. -? to +? Outsiders]",
-        "flavor": "In the shadowed and forgotten corners of the cosmos, where the stars whisper secrets to the void, lies a truth so profound that the merest glimpse of it unravels the sanity of mortal minds."
+        "ability": "Each night*, choose a player: they die. [Evil characters are in a line. You are in the middle. +1 Minion. -? to +? Outsiders]"
     },
     {
         "id": "lleech",
@@ -1872,8 +1738,7 @@
             "Poisoned"
         ],
         "setup": false,
-        "ability": "Each night*, choose a player: they die. You start by choosing a player: they are poisoned. You die if & only if they are dead.",
-        "flavor": "Tasty, tasty, tasty, tasty, tasty, tasty, tasty, tasty brai- I mean pie! Yes. Tasty pie. That’s what I meant to say."
+        "ability": "Each night*, choose a player: they die. You start by choosing a player: they are poisoned. You die if & only if they are dead."
     },
     {
         "id": "alhadikhia",
@@ -1887,8 +1752,7 @@
             "3"
         ],
         "setup": false,
-        "ability": "Each night*, you may choose 3 players (all players learn who): each silently chooses to live or die, but if all live, all die.",
-        "flavor": "Alsukut min dhahab."
+        "ability": "Each night*, you may choose 3 players (all players learn who): each silently chooses to live or die, but if all live, all die."
     },
     {
         "id": "riot",
@@ -1902,8 +1766,7 @@
             "Day 3"
         ],
         "setup": false,
-        "ability": "On day 3, Minions become Riot & nominees die but nominate an alive player immediately. This must happen.",
-        "flavor": "Larga vida a la revolución! Mi revolucion!"
+        "ability": "On day 3, Minions become Riot & nominees die but nominate an alive player immediately. This must happen."
     },
     {
         "id": "leviathan",
@@ -1921,8 +1784,7 @@
             "Good Player Executed"
         ],
         "setup": false,
-        "ability": "If more than 1 good player is executed, evil wins. All players know you are in play. After day 5, evil wins.",
-        "flavor": "To the last, I grapple with thee. From Hell’s heart, I stab at thee. For hate’s sake, I spit my last breath at thee."
+        "ability": "If more than 1 good player is executed, evil wins. All players know you are in play. After day 5, evil wins."
     },
     {
         "id": "thief",
@@ -1942,8 +1804,7 @@
                 "name": "multiplier",
                 "value": -1
             }
-        ],
-        "flavor": "I ain't done nuffink. I weren't even in dat alley last night! It weren't me what stole Mayor Bruno's briefcase wiv all dem fancy dockoments innit. Besides, it was too 'eavy to carry far."
+        ]
     },
     {
         "id": "bureaucrat",
@@ -1963,8 +1824,7 @@
                 "name": "multiplier",
                 "value": 3
             }
-        ],
-        "flavor": "Sign here please. And here. And here. Aaaaaaaaand here. This should all be sorted and tallied by the end of the day, assuming everyone's signatures are legible. We haven't had a mix-up in the paperwork for ages. Yesterday noon, if memory serves..."
+        ]
     },
     {
         "id": "barista",
@@ -1980,8 +1840,7 @@
             "?"
         ],
         "setup": false,
-        "ability": "Each night, until dusk, 1) a player becomes sober, healthy & gets true info, or 2) their ability works twice. They learn which.",
-        "flavor": "A cup of coffee with no cream, Monsieur? I’m terribly sorry, but we’re fresh out of cream — how about with no milk?"
+        "ability": "Each night, until dusk, 1) a player becomes sober, healthy & gets true info, or 2) their ability works twice. They learn which."
     },
     {
         "id": "harlot",
@@ -1994,8 +1853,7 @@
             "Dead"
         ],
         "setup": false,
-        "ability": "Each night*, choose a living player: if they agree, you learn their character, but you both might die.",
-        "flavor": "Enchanté, Sailor. You look like you need someone to really listen to your troubles. I'm a good listener. Very, very good."
+        "ability": "Each night*, choose a living player: if they agree, you learn their character, but you both might die."
     },
     {
         "id": "butcher",
@@ -2004,8 +1862,7 @@
         "team": "traveller",
         "reminders": [],
         "setup": false,
-        "ability": "Each day, after the 1st execution, you may nominate again.",
-        "flavor": "It tastes like chicken. More please."
+        "ability": "Each day, after the 1st execution, you may nominate again."
     },
     {
         "id": "cacklejack",
@@ -2017,8 +1874,7 @@
             "Not Me"
         ],
         "setup": false,
-        "ability": "Each day, choose a player: a different player changes character tonight.",
-        "flavor": "Wire α To wire β. LigHt oN. BuZZer off. GAzOinks! Arms STra1ght. FingER 2 nose. hOooLd stiLL. BoiNgo-banGo! Ha-ha-ha!"
+        "ability": "Each day, choose a player: a different player changes character tonight."
     },
     {
         "id": "gunslinger",
@@ -2027,8 +1883,7 @@
         "team": "traveller",
         "reminders": [],
         "setup": false,
-        "ability": "Each day, after the 1st vote has been tallied, you may choose a player that voted: they die.",
-        "flavor": "It's time someone took matters into their own hands. That someone... is me."
+        "ability": "Each day, after the 1st vote has been tallied, you may choose a player that voted: they die."
     },
     {
         "id": "matron",
@@ -2037,8 +1892,7 @@
         "team": "traveller",
         "reminders": [],
         "setup": false,
-        "ability": "Each day, you may choose up to 3 sets of 2 players to swap seats. Players may not leave their seats to talk in private.",
-        "flavor": "Miss Featherbottom, be quiet. Master Rutherford, a teacup needs just the four fingers, please. I know you are a father of nine, but age, or lack there-of as the case may be, is never an excuse for poor manners."
+        "ability": "Each day, you may choose up to 3 sets of 2 players to swap seats. Players may not leave their seats to talk in private."
     },
     {
         "id": "gangster",
@@ -2047,8 +1901,7 @@
         "team": "traveller",
         "reminders": [],
         "setup": false,
-        "ability": "Once per day, you may choose to kill an alive neighbor, if your other alive neighbor agrees.",
-        "flavor": "I like your shoes. It would be such a shame if you had a little accident, and they got ruined. Now that you mention it, I like your cufflinks too."
+        "ability": "Once per day, you may choose to kill an alive neighbor, if your other alive neighbor agrees."
     },
     {
         "id": "bonecollector",
@@ -2061,8 +1914,7 @@
             "Has Ability"
         ],
         "setup": false,
-        "ability": "Once per game, at night*, choose a dead player: they regain their ability until dusk.",
-        "flavor": "I collect many things. Hair. Teeth. Clothes. Fragments of poems. The dreams of lost lovers. My secret arts are not for you to know but my fee is a mere pittance. Bring me the blood of a noblewoman who died of heartbreak under a full moon, and you shall have your answers."
+        "ability": "Once per game, at night*, choose a dead player: they regain their ability until dusk."
     },
     {
         "id": "judge",
@@ -2073,8 +1925,7 @@
             "No Ability"
         ],
         "setup": false,
-        "ability": "Once per game, if another player nominated, you may choose to force the current execution to pass or fail.",
-        "flavor": "I find the defendant guilty of the crimes of murder, fraud, arson, larceny, impersonating an officer of the law, practicing medicine without a license, slander, regicide, and littering."
+        "ability": "Once per game, if another player nominated, you may choose to force the current execution to pass or fail."
     },
     {
         "id": "apprentice",
@@ -2093,8 +1944,7 @@
                 "name": "grimoire",
                 "time": "night"
             }
-        ],
-        "flavor": "For years have I traveled, studying the ways of The Craft. Which craft, you ask? Simply that of the simple folk. Nothing to worry about. Not yet."
+        ]
     },
     {
         "id": "beggar",
@@ -2103,8 +1953,7 @@
         "team": "traveller",
         "reminders": [],
         "setup": false,
-        "ability": "You must use a vote token to vote. If a dead player gives you theirs, you learn their alignment. You are sober & healthy.",
-        "flavor": "Alms for the poor, good Sir? Spare a coin, Madam? Thank you. God bless! You're a right kind soul and no mistake! I'll have some swanky nosh tonight, I will!"
+        "ability": "You must use a vote token to vote. If a dead player gives you theirs, you learn their alignment. You are sober & healthy."
     },
     {
         "id": "deviant",
@@ -2113,8 +1962,7 @@
         "team": "traveller",
         "reminders": [],
         "setup": false,
-        "ability": "If you were funny today, you cannot die by exile.",
-        "flavor": "Twas the lady's quip, forsooth."
+        "ability": "If you were funny today, you cannot die by exile."
     },
     {
         "id": "scapegoat",
@@ -2123,8 +1971,7 @@
         "team": "traveller",
         "reminders": [],
         "setup": false,
-        "ability": "If a player of your alignment is executed, you might be executed instead.",
-        "flavor": "Good evening! Thank you for inviting me to the ball. I'm not from around here, but you sure seem like a friendly bunch, by golly. I'm sure we'll get along just dandy. What's all that rope for?"
+        "ability": "If a player of your alignment is executed, you might be executed instead."
     },
     {
         "id": "gnome",
@@ -2135,8 +1982,7 @@
             "Amigo"
         ],
         "setup": false,
-        "ability": "All players start knowing a player of your alignment. You may choose to kill anyone who nominates them.",
-        "flavor": "Four the score or seven beers, no shows are goes for me and my. A prank to crack the cranks and planks o’ the floor foundation length, so incontravertabubbilly mini. The large essays down streams of joyse, no greater than is scene, not inherdt. Ha-urrumph."
+        "ability": "All players start knowing a player of your alignment. You may choose to kill anyone who nominates them."
     },
     {
         "id": "bishop",
@@ -2148,8 +1994,7 @@
             "Nominate Evil"
         ],
         "setup": false,
-        "ability": "Only the Storyteller can nominate. At least 1 opposing player must be nominated each day.",
-        "flavor": "In nomine Patris, et Filii, et Spiritus Sancti… Nos mos Dei. Deus vult de nobis."
+        "ability": "Only the Storyteller can nominate. At least 1 opposing player must be nominated each day."
     },
     {
         "id": "voudon",
@@ -2158,8 +2003,7 @@
         "team": "traveller",
         "reminders": [],
         "setup": false,
-        "ability": "Only you & the dead can vote. They don't need a vote token to do so. A 50% majority isn't required.",
-        "flavor": "Bien venu. Sit down. Breathe deep. Enter the land of the dead. See with their eyes. Speak with their voice. Yon sel lang se janm ase."
+        "ability": "Only you & the dead can vote. They don't need a vote token to do so. A 50% majority isn't required."
     },
     {
         "id": "angel",
@@ -2173,8 +2017,7 @@
         "name": "Angel",
         "team": "fabled",
         "edition": "fabled",
-        "ability": "Something bad might happen to whoever is most responsible for the death of a new player.",
-        "flavor": "Let those who are without sin dare to raise their hand to my chosen, for I shall strike such fools down with the fury and righteousness of a thousand storms."
+        "ability": "Something bad might happen to whoever is most responsible for the death of a new player."
     },
     {
         "id": "buddhist",
@@ -2184,8 +2027,7 @@
         "name": "Buddhist",
         "team": "fabled",
         "edition": "fabled",
-        "ability": "For the first 2 minutes of each day, veteran players may not talk.",
-        "flavor": "You throw thorns. Falling in my silence, they become flowers."
+        "ability": "For the first 2 minutes of each day, veteran players may not talk."
     },
     {
         "id": "deusexfiasco",
@@ -2196,8 +2038,7 @@
         "name": "Deus ex Fiasco",
         "team": "fabled",
         "edition": "carousel",
-        "ability": "At least once per game, the Storyteller will make a mistake, correct it, and publicly admit to it.",
-        "flavor": "It's not a bug, it's a feature. It's not an error, it's a tweak. It's not broken, it's quirky."
+        "ability": "At least once per game, the Storyteller will make a mistake, correct it, and publicly admit to it."
     },
     {
         "id": "djinn",
@@ -2206,8 +2047,7 @@
         "name": "Djinn",
         "team": "fabled",
         "edition": "fabled",
-        "ability": "Use the Djinn's special rule. All players know what it is.",
-        "flavor": "نحن لسنا هنا. انت لست حقيقي. كل شيء هو وهم. أسئلتك هي جبل نار في يوم صافٍ."
+        "ability": "Use the Djinn's special rule. All players know what it is."
     },
     {
         "id": "doomsayer",
@@ -2216,8 +2056,7 @@
         "name": "Doomsayer",
         "team": "fabled",
         "edition": "fabled",
-        "ability": "If 4 or more players live, each living player may publicly choose (once per game) that a player of their own alignment dies.",
-        "flavor": "And on the Seventh Day, there shall be a great flood and a pestilence upon the People of the Village of the Ravens! The dead shall rise and the living shall repent! O Woe! O Unholy day! Only by great sacrifice shall they prevail! So sayeth the Sages of Nostros and so sayeth I."
+        "ability": "If 4 or more players live, each living player may publicly choose (once per game) that a player of their own alignment dies."
     },
     {
         "id": "duchess",
@@ -2231,8 +2070,7 @@
         "name": "Duchess",
         "team": "fabled",
         "edition": "fabled",
-        "ability": "Each day, 3 players may choose to visit you. At night*, each visitor learns how many visitors are evil, but 1 gets false info.",
-        "flavor": "We shall entertain between the hours of 6 and 7 precisely. Tea at 6:15. Scones at 6:45. Do not be late. Formal wear applies, as always."
+        "ability": "Each day, 3 players may choose to visit you. At night*, each visitor learns how many visitors are evil, but 1 gets false info."
     },
     {
         "id": "ferryman",
@@ -2248,8 +2086,7 @@
                 "type": "ability",
                 "time": "day"
             }
-        ],
-        "flavor": "When righteous dreams come, they have the weight of truth."
+        ]
     },
     {
         "id": "fibbin",
@@ -2260,8 +2097,7 @@
         "name": "Fibbin",
         "team": "fabled",
         "edition": "fabled",
-        "ability": "Once per game, 1 good player might get incorrect information.",
-        "flavor": "Tee-hee-hee. Tee. Hee. Hee."
+        "ability": "Once per game, 1 good player might get incorrect information."
     },
     {
         "id": "fiddler",
@@ -2277,8 +2113,7 @@
                 "type": "ability",
                 "time": "day"
             }
-        ],
-        "flavor": "I'll wager mi lyef ye cannae best me in a fiddle contest, ye boss-eyed snook! We'll go out on the lash, get the pub jammers an' have a right craic. I'll be layin' ma boots into ya come mornin' ye rumbly muppet."
+        ]
     },
     {
         "id": "hellslibrarian",
@@ -2289,8 +2124,7 @@
         "name": "Hell's Librarian",
         "team": "fabled",
         "edition": "fabled",
-        "ability": "Something bad might happen to whoever talks when the Storyteller has asked for silence.",
-        "flavor": "Shhhhhh. Please be quiet. It is best not to disturb the Librarian. I've heard it has a temper."
+        "ability": "Something bad might happen to whoever talks when the Storyteller has asked for silence."
     },
     {
         "id": "revolutionary",
@@ -2303,8 +2137,7 @@
         "name": "Revolutionary",
         "team": "fabled",
         "edition": "fabled",
-        "ability": "2 neighboring players are known to be the same alignment. Once per game, 1 of them registers falsely.",
-        "flavor": "United we feigned. Divided, we stalled."
+        "ability": "2 neighboring players are known to be the same alignment. Once per game, 1 of them registers falsely."
     },
     {
         "id": "sentinel",
@@ -2313,8 +2146,7 @@
         "name": "Sentinel",
         "team": "fabled",
         "edition": "fabled",
-        "ability": "There might be 1 extra or 1 fewer Outsider in play.",
-        "flavor": "Name, please. Papers, please. Weapons, please."
+        "ability": "There might be 1 extra or 1 fewer Outsider in play."
     },
     {
         "id": "spiritofivory",
@@ -2325,8 +2157,7 @@
         "name": "Spirit of Ivory",
         "team": "fabled",
         "edition": "fabled",
-        "ability": "There can't be more than 1 extra evil player.",
-        "flavor": "The Wasteland calls. Bones rise to flesh, then fall to dust. The great spirit grows. The great spirit watches. The great spirit guides. The human listens, or the human is no more."
+        "ability": "There can't be more than 1 extra evil player."
     },
     {
         "id": "toymaker",
@@ -2339,8 +2170,7 @@
         "name": "Toymaker",
         "team": "fabled",
         "edition": "fabled",
-        "ability": "The Demon may choose not to attack & must do this at least once per game. Evil players get normal starting info.",
-        "flavor": "It buzzes! It walks down stairs! It keeps you warm at night! It tastes like sugar! The kiddies love it! Introducing... the brand new... Warm'o-buzzy-wuzzy-walk'a'bot-thingy-contraption! Fun for all ages!"
+        "ability": "The Demon may choose not to attack & must do this at least once per game. Evil players get normal starting info."
     },
     {
         "id": "bigwig",
@@ -2351,8 +2181,7 @@
         "name": "Big Wig",
         "team": "loric",
         "edition": "loric",
-        "ability": "Each nominee chooses a player: until voting, only they may speak & they are mad the nominee is good or they might die.",
-        "flavor": "Vanity asks ‘Is it popular?’ Cowardice asks ‘Is it safe?’ Conscience asks ‘Is it right?’ Who among us will ask: ‘Is it true?’"
+        "ability": "Each nominee chooses a player: until voting, only they may speak & they are mad the nominee is good or they might die."
     },
     {
         "id": "bootlegger",
@@ -2364,8 +2193,7 @@
         "name": "Bootlegger",
         "team": "loric",
         "edition": "loric",
-        "ability": "This script has homebrew characters or rules.",
-        "flavor": "When I was born, I was named ‘Homebrewy McHomebrewface’, like my father before me. A respectable name, for a dignified age."
+        "ability": "This script has homebrew characters or rules."
     },
     {
         "id": "gardener",
@@ -2381,8 +2209,7 @@
                 "type": "ability",
                 "time": "pregame"
             }
-        ],
-        "flavor": "When sophistry becomes stupidity and hypocrisy cruelty, retreat to the garden. The final love of old men is flowers and stones."
+        ]
     },
     {
         "id": "godofug",
@@ -2394,7 +2221,6 @@
         "team": "loric",
         "edition": "loric",
         "ability": "One Ug hat. When wear Ug hat, must speak one sound at a time but vote twice. If fail, pass Ug hat.",
-        "flavor": "Blessed are my children, for they see the beauty in simple things.",
         "special": [
             {
                 "type": "vote",
@@ -2414,8 +2240,7 @@
         "name": "Hindu",
         "team": "loric",
         "edition": "loric",
-        "ability": "The first 4 players to die are immediately reincarnated as Travellers of the same alignment.",
-        "flavor": "चत्वारो मृत्युमध्ये पतन्ति, चत्वारो यात्री पुनरुद्गताः। चत्वारो धर्मे स्थितचित्तवृत्तेः, चत्वार एषां न पुनः क्षयः॥"
+        "ability": "The first 4 players to die are immediately reincarnated as Travellers of the same alignment."
     },
     {
         "id": "knaves",
@@ -2424,8 +2249,7 @@
         "name": "Knaves",
         "team": "loric",
         "edition": "loric",
-        "ability": "There are 2 Storytellers: one lies & one tells the truth. Once per game, at dusk, they might switch.",
-        "flavor": "Every wall is a door. Every meal is a feast."
+        "ability": "There are 2 Storytellers: one lies & one tells the truth. Once per game, at dusk, they might switch."
     },
     {
         "id": "pope",
@@ -2435,7 +2259,6 @@
         "team": "loric",
         "edition": "loric",
         "ability": "There are duplicate good characters in play. They might also be bluffs.",
-        "flavor": "...Pulcherrimae.",
         "special": [
             {
                 "type": "selection",
@@ -2457,8 +2280,7 @@
         "name": "Storm Catcher",
         "team": "loric",
         "edition": "loric",
-        "ability": "Name a good character. If in play, they can only die by execution, but evil players learn which player it is.",
-        "flavor": "At dawn, the temple’s long shadow creeps to the fountain. At dusk, the obelisk blocks the red glare, cooling warm water under the archway. All lines converge here. A storm is coming, and this, this pebbled and lush and holy place between the apple trees, is the eye."
+        "ability": "Name a good character. If in play, they can only die by execution, but evil players learn which player it is."
     },
     {
         "id": "tor",
@@ -2469,8 +2291,7 @@
         "name": "Tor",
         "team": "loric",
         "edition": "loric",
-        "ability": "Players don't know their character or alignment. They learn them when they die.",
-        "flavor": "With thunder as my voice and lightning as my blade, I, the eternal guardian, feast upon the fools who dare approach the forbidden gate. Behold, my sacred goal! To purge the beetle from the belly of the rocky earth, to ensnare it in a net of stars, on the hilltop where heaven meets earth."
+        "ability": "Players don't know their character or alignment. They learn them when they die."
     },
     {
         "id": "ventriloquist",
@@ -2481,8 +2302,7 @@
         "name": "Ventriloquist",
         "team": "loric",
         "edition": "loric",
-        "ability": "If a player is mad as a fresh character during their nomination, they might not die if executed today.",
-        "flavor": "Well, folks, gather ‘round! This here’s my pal Charlie, and he’s got a mouth on him that’d make a mule blush. But don’t worry folks, I do all the talkin’... or do I?"
+        "ability": "If a player is mad as a fresh character during their nomination, they might not die if executed today."
     },
     {
         "id": "zenomancer",
@@ -2495,7 +2315,6 @@
         "name": "Zenomancer",
         "team": "loric",
         "edition": "loric",
-        "ability": "One or more players each have a goal. When achieved, that player learns a piece of true info.",
-        "flavor": "The universe is a verb not a noun, they say, and it is turtles, turtles all the way down. Turtles all the way down, my friend, turtles all the way down."
+        "ability": "One or more players each have a goal. When achieved, that player learns a piece of true info."
     }
 ]

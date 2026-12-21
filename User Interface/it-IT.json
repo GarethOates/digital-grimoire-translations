@@ -520,17 +520,8 @@
     "setup": {
         "marionette_adjacency_warning": "Configurazione non valida: la Marionetta deve essere posizionata accanto al Demone. Il Demone è attualmente tra gli altri due Seguaci.",
         "layout_help": "Scegli la forma della disposizione dei posti.\nPuò essere modificata manualmente in seguito.",
-        "choose_script": "Scegli il Copione",
+        "choose_script": "Carica i Tuoi Ruoli",
         "players": "{count} Giocatori",
-        "trouble_brewing": "Trouble Brewing",
-        "trouble_brewing_desc": "Il copione originale. Perfetto per i principianti.",
-        "recommended": "Consigliato",
-        "bad_moon_rising": "Bad Moon Rising",
-        "bad_moon_rising_desc": "Include meccaniche di morte e resurrezione.",
-        "sects_and_violets": "Sects and Violets",
-        "sects_and_violets_desc": "Copione avanzato con follia e caos informativo.",
-        "custom_scripts": "Copioni Personalizzati",
-        "custom_scripts_desc": "Cerca copioni sperimentali dalla comunità.",
         "select_random_roles": "Seleziona Ruoli Casuali",
         "shuffle_roles": "Mescola i Ruoli",
         "travellers_to_show": "Viaggiatori da mostrare",
@@ -593,7 +584,7 @@
         "add_all_reminders": "Aggiungi Tutti i Promemoria",
         "show_role_details": "Mostra Dettagli Ruolo",
         "hide_role_details": "Nascondi Dettagli Ruolo",
-        "show_spy_view": "Mostra Vista Spia",
+        "show_spy_view": "Mostra Vista Grimorio",
         "lock_tokens": "Blocca Gettoni",
         "unlock_tokens": "Sblocca Gettoni",
         "spy_put_seat_at_bottom": "Metti un posto in basso",
@@ -671,8 +662,8 @@
         "start_passing": "Inizia a passare",
         "pass_to": "Passa il dispositivo a",
         "draw_my_character": "Pesca il mio ruolo",
-        "hand_back": "Restituisci il dispositivo al Narratore",
-        "storyteller_unlock": "Sono il Narratore",
+        "hand_back": "Restituisci il dispositivo al Master",
+        "storyteller_unlock": "Sono il Master",
         "public_offer": "Il gettone {role} è nel sacchetto. Lo vuoi?",
         "take_it": "Prendilo",
         "draw_another": "Pescane un altro",
@@ -713,7 +704,7 @@
         "edit_night_icons": "Modifica Icone Ordine Notte...",
         "seat": "Posto",
         "no_timer": "Nessun timer attivo",
-        "timer_hint": "Il timer apparirà quando il Narratore ne avvia uno",
+        "timer_hint": "Il timer apparirà quando il Master ne avvia uno",
         "timer_title": "Timer: {mode} - {time}",
         "countdown": "Conto alla rovescia",
         "hours_short": "h",
@@ -804,7 +795,7 @@
         "skip_dead": "Salta i Morti"
     },
     "lock": {
-        "title": "Blocco Narratore",
+        "title": "Blocco Master",
         "description": "Richiede un PIN a 4 cifre prima che il Grimorio possa essere rivelato. Questo PIN è usato anche per la modalità Pass & Play.",
         "arm": "Avvia Pass & Play",
         "exit": "Esci da Pass & Play",
@@ -812,13 +803,13 @@
         "enrol_pin_confirm": "Conferma il tuo PIN",
         "enrol_pin_mismatch": "I PIN non corrispondono",
         "change_pin": "Cambia PIN",
-        "unlock_title": "Solo Narratore",
+        "unlock_title": "Solo Master",
         "unlock_pin_prompt": "Inserisci il tuo PIN a 4 cifre",
         "check_pin_prompt": "Inserisci il tuo PIN per verificare di ricordarlo",
         "unlock_pin_wrong": "PIN errato",
         "backspace": "Cancella indietro",
         "unlock_throttled": "Troppi tentativi. Riprova tra {seconds} s.",
-        "reset_hint": "Hai dimenticato il PIN? Disattiva il Blocco Narratore nelle Impostazioni."
+        "reset_hint": "Hai dimenticato il PIN? Disattiva il Blocco Master nelle Impostazioni."
     },
     "notifications": {
         "nominated": "{player} il {role} è stato nominato",
@@ -832,17 +823,21 @@
             "player_chosen": "{player}, con il promemoria {reminder} del {role}, è stato scelto di notte"
         }
     },
+    "teams": {
+        "townsfolk": "Abitanti",
+        "outsider": "Reietti",
+        "minion": "Scagnozzi",
+        "demon": "Furfanti",
+        "traveller": "Visitatori",
+        "fabled": "Aiutanti",
+        "loric": "Comparse"
+    },
     "splash": {
         "question": "Stai conducendo la partita o ci stai giocando?",
-        "storyteller": "Narratore",
+        "storyteller": "Master",
         "storyteller_hint": "Prepara e conduci la partita",
         "player_hint": "Unisciti a una città, consulta il copione e l'ordine della notte",
         "town_hint": "Mostra la Città su una TV perché tutti la vedano",
-        "youtube": "Guarda su YouTube",
-        "video_setup_title": "Configurazione rapida - Trouble Brewing",
-        "video_setup_description": "Avvia una partita di Trouble Brewing con 7 giocatori, dall'assegnazione dei nomi all'aggiunta dei promemoria.",
-        "video_quick_actions_title": "Azioni rapide",
-        "video_quick_actions_description": "Tocca due volte un giocatore per segnarlo come morto, e ancora una volta per usare il suo voto fantasma.",
         "donation": "Se apprezzi il lavoro svolto su questo strumento, le",
         "donation_link": "donazioni",
         "donation_thanks": "sono molto gradite. Grazie."
@@ -880,8 +875,8 @@
                 "body": "Tocca i ruoli per metterli nel sacchetto. I contatori mostrano ciò che serve per questo numero di giocatori."
             },
             "npcs": {
-                "title": "Viaggiatori, Fiabeschi e Folklorici",
-                "body": "Aggiungi Viaggiatori per i giocatori che arrivano tardi o se ne vanno presto, e i Fiabeschi o i Folklorici usati in questa partita."
+                "title": "{traveller}, {fabled} e {loric}",
+                "body": "Aggiungi da {traveller} i giocatori che arrivano tardi o se ne vanno presto, e quelli che questa partita usa da {fabled} o {loric}."
             },
             "start_setup": {
                 "title": "Inizia",
@@ -956,11 +951,11 @@
         "grimoire": {
             "good_player": {
                 "title": "Un giocatore buono",
-                "body": "Tocca un giocatore per aprire il suo menu. Trascina per spostarlo. L'illustrazione blu di questo giocatore mostra che è nella squadra dei buoni. Durante la partita, un bordo verde acqua segna un Emarginato."
+                "body": "Tocca un giocatore per aprire il suo menu. Trascina per spostarlo. L'illustrazione blu di questo giocatore mostra che è nella squadra dei buoni. Durante la partita, un bordo verde acqua segna uno del gruppo {outsider}."
             },
             "evil_player": {
                 "title": "Un giocatore malvagio",
-                "body": "L'illustrazione rossa di questo giocatore mostra che è nella squadra dei malvagi. Durante la partita, un bordo rosso scuro segna il Demone."
+                "body": "L'illustrazione rossa di questo giocatore mostra che è nella squadra dei malvagi. Durante la partita, un bordo rosso scuro segna uno del gruppo {demon}."
             },
             "seat_menu": {
                 "title": "Menu del giocatore",
@@ -979,7 +974,7 @@
             },
             "view": {
                 "title": "Vista",
-                "body": "Riordina i Giocatori (scegli una disposizione e trascina i giocatori in ordine), apri la Vista Spia, leggi la cronologia della partita o cambia lo sfondo."
+                "body": "Riordina i Giocatori (scegli una disposizione e trascina i giocatori in ordine), apri la Vista Grimorio, leggi la cronologia della partita o cambia lo sfondo."
             },
             "town": {
                 "title": "Città",
@@ -1007,11 +1002,11 @@
                 "body": "Riproduci i tuoi file musicali in sottofondo. Aggiungi anche effetti sonori e impostali perché partano quando il timer arriva a 1:00, 0:30 o 0:00."
             },
             "gr_type_icons": {
-                "body": "Tieni premuto per mostrare su ogni gettone una lettera con il suo tipo: Cittadino, Emarginato, Seguace o Demone."
+                "body": "Tieni premuto per mostrare su ogni gettone una lettera con il suo tipo: {townsfolk}, {outsider}, {minion} o {demon}."
             },
             "town_composition": {
                 "title": "Composizione della città",
-                "body": "Il nome del copione, poi quanti Cittadini, Emarginati, Seguaci e Demoni dovrebbe avere questo numero di giocatori, ognuno nel suo colore. Su schermi più piccoli, tocca il banner per vederli."
+                "body": "Il nome del copione, poi quanti di ogni gruppo dovrebbe avere questo numero di giocatori, ognuno nel suo colore: {townsfolk}, {outsider}, {minion} e {demon}. Su schermi più piccoli, tocca il banner per vederli."
             },
             "town_state": {
                 "title": "Stato della città",
@@ -1097,7 +1092,7 @@
         },
         "account": {
             "usr_stats": {
-                "body": "Il tuo storico da Narratore: partite condotte, quanto spesso vince ogni squadra, i tuoi copioni e ruoli più giocati. Una partita viene conteggiata quando arriva nel Grimorio, e il vincitore viene aggiunto quando termini la partita. Puoi anche importare le partite che hai condotto da un'esportazione di Clocktracker."
+                "body": "Il tuo storico da Master: partite condotte, quanto spesso vince ogni squadra, i tuoi copioni e ruoli più giocati. Una partita viene conteggiata quando arriva nel Grimorio, e il vincitore viene aggiunto quando termini la partita. Puoi anche importare le partite che hai condotto da un'esportazione di Clocktracker."
             },
             "usr_favourites": {
                 "body": "I copioni a cui hai messo la stella nella schermata di preparazione. Tocca un copione per caricarlo. Aggiungi tag colorati per ordinarli, poi tocca un tag per filtrare l'elenco."
@@ -1139,14 +1134,14 @@
         "import_prompt": "Hai già condotto partite? Importa il CSV esportato da Clocktracker.",
         "import": "Importa da Clocktracker",
         "imported": "{count} partite importate da Clocktracker.",
-        "import_none": "Questo file non contiene partite che hai condotto come Narratore.",
+        "import_none": "Questo file non contiene partite che hai condotto come Master.",
         "import_failed": "Impossibile importare questo file. Usa il CSV esattamente come lo ha esportato Clocktracker."
     },
     "chat": {
         "title": "Chat",
         "placeholder": "Scrivi un messaggio",
         "empty": "Ancora nessun messaggio",
-        "storyteller_named": "ST {name}",
+        "storyteller_named": "Master {name}",
         "global": "Globale",
         "whispers": "Sussurri",
         "whisper_read_only": "Puoi leggere i sussurri ma non scriverci."

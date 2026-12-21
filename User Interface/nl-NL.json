@@ -520,17 +520,8 @@
     "setup": {
         "marionette_adjacency_warning": "Ongeldige setup: de Marionette moet naast de Demon zitten. De Demon bevindt zich momenteel tussen de andere twee Handlangers.",
         "layout_help": "Kies de vorm van de zitopstelling.\nDeze kan later handmatig worden aangepast.",
-        "choose_script": "Kies je script",
+        "choose_script": "Laad je rollen",
         "players": "{count} spelers",
-        "trouble_brewing": "Trouble Brewing",
-        "trouble_brewing_desc": "Het originele script. Perfect voor beginners die het spel leren.",
-        "recommended": "Aanbevolen",
-        "bad_moon_rising": "Bad Moon Rising",
-        "bad_moon_rising_desc": "Met dood- en opstandingsmechanieken.",
-        "sects_and_violets": "Sects and Violets",
-        "sects_and_violets_desc": "Gevorderd script met waanzin en informatie-chaos.",
-        "custom_scripts": "Aangepaste scripts",
-        "custom_scripts_desc": "Zoek naar experimentele scripts uit de community.",
         "select_random_roles": "Willekeurige rollen selecteren",
         "shuffle_roles": "Rollen schudden",
         "travellers_to_show": "Reizigers tonen",
@@ -593,7 +584,7 @@
         "add_all_reminders": "Alle herinneringen toevoegen",
         "show_role_details": "Roldetails tonen",
         "hide_role_details": "Roldetails verbergen",
-        "show_spy_view": "Spionweergave tonen",
+        "show_spy_view": "Grimoire-weergave tonen",
         "lock_tokens": "Tokens vergrendelen",
         "unlock_tokens": "Tokens ontgrendelen",
         "spy_put_seat_at_bottom": "Zet een plaats onderaan",
@@ -671,8 +662,8 @@
         "start_passing": "Beginnen met doorgeven",
         "pass_to": "Apparaat doorgeven aan",
         "draw_my_character": "Mijn rol trekken",
-        "hand_back": "Geef het apparaat terug aan de Verteller",
-        "storyteller_unlock": "Ik ben de Verteller",
+        "hand_back": "Geef het apparaat terug aan de Spelleider",
+        "storyteller_unlock": "Ik ben de Spelleider",
         "public_offer": "De token {role} zit in de zak. Wil je die hebben?",
         "take_it": "Nemen",
         "draw_another": "Trek een andere",
@@ -713,7 +704,7 @@
         "edit_night_icons": "Nachtvolgorde-iconen bewerken...",
         "seat": "Plaats",
         "no_timer": "Geen timer actief",
-        "timer_hint": "De timer verschijnt zodra de Verteller er een start",
+        "timer_hint": "De timer verschijnt zodra de Spelleider er een start",
         "timer_title": "Timer: {mode} - {time}",
         "countdown": "Aftellen",
         "hours_short": "u",
@@ -804,7 +795,7 @@
         "skip_dead": "Doden overslaan"
     },
     "lock": {
-        "title": "Vertellersvergrendeling",
+        "title": "Spelleidervergrendeling",
         "description": "Vereist een pincode van 4 cijfers voordat het Grimoire getoond kan worden. Deze pincode wordt ook gebruikt voor de Pass & Play-modus.",
         "arm": "Start Pass & Play",
         "exit": "Verlaat Pass & Play",
@@ -812,13 +803,13 @@
         "enrol_pin_confirm": "Bevestig je pincode",
         "enrol_pin_mismatch": "Deze pincodes komen niet overeen",
         "change_pin": "Pincode wijzigen",
-        "unlock_title": "Alleen voor de Verteller",
+        "unlock_title": "Alleen voor de Spelleider",
         "unlock_pin_prompt": "Voer je pincode van 4 cijfers in",
         "check_pin_prompt": "Voer je pincode in om te controleren of je hem nog weet",
         "unlock_pin_wrong": "Onjuiste pincode",
         "backspace": "Backspace",
         "unlock_throttled": "Te veel pogingen. Probeer het over {seconds} s opnieuw.",
-        "reset_hint": "Pincode vergeten? Schakel Vertellersvergrendeling uit in Instellingen."
+        "reset_hint": "Pincode vergeten? Schakel Spelleidervergrendeling uit in Instellingen."
     },
     "notifications": {
         "nominated": "{player} de {role} is genomineerd",
@@ -832,17 +823,21 @@
             "player_chosen": "{player}, met de {reminder} van de {role}, is 's nachts gekozen"
         }
     },
+    "teams": {
+        "townsfolk": "Inwoners",
+        "outsider": "Verschoppelingen",
+        "minion": "Trawanten",
+        "demon": "Schurken",
+        "traveller": "Bezoekers",
+        "fabled": "Helpers",
+        "loric": "Figuranten"
+    },
     "splash": {
         "question": "Leid je het spel, of speel je mee?",
-        "storyteller": "Verteller",
+        "storyteller": "Spelleider",
         "storyteller_hint": "Stel het spel in en leid het",
         "player_hint": "Doe mee aan een stad, bekijk het script en de nachtvolgorde",
         "town_hint": "Toon de stad op een tv zodat iedereen hem kan zien",
-        "youtube": "Bekijk op YouTube",
-        "video_setup_title": "Snelle installatie - Trouble Brewing",
-        "video_setup_description": "Start een spel Trouble Brewing met 7 spelers, van het benoemen van spelers tot het toevoegen van herinneringen.",
-        "video_quick_actions_title": "Snelle acties",
-        "video_quick_actions_description": "Tik dubbel op een speler om hem als dood te markeren, en nogmaals om zijn geeststem te gebruiken.",
         "donation": "Als je het werk waardeert dat ik in deze tool heb gestoken, zijn",
         "donation_link": "donaties",
         "donation_thanks": "van harte welkom. Dank je wel."
@@ -880,8 +875,8 @@
                 "body": "Tik op rollen om ze in de zak te doen. De tellers laten zien wat dit aantal spelers nodig heeft."
             },
             "npcs": {
-                "title": "Reizigers, Legendarisch en Loric",
-                "body": "Voeg Reizigers toe voor spelers die later komen of eerder weggaan, en de Legendarische of Loric die dit spel gebruikt."
+                "title": "{traveller}, {fabled} en {loric}",
+                "body": "Voeg spelers toe die later komen of eerder weggaan (groep: {traveller}), en alle rollen uit de groepen {fabled} of {loric} die dit spel gebruikt."
             },
             "start_setup": {
                 "title": "Start",
@@ -956,11 +951,11 @@
         "grimoire": {
             "good_player": {
                 "title": "Een goede speler",
-                "body": "Tik op een speler om zijn menu te openen. Sleep om hem te verplaatsen. De blauwe afbeelding van deze speler laat zien dat hij in het goede team zit. Tijdens het spel markeert een blauwgroene rand een Buitenstaander."
+                "body": "Tik op een speler om zijn menu te openen. Sleep om hem te verplaatsen. De blauwe afbeelding van deze speler laat zien dat hij in het goede team zit. Tijdens het spel markeert een blauwgroene rand een rol uit de groep: {outsider}."
             },
             "evil_player": {
                 "title": "Een kwade speler",
-                "body": "De rode afbeelding van deze speler laat zien dat hij in het kwade team zit. Tijdens het spel markeert een donkerrode rand de Demon."
+                "body": "De rode afbeelding van deze speler laat zien dat hij in het kwade team zit. Tijdens het spel markeert een donkerrode rand een rol uit de groep: {demon}."
             },
             "seat_menu": {
                 "title": "Spelersmenu",
@@ -979,7 +974,7 @@
             },
             "view": {
                 "title": "Weergave",
-                "body": "Spelers herschikken (kies een indeling en sleep spelers op volgorde), open de Spionweergave, lees de spelgeschiedenis of wijzig de achtergrond."
+                "body": "Spelers herschikken (kies een indeling en sleep spelers op volgorde), open de Grimoire-weergave, lees de spelgeschiedenis of wijzig de achtergrond."
             },
             "town": {
                 "title": "Stad",
@@ -1007,11 +1002,11 @@
                 "body": "Speel je eigen muziekbestanden op de achtergrond af. Voeg ook geluidseffecten toe en laat ze afspelen wanneer de timer 1:00, 0:30 of 0:00 bereikt."
             },
             "gr_type_icons": {
-                "body": "Houd dit ingedrukt om op elke token een letter voor het type te tonen: Dorpeling, Buitenstaander, Handlanger of Demon."
+                "body": "Houd dit ingedrukt om op elke token een letter voor het type te tonen: {townsfolk}, {outsider}, {minion} of {demon}."
             },
             "town_composition": {
                 "title": "Samenstelling van de stad",
-                "body": "De naam van het script, dan hoeveel Dorpelingen, Buitenstaanders, Handlangers en Demonen dit aantal spelers zou moeten hebben, elk in een eigen kleur. Tik op kleinere schermen op de banner om ze te zien."
+                "body": "De naam van het script, dan hoeveel rollen van elke groep dit aantal spelers zou moeten hebben, elk in een eigen kleur: {townsfolk}, {outsider}, {minion} en {demon}. Tik op kleinere schermen op de banner om ze te zien."
             },
             "town_state": {
                 "title": "Stadsstatus",
@@ -1097,7 +1092,7 @@
         },
         "account": {
             "usr_stats": {
-                "body": "Je staat van dienst als Verteller: gespeelde spellen, hoe vaak elk team wint, en je meest gespeelde scripts en rollen. Spellen tellen mee zodra ze de Grimoire bereiken, en de winnaar wordt toegevoegd wanneer je het spel beëindigt. Je kunt ook de spellen die je hebt geleid importeren uit een Clocktracker-export."
+                "body": "Je staat van dienst als Spelleider: gespeelde spellen, hoe vaak elk team wint, en je meest gespeelde scripts en rollen. Spellen tellen mee zodra ze de Grimoire bereiken, en de winnaar wordt toegevoegd wanneer je het spel beëindigt. Je kunt ook de spellen die je hebt geleid importeren uit een Clocktracker-export."
             },
             "usr_favourites": {
                 "body": "Scripts die je op het instelscherm met een ster hebt gemarkeerd. Tik op een script om het te laden. Voeg gekleurde tags toe om ze te sorteren en tik dan op een tag om de lijst te filteren."
@@ -1139,14 +1134,14 @@
         "import_prompt": "Eerder spellen geleid? Importeer de CSV die je uit Clocktracker hebt geëxporteerd.",
         "import": "Importeren uit Clocktracker",
         "imported": "{count} spellen uit Clocktracker geïmporteerd.",
-        "import_none": "Dat bestand bevat geen spellen die je als Verteller hebt geleid.",
+        "import_none": "Dat bestand bevat geen spellen die je als Spelleider hebt geleid.",
         "import_failed": "Kon dat bestand niet importeren. Gebruik de CSV precies zoals Clocktracker die heeft geëxporteerd."
     },
     "chat": {
         "title": "Chat",
         "placeholder": "Schrijf een bericht",
         "empty": "Nog geen berichten",
-        "storyteller_named": "ST {name}",
+        "storyteller_named": "SL {name}",
         "global": "Globaal",
         "whispers": "Gefluister",
         "whisper_read_only": "Je kunt gefluister lezen, maar er niet in schrijven."

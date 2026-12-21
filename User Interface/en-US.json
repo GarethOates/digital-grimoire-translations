@@ -520,17 +520,8 @@
     "setup": {
         "marionette_adjacency_warning": "Invalid setup: the Marionette must sit next to the Demon. The Demon is currently between the other two Minions.",
         "layout_help": "Choose the shape of the seating arrangement.\nThis can be manually adjusted later.",
-        "choose_script": "Choose Your Script",
+        "choose_script": "Load Your Characters",
         "players": "{count} Players",
-        "trouble_brewing": "Trouble Brewing",
-        "trouble_brewing_desc": "The original script. Perfect for beginners learning the game.",
-        "recommended": "Recommended",
-        "bad_moon_rising": "Bad Moon Rising",
-        "bad_moon_rising_desc": "Features death and resurrection mechanics.",
-        "sects_and_violets": "Sects and Violets",
-        "sects_and_violets_desc": "Advanced script with madness and information chaos.",
-        "custom_scripts": "Custom Scripts",
-        "custom_scripts_desc": "Search for experimental scripts from the community.",
         "select_random_roles": "Select Random Roles",
         "shuffle_roles": "Shuffle Roles",
         "travellers_to_show": "Travellers to show",
@@ -593,7 +584,7 @@
         "add_all_reminders": "Add All Reminders",
         "show_role_details": "Show Role Details",
         "hide_role_details": "Hide Role Details",
-        "show_spy_view": "Show Spy View",
+        "show_spy_view": "Show Grimoire View",
         "lock_tokens": "Lock Tokens",
         "unlock_tokens": "Unlock Tokens",
         "spy_put_seat_at_bottom": "Put a seat at the bottom",
@@ -671,8 +662,8 @@
         "start_passing": "Start Passing",
         "pass_to": "Pass the device to",
         "draw_my_character": "Draw my role",
-        "hand_back": "Hand the device back to the Storyteller",
-        "storyteller_unlock": "I'm the Storyteller",
+        "hand_back": "Hand the device back to the Game master",
+        "storyteller_unlock": "I'm the Game master",
         "public_offer": "The {role} token is in the bag. Do you want it?",
         "take_it": "Take it",
         "draw_another": "Draw another",
@@ -713,7 +704,7 @@
         "edit_night_icons": "Edit Night Order Icons...",
         "seat": "Seat",
         "no_timer": "No timer active",
-        "timer_hint": "The timer will appear when the Storyteller starts one",
+        "timer_hint": "The timer will appear when the Game master starts one",
         "timer_title": "Timer: {mode} - {time}",
         "countdown": "Countdown",
         "hours_short": "h",
@@ -804,7 +795,7 @@
         "skip_dead": "Skip Dead"
     },
     "lock": {
-        "title": "Storyteller Lock",
+        "title": "Game master lock",
         "description": "Require a 4-digit PIN before the Grimoire can be revealed. This PIN is also used for Pass & Play mode.",
         "arm": "Start Pass & Play",
         "exit": "Exit Pass & Play",
@@ -812,13 +803,13 @@
         "enrol_pin_confirm": "Confirm your PIN",
         "enrol_pin_mismatch": "Those PINs don't match",
         "change_pin": "Change PIN",
-        "unlock_title": "Storyteller only",
+        "unlock_title": "Game master only",
         "unlock_pin_prompt": "Enter your 4-digit PIN",
         "check_pin_prompt": "Enter your PIN to check you remember it",
         "unlock_pin_wrong": "Incorrect PIN",
         "backspace": "Backspace",
         "unlock_throttled": "Too many attempts. Try again in {seconds}s.",
-        "reset_hint": "Forgotten your PIN? Turn off Storyteller Lock in Settings."
+        "reset_hint": "Forgotten your PIN? Turn off Game master lock in Settings."
     },
     "notifications": {
         "nominated": "{player} the {role} has been nominated",
@@ -832,17 +823,21 @@
             "player_chosen": "{player}, carrying the {role}'s {reminder}, has been chosen at night"
         }
     },
+    "teams": {
+        "townsfolk": "Villagers",
+        "outsider": "Outcasts",
+        "minion": "Henchmen",
+        "demon": "Villains",
+        "traveller": "Visitors",
+        "fabled": "Helpers",
+        "loric": "Extras"
+    },
     "splash": {
         "question": "Are you running the game, or playing in it?",
-        "storyteller": "Storyteller",
+        "storyteller": "Game master",
         "storyteller_hint": "Set up and run the game",
         "player_hint": "Join a Town, See the Script and the Night Order",
         "town_hint": "Show the Town on a TV for everyone to see",
-        "youtube": "Watch on YouTube",
-        "video_setup_title": "Quick Setup - Trouble Brewing",
-        "video_setup_description": "Start a 7-player game of Trouble Brewing, from naming players to adding reminders.",
-        "video_quick_actions_title": "Quick Actions",
-        "video_quick_actions_description": "Double-tap a player to mark them dead, and again to spend their dead vote.",
         "donation": "If you appreciate the work I've put into this tool,",
         "donation_link": "donations",
         "donation_thanks": "are very welcome. Thank you."
@@ -880,8 +875,8 @@
                 "body": "Tap roles to put them in the bag. The counts show what this player count needs."
             },
             "npcs": {
-                "title": "Travellers, Fabled and Loric",
-                "body": "Add Travellers for players who arrive late or leave early, and any Fabled or Loric this game uses."
+                "title": "{traveller}, {fabled} and {loric}",
+                "body": "Add {traveller} for players who arrive late or leave early, and any {fabled} or {loric} this game uses."
             },
             "start_setup": {
                 "title": "Start",
@@ -956,11 +951,11 @@
         "grimoire": {
             "good_player": {
                 "title": "A good player",
-                "body": "Tap a player to open their menu. Drag to move them. This one's blue artwork shows they're on the good team. During the game, a teal border marks an Outsider."
+                "body": "Tap a player to open their menu. Drag to move them. This one's blue artwork shows they're on the good team. During the game, a teal border marks one of the {outsider}."
             },
             "evil_player": {
                 "title": "An evil player",
-                "body": "This one's red artwork shows they're on the evil team. During the game, a dark red border marks the Demon."
+                "body": "This one's red artwork shows they're on the evil team. During the game, a dark red border marks one of the {demon}."
             },
             "seat_menu": {
                 "title": "Player menu",
@@ -979,7 +974,7 @@
             },
             "view": {
                 "title": "View",
-                "body": "Rearrange Players (pick a layout and drag players into order), open the Spy view, read the game history or change the background."
+                "body": "Rearrange Players (pick a layout and drag players into order), open the Grimoire view, read the game history or change the background."
             },
             "town": {
                 "title": "Town",
@@ -1007,11 +1002,11 @@
                 "body": "Play your own music files in the background. Add sound effects too, and set them to play when the timer reaches 1:00, 0:30 or 0:00."
             },
             "gr_type_icons": {
-                "body": "Hold this down to show a letter on each token for its type: Townsfolk, Outsider, Minion or Demon."
+                "body": "Hold this down to show a letter on each token for its type: {townsfolk}, {outsider}, {minion} or {demon}."
             },
             "town_composition": {
                 "title": "Town composition",
-                "body": "The script's name, then how many Townsfolk, Outsiders, Minions and Demons this many players should have, each in its own colour. On smaller screens, tap the banner to see them."
+                "body": "The script's name, then how many {townsfolk}, {outsider}, {minion} and {demon} this many players should have, each in its own colour. On smaller screens, tap the banner to see them."
             },
             "town_state": {
                 "title": "Town state",
@@ -1097,7 +1092,7 @@
         },
         "account": {
             "usr_stats": {
-                "body": "Your record as Storyteller: games run, how often each team wins, and your most played scripts and roles. Games count once they reach the Grimoire, and the winner is added when you end the game. You can also import the games you ran from a Clocktracker export."
+                "body": "Your record as Game master: games run, how often each team wins, and your most played scripts and roles. Games count once they reach the Grimoire, and the winner is added when you end the game. You can also import the games you ran from a Clocktracker export."
             },
             "usr_favourites": {
                 "body": "Scripts you've starred on the setup screen. Tap one to load it. Add coloured tags to sort them, then tap a tag to filter the list."
@@ -1139,14 +1134,14 @@
         "import_prompt": "Ran games before? Import the CSV you exported from Clocktracker.",
         "import": "Import from Clocktracker",
         "imported": "Imported {count} games from Clocktracker.",
-        "import_none": "That file has no games you ran as Storyteller.",
+        "import_none": "That file has no games you ran as Game master.",
         "import_failed": "Couldn't import that file. Use the CSV exactly as Clocktracker exported it."
     },
     "chat": {
         "title": "Chat",
         "placeholder": "Write a message",
         "empty": "No messages yet",
-        "storyteller_named": "ST {name}",
+        "storyteller_named": "GM {name}",
         "global": "Global",
         "whispers": "Whispers",
         "whisper_read_only": "You can read whispers but not write in them."

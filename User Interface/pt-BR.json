@@ -520,17 +520,8 @@
   "setup": {
     "marionette_adjacency_warning": "Setup inválido: a Marionete precisa sentar ao lado do demônio. O demônio está entre os outros dois lacaios.",
     "layout_help": "Escolha o formato da disposição dos assentos.\n Isso pode ser alterado manualmente depois.",
-    "choose_script": "Escolha seu Script",
+    "choose_script": "Carregue Seus Personagens",
     "players": "{count} Jogadores",
-    "trouble_brewing": "Trouble Brewing (Problemas à Vista)",
-    "trouble_brewing_desc": "O script original. Perfeito para iniciantes que estão aprendendo o jogo.",
-    "recommended": "Recomendado",
-    "bad_moon_rising": "Bad Moon Rising (A Lua Sinistra Surge)",
-    "bad_moon_rising_desc": "Possui mecanismos de morte e ressureição.",
-    "sects_and_violets": "Sects and Violets (Seitas e Violetas)",
-    "sects_and_violets_desc": "Script avançado com loucura e caos de informação.",
-    "custom_scripts": "Scripts personalizados",
-    "custom_scripts_desc": "Procure scripts experimentais da comunidade.",
     "select_random_roles": "Selecione personagens aleatórios",
     "shuffle_roles": "Embaralhar personagens",
     "travellers_to_show": "Viajantes a aparecer",
@@ -593,7 +584,7 @@
     "add_all_reminders": "Adicionar todos os lembretes",
     "show_role_details": "Mostrar detalhes do personagem",
     "hide_role_details": "Esconder detalhes do personagem",
-    "show_spy_view": "Mostrar visão do Espião",
+    "show_spy_view": "Mostrar visão do Grimório",
     "lock_tokens": "Travar tokens",
     "unlock_tokens": "Destravar tokens",
     "spy_put_seat_at_bottom": "Colocar um assento na base",
@@ -671,8 +662,8 @@
     "start_passing": "Começar a passar",
     "pass_to": "Passar o dispositivo para",
     "draw_my_character": "Comprar meu personagem",
-    "hand_back": "Devolva o dispositivo para o narrador",
-    "storyteller_unlock": "Eu sou o narrador",
+    "hand_back": "Devolva o dispositivo para o mestre de jogo",
+    "storyteller_unlock": "Eu sou o mestre de jogo",
     "public_offer": "O token {role} está na bolsa. Você quer ficar com ele?",
     "take_it": "Ficar com ele",
     "draw_another": "Comprar outro",
@@ -713,7 +704,7 @@
     "edit_night_icons": "Editar ícones de ordem da noite...",
     "seat": "Assento",
     "no_timer": "Nenhum temporizador ativo",
-    "timer_hint": "O temporizador aparecerá quando o narrador iniciar um",
+    "timer_hint": "O temporizador aparecerá quando o mestre de jogo iniciar um",
     "timer_title": "Temporizador: {mode} - {time}",
     "countdown": "Contagem regressiva",
     "hours_short": "h",
@@ -804,7 +795,7 @@
     "skip_dead": "Pular mortos"
   },
   "lock": {
-    "title": "Trava do narrador",
+    "title": "Trava do mestre de jogo",
     "description": "Requer um PIN de 4 dígitos para revelar o Grimório. Este PIN também é usado no modo Passar & Jogar.",
     "arm": "Iniciar Passar & Jogar",
     "exit": "Encerrar Passar & Jogar",
@@ -812,13 +803,13 @@
     "enrol_pin_confirm": "Confirmar PIN",
     "enrol_pin_mismatch": "Os PIN's não coincidem",
     "change_pin": "Mudar PIN",
-    "unlock_title": "Apenas para o narrador",
+    "unlock_title": "Apenas para o mestre de jogo",
     "unlock_pin_prompt": "Insira o PIN de 4 dígitos",
     "check_pin_prompt": "Insira o PIN para verificar se você ainda se lembra dele",
     "unlock_pin_wrong": "PIN incorreto",
     "backspace": "Apagar",
     "unlock_throttled": "tentativas demais. tente em {seconds}s.",
-    "reset_hint": "Esqueceu o PIN? Desligue a trava do narrador nas configurações."
+    "reset_hint": "Esqueceu o PIN? Desligue a trava do mestre de jogo nas configurações."
   },
   "notifications": {
     "nominated": "{player} o/a {role} foi nomeado",
@@ -832,17 +823,21 @@
       "player_chosen": "{player}, com o lembrete {reminder} de {role}, foi escolhido durante a noite"
     }
   },
+  "teams": {
+    "townsfolk": "Moradores",
+    "outsider": "Exilados",
+    "minion": "Capangas",
+    "demon": "Vilões",
+    "traveller": "Visitantes",
+    "fabled": "Ajudantes",
+    "loric": "Figurantes"
+  },
   "splash": {
     "question": "Você está conduzindo o jogo ou jogando nele?",
-    "storyteller": "Narrador",
+    "storyteller": "Mestre de jogo",
     "storyteller_hint": "Prepare e conduza o jogo",
     "player_hint": "Entre em uma cidade, veja o script e a ordem da noite",
     "town_hint": "Mostre a Cidade em uma TV para todos verem",
-    "youtube": "Assistir no YouTube",
-    "video_setup_title": "Configuração rápida - Trouble Brewing (Problemas à Vista)",
-    "video_setup_description": "Comece uma partida de Trouble Brewing (Problemas à Vista) com 7 jogadores, desde dar nome aos jogadores até adicionar lembretes.",
-    "video_quick_actions_title": "Ações rápidas",
-    "video_quick_actions_description": "Toque duas vezes em um jogador para marcá-lo como morto, e de novo para gastar seu voto fantasma.",
     "donation": "Se você valoriza o trabalho que dediquei a esta ferramenta,",
     "donation_link": "doações",
     "donation_thanks": "são muito bem-vindas. Obrigado."
@@ -880,8 +875,8 @@
         "body": "Toque nos personagens para colocá-los na bolsa. Os contadores mostram o que esse número de jogadores precisa."
       },
       "npcs": {
-        "title": "Viajantes, Lendários e Lóricos",
-        "body": "Adicione Viajantes para jogadores que chegam tarde ou saem cedo, e os Lendários ou Lóricos que este jogo usa."
+        "title": "{traveller}, {fabled} e {loric}",
+        "body": "Adicione jogadores que chegam tarde ou saem cedo a partir de {traveller}, e o que este jogo usa de {fabled} ou {loric}."
       },
       "start_setup": {
         "title": "Começar",
@@ -956,11 +951,11 @@
     "grimoire": {
       "good_player": {
         "title": "Um jogador bom",
-        "body": "Toque em um jogador para abrir o menu dele. Arraste para movê-lo. A arte azul deste mostra que ele está no time do bem. Durante o jogo, uma borda verde-azulada marca um Forasteiro."
+        "body": "Toque em um jogador para abrir o menu dele. Arraste para movê-lo. A arte azul deste mostra que ele está no time do bem. Durante o jogo, uma borda verde-azulada marca um jogador do grupo {outsider}."
       },
       "evil_player": {
         "title": "Um jogador mau",
-        "body": "A arte vermelha deste mostra que ele está no time do mal. Durante o jogo, uma borda vermelho-escura marca o Demônio."
+        "body": "A arte vermelha deste mostra que ele está no time do mal. Durante o jogo, uma borda vermelho-escura marca um jogador do grupo {demon}."
       },
       "seat_menu": {
         "title": "Menu do jogador",
@@ -979,7 +974,7 @@
       },
       "view": {
         "title": "Visualizar",
-        "body": "Reorganizar jogadores (escolha uma disposição e arraste os jogadores para a ordem), abra a visão do Espião, leia o histórico de jogo ou mude o plano de fundo."
+        "body": "Reorganizar jogadores (escolha uma disposição e arraste os jogadores para a ordem), abra a visão do Grimório, leia o histórico de jogo ou mude o plano de fundo."
       },
       "town": {
         "title": "Cidade",
@@ -1007,11 +1002,11 @@
         "body": "Toque seus próprios arquivos de música ao fundo. Adicione também efeitos sonoros e configure para tocarem quando o temporizador chegar a 1:00, 0:30 ou 0:00."
       },
       "gr_type_icons": {
-        "body": "Mantenha pressionado para mostrar em cada token uma letra com o tipo dele: Cidadão, Forasteiro, Lacaio ou Demônio."
+        "body": "Mantenha pressionado para mostrar em cada token uma letra com o tipo dele: {townsfolk}, {outsider}, {minion} ou {demon}."
       },
       "town_composition": {
         "title": "Composição da cidade",
-        "body": "O nome do script, depois quantos Cidadãos, Forasteiros, Lacaios e Demônios esse número de jogadores deve ter, cada um com sua cor. Em telas menores, toque no banner para vê-los."
+        "body": "O nome do script, depois quantos de cada grupo esse número de jogadores deve ter, cada um com sua cor: {townsfolk}, {outsider}, {minion} e {demon}. Em telas menores, toque no banner para vê-los."
       },
       "town_state": {
         "title": "Estado da cidade",
@@ -1097,7 +1092,7 @@
     },
     "account": {
       "usr_stats": {
-        "body": "Seu histórico como Narrador: jogos conduzidos, com que frequência cada time vence e seus scripts e personagens mais usados. Os jogos contam assim que chegam ao Grimório, e o vencedor é adicionado quando você encerra o jogo. Você também pode importar os jogos que conduziu a partir de uma exportação do Clocktracker."
+        "body": "Seu histórico como Mestre de jogo: jogos conduzidos, com que frequência cada time vence e seus scripts e personagens mais usados. Os jogos contam assim que chegam ao Grimório, e o vencedor é adicionado quando você encerra o jogo. Você também pode importar os jogos que conduziu a partir de uma exportação do Clocktracker."
       },
       "usr_favourites": {
         "body": "Scripts que você marcou com estrela na tela de preparação. Toque em um para carregá-lo. Adicione tags coloridas para organizá-los e depois toque em uma tag para filtrar a lista."
@@ -1139,14 +1134,14 @@
     "import_prompt": "Já conduziu jogos antes? Importe o CSV que você exportou do Clocktracker.",
     "import": "Importar do Clocktracker",
     "imported": "Jogos importados do Clocktracker: {count}.",
-    "import_none": "Esse arquivo não tem jogos que você conduziu como Narrador.",
+    "import_none": "Esse arquivo não tem jogos que você conduziu como Mestre de jogo.",
     "import_failed": "Não foi possível importar esse arquivo. Use o CSV exatamente como o Clocktracker o exportou."
   },
   "chat": {
     "title": "Chat",
     "placeholder": "Escreva uma mensagem",
     "empty": "Nenhuma mensagem ainda",
-    "storyteller_named": "ST {name}",
+    "storyteller_named": "MJ {name}",
     "global": "Global",
     "whispers": "Sussurros",
     "whisper_read_only": "Você pode ler sussurros, mas não escrever neles."

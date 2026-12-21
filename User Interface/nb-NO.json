@@ -520,17 +520,8 @@
     "setup": {
         "marionette_adjacency_warning": "Ugyldig oppsett: Tråddukken må sitte ved siden av Demonen. Demonen er for øyeblikket mellom de to andre Lakeiene.",
         "layout_help": "Velg formen på setearrangementet.\nDette kan justeres manuelt senere.",
-        "choose_script": "Velg ditt skript",
+        "choose_script": "Last inn rollene dine",
         "players": "{count} spillere",
-        "trouble_brewing": "Ugler i Mosen",
-        "trouble_brewing_desc": "Det originale skriptet. Perfekt for nybegynnere som lærer spillet.",
-        "recommended": "Anbefalt",
-        "bad_moon_rising": "En Ond Måne Stiger",
-        "bad_moon_rising_desc": "Inneholder mekanikker for død og gjenoppstandelse.",
-        "sects_and_violets": "Sekter og Fioler",
-        "sects_and_violets_desc": "Avansert skript med Galskap og informasjonskaos.",
-        "custom_scripts": "Egendefinerte skript",
-        "custom_scripts_desc": "Søk etter eksperimentelle skript fra fellesskapet.",
         "select_random_roles": "Velg tilfeldige roller",
         "shuffle_roles": "Stokk om på roller",
         "travellers_to_show": "Reisende som skal vises",
@@ -593,7 +584,7 @@
         "add_all_reminders": "Legg til alle påminnelser",
         "show_role_details": "Vis rolledetaljer",
         "hide_role_details": "Skjul rolledetaljer",
-        "show_spy_view": "Vis spionvisning",
+        "show_spy_view": "Vis Grimoire-visning",
         "lock_tokens": "Lås brikker",
         "unlock_tokens": "Lås opp brikker",
         "spy_put_seat_at_bottom": "Plasser et sete nederst",
@@ -671,8 +662,8 @@
         "start_passing": "Start videresending",
         "pass_to": "Send enheten videre til",
         "draw_my_character": "Trekk rollen min",
-        "hand_back": "Gi enheten tilbake til historiefortelleren",
-        "storyteller_unlock": "Jeg er historiefortelleren",
+        "hand_back": "Gi enheten tilbake til spillederen",
+        "storyteller_unlock": "Jeg er spillederen",
         "public_offer": "Brikken {role} ligger i posen. Vil du ha den?",
         "take_it": "Ta den",
         "draw_another": "Trekk en annen",
@@ -713,7 +704,7 @@
         "edit_night_icons": "Rediger nattrekkefølge-ikoner...",
         "seat": "Sete",
         "no_timer": "Ingen tidtaker er aktiv",
-        "timer_hint": "Tidtakeren vises når historiefortelleren starter en",
+        "timer_hint": "Tidtakeren vises når spillederen starter en",
         "timer_title": "Tidtaker: {mode} - {time}",
         "countdown": "Nedtelling",
         "hours_short": "t",
@@ -804,7 +795,7 @@
         "skip_dead": "Hopp over døde"
     },
     "lock": {
-        "title": "Historieforteller-lås",
+        "title": "Spilleder-lås",
         "description": "Krever en 4-sifret PIN-kode før Grimoiren kan avsløres. Denne PIN-koden brukes også i Pass & Play-modus.",
         "arm": "Start Pass & Play",
         "exit": "Avslutt Pass & Play",
@@ -812,13 +803,13 @@
         "enrol_pin_confirm": "Bekreft PIN-koden din",
         "enrol_pin_mismatch": "PIN-kodene stemmer ikke overens",
         "change_pin": "Endre PIN-kode",
-        "unlock_title": "Kun for historiefortelleren",
+        "unlock_title": "Kun for spillederen",
         "unlock_pin_prompt": "Skriv inn din 4-sifrede PIN-kode",
         "check_pin_prompt": "Skriv inn PIN-koden din for å sjekke at du husker den",
         "unlock_pin_wrong": "Feil PIN-kode",
         "backspace": "Slett tilbake",
         "unlock_throttled": "For mange forsøk. Prøv igjen om {seconds} s.",
-        "reset_hint": "Glemt PIN-koden? Slå av Historieforteller-lås i Innstillinger."
+        "reset_hint": "Glemt PIN-koden? Slå av Spilleder-lås i Innstillinger."
     },
     "notifications": {
         "nominated": "{player} {role} har blitt nominert",
@@ -832,17 +823,21 @@
             "player_chosen": "{player}, som bærer {role}s {reminder}, har blitt valgt om natten"
         }
     },
+    "teams": {
+        "townsfolk": "Landsbyboere",
+        "outsider": "Utstøtte",
+        "minion": "Håndlangere",
+        "demon": "Skurker",
+        "traveller": "Besøkende",
+        "fabled": "Hjelpere",
+        "loric": "Statister"
+    },
     "splash": {
         "question": "Leder du spillet, eller spiller du i det?",
-        "storyteller": "Historieforteller",
+        "storyteller": "Spilleder",
         "storyteller_hint": "Sett opp og led spillet",
         "player_hint": "Bli med i en by, se skriptet og nattens rekkefølge",
         "town_hint": "Vis byen på en TV slik at alle kan se den",
-        "youtube": "Se på YouTube",
-        "video_setup_title": "Hurtigoppsett - Trouble Brewing",
-        "video_setup_description": "Start et spill Trouble Brewing med 7 spillere, fra å gi spillerne navn til å legge til påminnelser.",
-        "video_quick_actions_title": "Hurtighandlinger",
-        "video_quick_actions_description": "Dobbelttrykk på en spiller for å markere vedkommende som død, og igjen for å bruke spøkelsesstemmen.",
         "donation": "Hvis du setter pris på arbeidet jeg har lagt ned i dette verktøyet, er",
         "donation_link": "donasjoner",
         "donation_thanks": "hjertelig velkomne. Takk."
@@ -880,8 +875,8 @@
                 "body": "Trykk på roller for å legge dem i posen. Tellerne viser hva dette antallet spillere trenger."
             },
             "npcs": {
-                "title": "Reisende, Fabel og Loric",
-                "body": "Legg til Reisende for spillere som kommer sent eller drar tidlig, og eventuell Fabel eller Loric som dette spillet bruker."
+                "title": "{traveller}, {fabled} og {loric}",
+                "body": "Legg til spillere som kommer sent eller drar tidlig (gruppen {traveller}), og eventuelle roller fra gruppene {fabled} eller {loric} som dette spillet bruker."
             },
             "start_setup": {
                 "title": "Start",
@@ -956,11 +951,11 @@
         "grimoire": {
             "good_player": {
                 "title": "En god spiller",
-                "body": "Trykk på en spiller for å åpne menyen deres. Dra for å flytte dem. Den blå illustrasjonen på denne viser at spilleren er på det gode laget. Under spillet markerer en turkis kant en Utenforstående."
+                "body": "Trykk på en spiller for å åpne menyen deres. Dra for å flytte dem. Den blå illustrasjonen på denne viser at spilleren er på det gode laget. Under spillet markerer en turkis kant en rolle fra gruppen: {outsider}."
             },
             "evil_player": {
                 "title": "En ond spiller",
-                "body": "Den røde illustrasjonen på denne viser at spilleren er på det onde laget. Under spillet markerer en mørkerød kant Demonen."
+                "body": "Den røde illustrasjonen på denne viser at spilleren er på det onde laget. Under spillet markerer en mørkerød kant en rolle fra gruppen: {demon}."
             },
             "seat_menu": {
                 "title": "Spillermeny",
@@ -979,7 +974,7 @@
             },
             "view": {
                 "title": "Visning",
-                "body": "Omorganiser spillere (velg en oppstilling og dra spillerne i rekkefølge), åpne spionvisning, les spillhistorikken eller endre bakgrunnen."
+                "body": "Omorganiser spillere (velg en oppstilling og dra spillerne i rekkefølge), åpne Grimoire-visningen, les spillhistorikken eller endre bakgrunnen."
             },
             "town": {
                 "title": "By",
@@ -1007,11 +1002,11 @@
                 "body": "Spill dine egne musikkfiler i bakgrunnen. Legg også til lydeffekter, og sett dem til å spilles når tidtakeren når 1:00, 0:30 eller 0:00."
             },
             "gr_type_icons": {
-                "body": "Hold nede for å vise en bokstav på hver brikke for typen: Byfolk, Utenforstående, Lakei eller Demon."
+                "body": "Hold nede for å vise en bokstav på hver brikke for typen: {townsfolk}, {outsider}, {minion} eller {demon}."
             },
             "town_composition": {
                 "title": "Byens sammensetning",
-                "body": "Navnet på skriptet, deretter hvor mange Byfolk, Utenforstående, Lakeier og Demoner dette antallet spillere bør ha, hver i sin egen farge. På mindre skjermer trykker du på banneret for å se dem."
+                "body": "Navnet på skriptet, deretter hvor mange roller av hver gruppe dette antallet spillere bør ha, hver i sin egen farge: {townsfolk}, {outsider}, {minion} og {demon}. På mindre skjermer trykker du på banneret for å se dem."
             },
             "town_state": {
                 "title": "Byens tilstand",
@@ -1097,7 +1092,7 @@
         },
         "account": {
             "usr_stats": {
-                "body": "Rekorden din som historieforteller: antall spill du har ledet, hvor ofte hvert lag vinner, og dine mest spilte skript og roller. Spill telles når de kommer inn i Grimoiren, og vinneren legges til når du avslutter spillet. Du kan også importere spillene du har ledet fra en Clocktracker-eksport."
+                "body": "Rekorden din som spilleder: antall spill du har ledet, hvor ofte hvert lag vinner, og dine mest spilte skript og roller. Spill telles når de kommer inn i Grimoiren, og vinneren legges til når du avslutter spillet. Du kan også importere spillene du har ledet fra en Clocktracker-eksport."
             },
             "usr_favourites": {
                 "body": "Skript du har stjernemerket på oppsettskjermen. Trykk på ett for å laste det. Legg til fargede tagger for å sortere dem, og trykk deretter på en tagg for å filtrere listen."
@@ -1139,14 +1134,14 @@
         "import_prompt": "Har du ledet spill før? Importer CSV-filen du eksporterte fra Clocktracker.",
         "import": "Importer fra Clocktracker",
         "imported": "Importerte {count} spill fra Clocktracker.",
-        "import_none": "Den filen har ingen spill du ledet som historieforteller.",
+        "import_none": "Den filen har ingen spill du ledet som spilleder.",
         "import_failed": "Kunne ikke importere den filen. Bruk CSV-filen nøyaktig slik Clocktracker eksporterte den."
     },
     "chat": {
         "title": "Chat",
         "placeholder": "Skriv en melding",
         "empty": "Ingen meldinger ennå",
-        "storyteller_named": "ST {name}",
+        "storyteller_named": "SL {name}",
         "global": "Global",
         "whispers": "Hviskinger",
         "whisper_read_only": "Du kan lese hviskinger, men ikke skrive i dem."

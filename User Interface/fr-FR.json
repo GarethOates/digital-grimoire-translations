@@ -520,17 +520,8 @@
     "setup": {
         "marionette_adjacency_warning": "Configuration non valide : la Marionnette doit être placée à côté du Démon. Le Démon est actuellement entre les deux autres Sbires.",
         "layout_help": "Choisissez la disposition des places.\nCelle-ci peut être ajustée manuellement par la suite.",
-        "choose_script": "Choisissez votre script",
+        "choose_script": "Chargez vos rôles",
         "players": "{count} Joueurs",
-        "trouble_brewing": "Trouble Brewing",
-        "trouble_brewing_desc": "Le script original. Parfait pour les débutants qui apprennent le jeu.",
-        "recommended": "Recommandé",
-        "bad_moon_rising": "Bad Moon Rising",
-        "bad_moon_rising_desc": "Avec des mécanismes de mort et de résurrection.",
-        "sects_and_violets": "Sects and Violets",
-        "sects_and_violets_desc": "Script avancé avec Démence et des informations chaotique.",
-        "custom_scripts": "Scripts personnalisés",
-        "custom_scripts_desc": "Recherchez des scripts expérimentaux de la communauté.",
         "select_random_roles": "Sélectionner des rôles aléatoirement",
         "shuffle_roles": "Mélanger les rôles",
         "travellers_to_show": "Voyageurs à afficher",
@@ -593,7 +584,7 @@
         "add_all_reminders": "Ajouter tous les rappels",
         "show_role_details": "Afficher les rôles",
         "hide_role_details": "Cacher les rôles",
-        "show_spy_view": "Afficher la vue espion",
+        "show_spy_view": "Afficher la vue Grimoire",
         "lock_tokens": "Verrouiller les jetons",
         "unlock_tokens": "Déverrouiller les jetons",
         "spy_put_seat_at_bottom": "Placer une place en bas",
@@ -671,8 +662,8 @@
         "start_passing": "Commencer à faire passer",
         "pass_to": "Faire passer l'appareil à",
         "draw_my_character": "Tirer mon rôle",
-        "hand_back": "Rendez l'appareil au Conteur",
-        "storyteller_unlock": "Je suis le Conteur",
+        "hand_back": "Rendez l'appareil au Maître du jeu",
+        "storyteller_unlock": "Je suis le Maître du jeu",
         "public_offer": "Le jeton {role} est dans le sac. Le voulez-vous ?",
         "take_it": "Le prendre",
         "draw_another": "En tirer un autre",
@@ -713,7 +704,7 @@
         "edit_night_icons": "Modifier les icônes de l'ordre de nuit...",
         "seat": "Place",
         "no_timer": "Aucun minuteur actif",
-        "timer_hint": "Le minuteur apparaîtra quand le Conteur en lancera un",
+        "timer_hint": "Le minuteur apparaîtra quand le Maître du jeu en lancera un",
         "timer_title": "Minuteur : {mode} - {time}",
         "countdown": "Compte à rebours",
         "hours_short": "h",
@@ -804,7 +795,7 @@
         "skip_dead": "Sauter les morts"
     },
     "lock": {
-        "title": "Verrouillage du Conteur",
+        "title": "Verrouillage du Maître du jeu",
         "description": "Un code PIN à 4 chiffres est nécessaire avant que le Grimoire puisse être révélé. Ce code PIN sert aussi pour le mode Pass & Play.",
         "arm": "Démarrer le Pass & Play",
         "exit": "Quitter le Pass & Play",
@@ -812,13 +803,13 @@
         "enrol_pin_confirm": "Confirmez votre code PIN",
         "enrol_pin_mismatch": "Les codes PIN ne correspondent pas",
         "change_pin": "Changer le code PIN",
-        "unlock_title": "Réservé au Conteur",
+        "unlock_title": "Réservé au Maître du jeu",
         "unlock_pin_prompt": "Entrez votre code PIN à 4 chiffres",
         "check_pin_prompt": "Entrez votre code PIN pour vérifier que vous vous en souvenez",
         "unlock_pin_wrong": "Code PIN incorrect",
         "backspace": "Retour arrière",
         "unlock_throttled": "Trop de tentatives. Réessayez dans {seconds} s.",
-        "reset_hint": "Code PIN oublié ? Désactivez le verrouillage du Conteur dans les Paramètres."
+        "reset_hint": "Code PIN oublié ? Désactivez le verrouillage du Maître du jeu dans les Paramètres."
     },
     "notifications": {
         "nominated": "{player} le {role} a été nominé",
@@ -832,17 +823,21 @@
             "player_chosen": "{player}, porteur du rappel {reminder} du {role}, a été choisi pendant la nuit"
         }
     },
+    "teams": {
+        "townsfolk": "Habitants",
+        "outsider": "Parias",
+        "minion": "Hommes de main",
+        "demon": "Méchants",
+        "traveller": "Visiteurs",
+        "fabled": "Auxiliaires",
+        "loric": "Figurants"
+    },
     "splash": {
         "question": "Dirigez-vous la partie, ou y jouez-vous ?",
-        "storyteller": "Conteur",
+        "storyteller": "Maître du jeu",
         "storyteller_hint": "Préparez et dirigez la partie",
         "player_hint": "Rejoignez un village, consultez le script et l'ordre de nuit",
         "town_hint": "Affichez le village sur une télé pour que tout le monde le voie",
-        "youtube": "Voir sur YouTube",
-        "video_setup_title": "Configuration rapide - Trouble Brewing",
-        "video_setup_description": "Lancez une partie de Trouble Brewing à 7 joueurs, de la saisie des noms à l'ajout des rappels.",
-        "video_quick_actions_title": "Actions rapides",
-        "video_quick_actions_description": "Touchez deux fois un joueur pour le marquer comme mort, et encore une fois pour utiliser son vote fantôme.",
         "donation": "Si vous appréciez le travail que j'ai consacré à cet outil,",
         "donation_link": "les dons",
         "donation_thanks": "sont les bienvenus. Merci."
@@ -880,8 +875,8 @@
                 "body": "Touchez des rôles pour les mettre dans le sac. Les compteurs indiquent ce qu'il faut pour ce nombre de joueurs."
             },
             "npcs": {
-                "title": "Voyageurs, Légendaires et Loric",
-                "body": "Ajoutez des Voyageurs pour les joueurs qui arrivent en retard ou partent tôt, ainsi que les Légendaires ou Loric utilisés dans cette partie."
+                "title": "{traveller}, {fabled} et {loric}",
+                "body": "Ajoutez ces joueurs pour ceux qui arrivent en retard ou partent tôt : {traveller}. Ajoutez aussi ce que cette partie utilise : {fabled} ou {loric}."
             },
             "start_setup": {
                 "title": "Commencer",
@@ -956,11 +951,11 @@
         "grimoire": {
             "good_player": {
                 "title": "Un bon joueur",
-                "body": "Touchez un joueur pour ouvrir son menu. Faites glisser pour le déplacer. L'illustration bleue de celui-ci montre qu'il est dans l'équipe du bien. Pendant la partie, une bordure turquoise signale un Marginal."
+                "body": "Touchez un joueur pour ouvrir son menu. Faites glisser pour le déplacer. L'illustration bleue de celui-ci montre qu'il est dans l'équipe du bien. Pendant la partie, une bordure turquoise signale un joueur de ce groupe : {outsider}."
             },
             "evil_player": {
                 "title": "Un joueur méchant",
-                "body": "L'illustration rouge de celui-ci montre qu'il est dans l'équipe du mal. Pendant la partie, une bordure rouge foncé signale le Démon."
+                "body": "L'illustration rouge de celui-ci montre qu'il est dans l'équipe du mal. Pendant la partie, une bordure rouge foncé signale un joueur de ce groupe : {demon}."
             },
             "seat_menu": {
                 "title": "Menu du joueur",
@@ -979,7 +974,7 @@
             },
             "view": {
                 "title": "Affichage",
-                "body": "Réorganisez les joueurs (choisissez une disposition et faites glisser les joueurs dans l'ordre), ouvrez la vue espion, lisez l'historique de la partie ou changez l'arrière-plan."
+                "body": "Réorganisez les joueurs (choisissez une disposition et faites glisser les joueurs dans l'ordre), ouvrez la vue Grimoire, lisez l'historique de la partie ou changez l'arrière-plan."
             },
             "town": {
                 "title": "Village",
@@ -1007,11 +1002,11 @@
                 "body": "Jouez vos propres fichiers musicaux en arrière-plan. Ajoutez aussi des effets sonores et faites-les jouer quand le minuteur atteint 1:00, 0:30 ou 0:00."
             },
             "gr_type_icons": {
-                "body": "Maintenez ceci enfoncé pour afficher sur chaque jeton une lettre indiquant son type : Villageois, Marginaux, Sbires ou Démon."
+                "body": "Maintenez ceci enfoncé pour afficher sur chaque jeton une lettre indiquant son type : {townsfolk}, {outsider}, {minion} ou {demon}."
             },
             "town_composition": {
                 "title": "Composition du village",
-                "body": "Le nom du script, puis le nombre de Villageois, de Marginaux, de Sbires et de Démons que ce nombre de joueurs devrait avoir, chacun dans sa propre couleur. Sur les petits écrans, touchez la bannière pour les voir."
+                "body": "Le nom du script, puis le nombre de joueurs de chaque groupe que ce nombre de joueurs devrait avoir, chacun dans sa propre couleur : {townsfolk}, {outsider}, {minion}, {demon}. Sur les petits écrans, touchez la bannière pour les voir."
             },
             "town_state": {
                 "title": "État du village",
@@ -1097,7 +1092,7 @@
         },
         "account": {
             "usr_stats": {
-                "body": "Votre bilan de Conteur : parties menées, fréquence des victoires de chaque équipe, vos scripts et rôles les plus joués. Une partie compte dès qu'elle arrive dans le Grimoire, et le vainqueur est ajouté quand vous terminez la partie. Vous pouvez aussi importer les parties que vous avez menées depuis un export Clocktracker."
+                "body": "Votre bilan de Maître du jeu : parties menées, fréquence des victoires de chaque équipe, vos scripts et rôles les plus joués. Une partie compte dès qu'elle arrive dans le Grimoire, et le vainqueur est ajouté quand vous terminez la partie. Vous pouvez aussi importer les parties que vous avez menées depuis un export Clocktracker."
             },
             "usr_favourites": {
                 "body": "Les scripts que vous avez mis en favoris sur l'écran de mise en place. Touchez-en un pour le charger. Ajoutez des tags colorés pour les trier, puis touchez un tag pour filtrer la liste."
@@ -1139,14 +1134,14 @@
         "import_prompt": "Vous avez déjà mené des parties ? Importez le CSV exporté depuis Clocktracker.",
         "import": "Importer depuis Clocktracker",
         "imported": "{count} parties importées depuis Clocktracker.",
-        "import_none": "Ce fichier ne contient aucune partie que vous avez menée en tant que Conteur.",
+        "import_none": "Ce fichier ne contient aucune partie que vous avez menée en tant que Maître du jeu.",
         "import_failed": "Impossible d'importer ce fichier. Utilisez le CSV tel que Clocktracker l'a exporté."
     },
     "chat": {
         "title": "Chat",
         "placeholder": "Écrivez un message",
         "empty": "Aucun message pour l'instant",
-        "storyteller_named": "ST {name}",
+        "storyteller_named": "MJ {name}",
         "global": "Général",
         "whispers": "Chuchotements",
         "whisper_read_only": "Vous pouvez lire les chuchotements, mais pas y écrire."

@@ -520,17 +520,8 @@
     "setup": {
         "marionette_adjacency_warning": "Preparació no vàlida: la Marioneta ha de seure al costat del Dimoni. Ara mateix, el Dimoni és entre els altres dos Sequaços.",
         "layout_help": "Trieu la forma de la disposició dels seients.\nLa podreu ajustar manualment més endavant.",
-        "choose_script": "Trieu el guió",
+        "choose_script": "Carregueu els vostres rols",
         "players": "{count} jugadors",
-        "trouble_brewing": "Trouble Brewing",
-        "trouble_brewing_desc": "El guió original. Ideal per a aprendre a jugar.",
-        "recommended": "Recomanat",
-        "bad_moon_rising": "Bad Moon Rising",
-        "bad_moon_rising_desc": "Introdueix mecàniques de mort i resurrecció.",
-        "sects_and_violets": "Sects and Violets",
-        "sects_and_violets_desc": "Guió avançat amb bogeria i caos informatiu.",
-        "custom_scripts": "Guions personalitzats",
-        "custom_scripts_desc": "Cerqueu guions experimentals de la comunitat.",
         "select_random_roles": "Selecciona rols aleatoris",
         "shuffle_roles": "Mescla els rols",
         "travellers_to_show": "Viatgers que s’han de mostrar",
@@ -593,7 +584,7 @@
         "add_all_reminders": "Afegeix tots els recordatoris",
         "show_role_details": "Mostra els detalls del rol",
         "hide_role_details": "Amaga els detalls del rol",
-        "show_spy_view": "Mostra la vista de l’Espia",
+        "show_spy_view": "Mostra la vista del Grimori",
         "lock_tokens": "Bloqueja les fitxes",
         "unlock_tokens": "Desbloqueja les fitxes",
         "spy_put_seat_at_bottom": "Posa un seient a baix",
@@ -671,8 +662,8 @@
         "start_passing": "Comença a passar",
         "pass_to": "Passa el dispositiu a",
         "draw_my_character": "Extreu el meu rol",
-        "hand_back": "Torneu el dispositiu al narrador",
-        "storyteller_unlock": "Sóc el narrador",
+        "hand_back": "Torneu el dispositiu al màster",
+        "storyteller_unlock": "Sóc el màster",
         "public_offer": "La fitxa {role} és a la bossa. La vols?",
         "take_it": "Agafa-la",
         "draw_another": "Extreu-ne una altra",
@@ -713,7 +704,7 @@
         "edit_night_icons": "Edita les icones de l’ordre nocturn…",
         "seat": "Seient",
         "no_timer": "Cap temporitzador actiu",
-        "timer_hint": "El temporitzador apareixerà quan el narrador n’iniciï un",
+        "timer_hint": "El temporitzador apareixerà quan el màster n’iniciï un",
         "timer_title": "Temporitzador: {mode} - {time}",
         "countdown": "Compte enrere",
         "hours_short": "h",
@@ -804,7 +795,7 @@
         "skip_dead": "Omet els morts"
     },
     "lock": {
-        "title": "Bloqueig del narrador",
+        "title": "Bloqueig del màster",
         "description": "Cal un PIN de 4 dígits per a poder mostrar el Grimori. Aquest PIN també s'utilitza en el mode «Passa i juga».",
         "arm": "Inicia «Passa i juga»",
         "exit": "Surt de «Passa i juga»",
@@ -812,13 +803,13 @@
         "enrol_pin_confirm": "Confirmeu el PIN",
         "enrol_pin_mismatch": "Els PIN no coincideixen",
         "change_pin": "Canvia el PIN",
-        "unlock_title": "Només per al narrador",
+        "unlock_title": "Només per al màster",
         "unlock_pin_prompt": "Introduïu el PIN de 4 dígits",
         "check_pin_prompt": "Introduïu el PIN per comprovar que el recordeu",
         "unlock_pin_wrong": "PIN incorrecte",
         "backspace": "Retrocés",
         "unlock_throttled": "Hi ha hagut massa intents. Torneu-ho a provar d’aquí a {seconds} s.",
-        "reset_hint": "Heu oblidat el PIN? Desactiveu «Bloqueig del narrador» a «Configuració»."
+        "reset_hint": "Heu oblidat el PIN? Desactiveu «Bloqueig del màster» a «Configuració»."
     },
     "notifications": {
         "nominated": "{player}, el {role}, ha estat acusat",
@@ -832,17 +823,21 @@
             "player_chosen": "{player}, que porta el recordatori {reminder} de {role}, ha estat escollit a la nit"
         }
     },
+    "teams": {
+        "townsfolk": "Veïns",
+        "outsider": "Marginats",
+        "minion": "Còmplices",
+        "demon": "Malvats",
+        "traveller": "Visitants",
+        "fabled": "Ajudants",
+        "loric": "Figurants"
+    },
     "splash": {
         "question": "Esteu dirigint la partida o hi esteu jugant?",
-        "storyteller": "Narrador",
+        "storyteller": "Màster",
         "storyteller_hint": "Prepareu i dirigiu la partida",
         "player_hint": "Uniu-vos a un poble, consulteu el guió i l'ordre nocturn",
         "town_hint": "Mostreu el Poble en una televisió perquè tothom el pugui veure",
-        "youtube": "Mireu a YouTube",
-        "video_setup_title": "Configuració ràpida - Trouble Brewing",
-        "video_setup_description": "Comenceu una partida de Trouble Brewing amb 7 jugadors, des de posar nom als jugadors fins a afegir recordatoris.",
-        "video_quick_actions_title": "Accions ràpides",
-        "video_quick_actions_description": "Toqueu dues vegades un jugador per marcar-lo com a mort, i una altra vegada per gastar el seu vot fantasma.",
         "donation": "Si valoreu la feina que he dedicat a aquesta eina,",
         "donation_link": "les donacions",
         "donation_thanks": "són molt benvingudes. Gràcies."
@@ -880,8 +875,8 @@
                 "body": "Toca els rols per posar-los a la bossa. Els comptadors mostren què cal per a aquest nombre de jugadors."
             },
             "npcs": {
-                "title": "Viatgers, Faula i Lòric",
-                "body": "Afegeix Viatgers per als jugadors que arriben tard o se'n van aviat, i la Faula o el Lòric que faci servir aquesta partida."
+                "title": "{traveller}, {fabled} i {loric}",
+                "body": "Afegeix els jugadors que arriben tard o se'n van aviat des de {traveller}, i el que faci servir aquesta partida de {fabled} o {loric}."
             },
             "start_setup": {
                 "title": "Comença",
@@ -956,11 +951,11 @@
         "grimoire": {
             "good_player": {
                 "title": "Un jugador bo",
-                "body": "Toca un jugador per obrir-ne el menú. Arrossega per moure'l. La il·lustració blava d'aquest mostra que és a l'equip del bé. Durant la partida, una vora verd blavós marca un Foraster."
+                "body": "Toca un jugador per obrir-ne el menú. Arrossega per moure'l. La il·lustració blava d'aquest mostra que és a l'equip del bé. Durant la partida, una vora verd blavós marca un jugador del grup {outsider}."
             },
             "evil_player": {
                 "title": "Un jugador malvat",
-                "body": "La il·lustració vermella d'aquest mostra que és a l'equip del mal. Durant la partida, una vora vermell fosc marca el Dimoni."
+                "body": "La il·lustració vermella d'aquest mostra que és a l'equip del mal. Durant la partida, una vora vermell fosc marca un jugador del grup {demon}."
             },
             "seat_menu": {
                 "title": "Menú del jugador",
@@ -979,7 +974,7 @@
             },
             "view": {
                 "title": "Mostra",
-                "body": "Reorganitza els jugadors (tria una disposició i arrossega els jugadors a l'ordre), obre la vista de l'Espia, llegeix l'historial de la partida o canvia el fons."
+                "body": "Reorganitza els jugadors (tria una disposició i arrossega els jugadors a l'ordre), obre la vista del Grimori, llegeix l'historial de la partida o canvia el fons."
             },
             "town": {
                 "title": "Poble",
@@ -1007,11 +1002,11 @@
                 "body": "Reprodueix els teus propis fitxers de música de fons. Afegeix també efectes de so i fes que sonin quan el temporitzador arribi a 1:00, 0:30 o 0:00."
             },
             "gr_type_icons": {
-                "body": "Mantén premut per mostrar a cada fitxa una lletra amb el seu tipus: Vilatà, Foraster, Sequaç o Dimoni."
+                "body": "Mantén premut per mostrar a cada fitxa una lletra amb el seu tipus: {townsfolk}, {outsider}, {minion} o {demon}."
             },
             "town_composition": {
                 "title": "Composició del poble",
-                "body": "El nom del guió i després quants Vilatans, Forasters, Sequaços i Dimonis hauria de tenir aquest nombre de jugadors, cadascun del seu color. En pantalles més petites, toca el bàner per veure'ls."
+                "body": "El nom del guió i després quants de cada grup hauria de tenir aquest nombre de jugadors, cadascun del seu color: {townsfolk}, {outsider}, {minion} i {demon}. En pantalles més petites, toca el bàner per veure'ls."
             },
             "town_state": {
                 "title": "Estat del poble",
@@ -1097,7 +1092,7 @@
         },
         "account": {
             "usr_stats": {
-                "body": "El teu historial com a Narrador: partides dirigides, amb quina freqüència guanya cada equip i els guions i rols que més jugues. Les partides compten quan arriben al grimori, i el guanyador s'afegeix quan acabes la partida. També pots importar les partides que has dirigit des d'una exportació de Clocktracker."
+                "body": "El teu historial com a Màster: partides dirigides, amb quina freqüència guanya cada equip i els guions i rols que més jugues. Les partides compten quan arriben al grimori, i el guanyador s'afegeix quan acabes la partida. També pots importar les partides que has dirigit des d'una exportació de Clocktracker."
             },
             "usr_favourites": {
                 "body": "Els guions que has marcat amb una estrella a la pantalla de preparació. Toca'n un per carregar-lo. Afegeix etiquetes de colors per ordenar-los i després toca una etiqueta per filtrar la llista."
@@ -1139,14 +1134,14 @@
         "import_prompt": "Has dirigit partides abans? Importa el CSV que vas exportar de Clocktracker.",
         "import": "Importa de Clocktracker",
         "imported": "S'han importat {count} partides de Clocktracker.",
-        "import_none": "Aquest fitxer no té cap partida que hagis dirigit com a Narrador.",
+        "import_none": "Aquest fitxer no té cap partida que hagis dirigit com a Màster.",
         "import_failed": "No s'ha pogut importar aquest fitxer. Utilitza el CSV tal com l'ha exportat Clocktracker."
     },
     "chat": {
         "title": "Xat",
         "placeholder": "Escriu un missatge",
         "empty": "Encara no hi ha missatges",
-        "storyteller_named": "ST {name}",
+        "storyteller_named": "Màster {name}",
         "global": "Global",
         "whispers": "Xiuxiuejos",
         "whisper_read_only": "Pots llegir els xiuxiuejos, però no escriure-hi."
